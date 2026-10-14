@@ -1,0 +1,38 @@
+# final-project-film — keep the verified master, the reproducibility files and the reports;
+# exclude caches and large intermediates (all regenerable with the commands in README.md).
+
+# caches
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# rendered intermediates
+media/
+clips/
+manim/
+mp4/
+pantry/
+images/
+_qc/frames/
+mp3/*.mp3
+*-slate.mp4
+
+# duplicate of the top-level master (the export receipt beside it is kept)
+exports/**/*.mp4
+
+# earlier render passes kept locally for the friction log
+_superseded/
+
+# un-normalised original master (local backup; hash recorded in LOUDNESS.md)
+backup/
+
+# Kept on purpose (not ignored):
+#   api-contract-detective-pitch.mp4          final 4K film, audio-normalised (sha256 in README.md / LOUDNESS.md)
+#   exports/landscape/*.verified.json         toolkit export receipt for the ORIGINAL master only
+#   mp3/timings.json, beat_sheet.json          measured audio clock
+#   make_sheet.py, finish_audio.py, build_scenes.py, scene_body.py, scenes.py
+#   _qc/REPORT.md, _qc/contact_sheet.png, qc-sheet.png, TYPECHECK.md, layout_audit.*
+#   run-review.log, run-final.log, bookend-check.log
+
+# The course repo root ignores *.mp4; re-include the one verified master.
+!/api-contract-detective-pitch.mp4

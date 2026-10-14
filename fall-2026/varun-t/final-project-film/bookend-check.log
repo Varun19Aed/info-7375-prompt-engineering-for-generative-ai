@@ -1,0 +1,4 @@
+[bookend] BLOCKED — 2 failure(s) in api-contract-detective-pitch:
+  ✗ OUTRO handle is empty — must be '@NikBearBrown'
+  ✗ OUTRO title is missing or is the sentinel placeholder — set title='API Contract Detective' in the outro beat props
+bookend_check exit=2

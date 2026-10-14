@@ -1,0 +1,299 @@
+[run] skip B00_TwoPages — B00 already filled
+[run] skip B01_Gap — B01 already filled
+[run] skip B02_Outcomes — B02 already filled
+[run] skip B03_Drift — B03 already filled
+[run] skip B05_FirstMinute — B05 already filled
+[run] skip B06_Bench — B06 already filled
+[run] skip B08_Milestone — B08 already filled
+[run] skip B09_Risk — B09 already filled
+[run] skip B10_Shelves — B10 already filled
+[run] skip BOUT_EndCard — BOUT already filled
+[run] GATE L — beat-mix lint
+[beat-lint] clean — beat mix OK (beat_sheet.json)
+[run] GATE SHAPE — finance chart-shape enforcement
+[gate-shape] skip — not a finance reel (beat_sheet.json)
+[run] GATE A — static pre-flight
+
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[run] GATE W — WCAG contrast + margins + text-overlap (independent second check)
+[gateW] B04_Alternatives clean
+[gateW] B07_Scope clean
+[run] rendering B04_Alternatives
+Manim Community v0.20.1
+
+[10/13/26 16:29:47] INFO     Animation 0 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1697911619                         
+                             _2101018234_3871668083.mp4                         
+                             '                                                  
+Animation 1: FadeIn(VGroup of 2 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 1: FadeIn(VGroup of 2 submobjects):  58%|█████▊    | 7/12 [00:00<00:00, 62.60it/s]                                                                                            [10/13/26 16:29:48] INFO     Animation 1 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _1980115004_1548805605.mp4                         
+                             '                                                  
+Animation 2: _MethodAnimation(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: _MethodAnimation(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 69.85it/s]Animation 2: _MethodAnimation(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 65.23it/s]                                                                                                                           INFO     Animation 2 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _3678743008_4099020540.mp4                         
+                             '                                                  
+[10/13/26 16:29:49] INFO     Animation 3 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _1764993692_3709250819.mp4                         
+                             '                                                  
+Animation 4: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/17 [00:00<?, ?it/s]Animation 4: FadeIn(VGroup of 2 submobjects), etc.:  35%|███▌      | 6/17 [00:00<00:00, 55.96it/s]Animation 4: FadeIn(VGroup of 2 submobjects), etc.:  71%|███████   | 12/17 [00:00<00:00, 52.83it/s]                                                                                                                       INFO     Animation 4 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _2101046669_1239419626.mp4                         
+                             '                                                  
+Animation 5: _MethodAnimation(VGroup of 10 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: _MethodAnimation(VGroup of 10 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 62.45it/s]Animation 5: _MethodAnimation(VGroup of 10 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 53.16it/s]                                                                                                        [10/13/26 16:29:50] INFO     Animation 5 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _1271860950_519303898.mp4'                         
+[10/13/26 16:29:53] INFO     Animation 6 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _2099584851_249600932.mp4'                         
+Animation 7: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/17 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects), etc.:  41%|████      | 7/17 [00:00<00:00, 63.47it/s]Animation 7: FadeIn(VGroup of 2 submobjects), etc.:  82%|████████▏ | 14/17 [00:00<00:00, 60.57it/s]                                                                                                                       INFO     Animation 7 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _123818766_1189422437.mp4'                         
+Animation 8: _MethodAnimation(VGroup of 10 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 8: _MethodAnimation(VGroup of 10 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 69.34it/s]Animation 8: _MethodAnimation(VGroup of 10 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 64.58it/s]                                                                                                        [10/13/26 16:29:54] INFO     Animation 8 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _1263920851_2162659941.mp4                         
+                             '                                                  
+[10/13/26 16:29:57] INFO     Animation 9 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _4027959413_610745536.mp4'                         
+Animation 10: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/17 [00:00<?, ?it/s]Animation 10: FadeIn(VGroup of 2 submobjects), etc.:  41%|████      | 7/17 [00:00<00:00, 63.25it/s]Animation 10: FadeIn(VGroup of 2 submobjects), etc.:  82%|████████▏ | 14/17 [00:00<00:00, 59.97it/s]                                                                                                                        INFO     Animation 10 : Partial     scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _863136681_3158316879.mp4'                         
+Animation 11: _MethodAnimation(VGroup of 10 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: _MethodAnimation(VGroup of 10 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 66.27it/s]Animation 11: _MethodAnimation(VGroup of 10 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 62.68it/s]                                                                                                         [10/13/26 16:29:58] INFO     Animation 11 : Partial     scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _2440571452_272312678.mp4'                         
+[10/13/26 16:30:00] INFO     Animation 12 : Partial     scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             04_Alternatives/1167814662                         
+                             _2733718997_2089774313.mp4                         
+                             '                                                  
+                    INFO     Combining to Movie file.   scene_file_writer.py:753
+                    INFO                                scene_file_writer.py:904
+                             File ready at                                      
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/B04_Alternatives.mp4'                         
+                                                                                
+                    INFO     Rendered B04_Alternatives              scene.py:278
+                             Played 13 animations                               
+You are using manim version v0.20.1, but version v0.22.0 is available.
+You should consider upgrading via pip install -U manim
+/Users/bapi/Desktop/assignment_two/brutalist.art/runtime/qc/manim_layout_audit.py:149: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  if float(mob.get_stroke_opacity()) <= 0.02:
+Animation 1: FadeIn(VGroup of 2 submobjects):   0%|          | 0/8 [00:00<?, ?it/s]                                                                                   Animation 2: _MethodAnimation(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                             Animation 4: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/11 [00:00<?, ?it/s]                                                                                          Animation 5: _MethodAnimation(VGroup of 10 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                              Animation 7: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/11 [00:00<?, ?it/s]                                                                                          Animation 8: _MethodAnimation(VGroup of 10 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                              Animation 10: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/11 [00:00<?, ?it/s]                                                                                           Animation 11: _MethodAnimation(VGroup of 10 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                               [audit] scenes: 18 snapshots → CLEAN
+[audit] report: /Users/bapi/Documents/info-7375-prompt-engineering-for-generative-ai/fall-2026/varun-t/final-project-film/layout_audit.md
+[run] rendering B07_Scope
+Manim Community v0.20.1
+
+Animation 0: FadeIn(VGroup of 2 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: FadeIn(VGroup of 2 submobjects):  58%|█████▊    | 7/12 [00:00<00:00, 64.41it/s]                                                                                            [10/13/26 16:30:03] INFO     Animation 0 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             07_Scope/1697911619_186422                         
+                             832_1689207859.mp4'                                
+Animation 1: _MethodAnimation(VGroup of 2 submobjects):   0%|          | 0/34 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects):  24%|██▎       | 8/34 [00:00<00:00, 69.76it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects):  44%|████▍     | 15/34 [00:00<00:00, 69.11it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects):  65%|██████▍   | 22/34 [00:00<00:00, 55.71it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects):  82%|████████▏ | 28/34 [00:00<00:00, 38.64it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects):  97%|█████████▋| 33/34 [00:00<00:00, 38.50it/s]                                                                                                       [10/13/26 16:30:05] INFO     Animation 1 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             07_Scope/1167814662_284376                         
+                             0539_2485880073.mp4'                               
+Animation 2: FadeIn(Text('in')):   0%|          | 0/10 [00:00<?, ?it/s]Animation 2: FadeIn(Text('in')):  70%|███████   | 7/10 [00:00<00:00, 68.56it/s]                                                                                                   INFO     Animation 2 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             07_Scope/1167814662_199768                         
+                             9595_3914805701.mp4'                               
+[10/13/26 16:30:08] INFO     Animation 3 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             07_Scope/1167814662_197174                         
+                             5897_1024180389.mp4'                               
+                    INFO     Animation 4 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             07_Scope/1167814662_158611                         
+                             2925_1117808109.mp4'                               
+Animation 5: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 63.08it/s]Animation 5: FadeIn(VGroup of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 58.38it/s]                                                                                                   [10/13/26 16:30:09] INFO     Animation 5 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             07_Scope/1167814662_303574                         
+                             7491_1529682695.mp4'                               
+Animation 6: _MethodAnimation(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 6: _MethodAnimation(VGroup of 3 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 65.22it/s]Animation 6: _MethodAnimation(VGroup of 3 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 61.86it/s]                                                                                                       [10/13/26 16:30:10] INFO     Animation 6 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             07_Scope/1167814662_928822                         
+                             989_630245515.mp4'                                 
+[10/13/26 16:30:13] INFO     Animation 7 : Partial      scene_file_writer.py:601
+                             movie file written in                              
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/partial_movie_files/B                         
+                             07_Scope/1167814662_182518                         
+                             261_2870392141.mp4'                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:753
+                    INFO                                scene_file_writer.py:904
+                             File ready at                                      
+                             '/Users/bapi/Documents/inf                         
+                             o-7375-prompt-engineering-                         
+                             for-generative-ai/fall-202                         
+                             6/varun-t/final-project-fi                         
+                             lm/media/videos/scenes/216                         
+                             0p24/B07_Scope.mp4'                                
+                                                                                
+                    INFO     Rendered B07_Scope                     scene.py:278
+                             Played 8 animations                                
+You are using manim version v0.20.1, but version v0.22.0 is available.
+You should consider upgrading via pip install -U manim
+Animation 0: FadeIn(VGroup of 2 submobjects):   0%|          | 0/8 [00:00<?, ?it/s]                                                                                   Animation 1: _MethodAnimation(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]                                                                                              Animation 2: FadeIn(Text('in')):   0%|          | 0/6 [00:00<?, ?it/s]                                                                      /Users/bapi/Desktop/assignment_two/brutalist.art/runtime/qc/manim_layout_audit.py:149: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  if float(mob.get_stroke_opacity()) <= 0.02:
+Animation 5: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                         Animation 6: _MethodAnimation(VGroup of 3 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                             [audit] scenes: 11 snapshots → CLEAN
+[audit] report: /Users/bapi/Documents/info-7375-prompt-engineering-for-generative-ai/fall-2026/varun-t/final-project-film/layout_audit.md
+[remotion] BIDEA: filled already (skip)
+[remotion] BDEFS: filled already (skip)
+[remotion] done — run `bash scripts/run.sh <REEL>` to compile the cut
+[art] compiled B04  MANIM    20.3s  ← B04.mp4
+[art] compiled B07  MANIM    14.1s  ← B07.mp4
+[art] motion histogram: graphic:12  remotion:2
+[art] SKIN LINT: BIDEA: palette=claude but the cold open is 'BrutalistHesitantWriter' — COLD OPEN LAW wants ClaudeComposerAsk
+[art] SKIN LINT: BOUT: palette=claude but the outro is 'un-annotated' — OUTRO LAW wants ClaudeTitleOutro
+[art] build stamp → beat_sheet.json (14/14 filled)
+[art] QC contact sheet → /Users/bapi/Documents/info-7375-prompt-engineering-for-generative-ai/fall-2026/varun-t/final-project-film/qc-sheet.png
+[art] wrote /Users/bapi/Documents/info-7375-prompt-engineering-for-generative-ai/fall-2026/varun-t/final-project-film/api-contract-detective-pitch-slate.mp4  (223.6s, audio: per-beat timeline (source audio preserved), drawtext: no — PIL overlays)
+[art] slots: 14/14 filled — BIDEA:VIDEO BDEFS:VIDEO B00:MANIM B01:MANIM B02:MANIM B03:MANIM B04:MANIM B05:MANIM B06:MANIM B07:MANIM B08:MANIM B09:MANIM B10:MANIM BOUT:MANIM
+[run] GATE V — frame-level visual QC on the compiled reel
+[gate-v] frames=28 BLOCKER=0 MAJOR=0 → /Users/bapi/Documents/info-7375-prompt-engineering-for-generative-ai/fall-2026/varun-t/final-project-film/./_qc/REPORT.md
+[run] done → /Users/bapi/Documents/info-7375-prompt-engineering-for-generative-ai/fall-2026/varun-t/final-project-film/.  (QC gates: on)
+[run] REVIEW built; no final exported. Use ./art final <reel> for a verified master.
+[run] any remaining slates are YOUR slots — see /Users/bapi/Documents/info-7375-prompt-engineering-for-generative-ai/fall-2026/varun-t/final-project-film/./SHOTLIST.md
+EXIT=0
