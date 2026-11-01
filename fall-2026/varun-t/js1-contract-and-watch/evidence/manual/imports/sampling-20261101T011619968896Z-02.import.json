@@ -1,0 +1,33 @@
+{
+  "export_id": "sampling-20261101T011619968896Z-02",
+  "plan_id": "sampling-20261101T011619968896Z",
+  "kind": "sampling",
+  "posting_id": "8826920002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 3,
+  "arm": null,
+  "split": null,
+  "request_text_sha256": "8bda15bbc6b793d0e10e5939a76d3e4ceaf24ebc42c9f8e51e942b900d1d876a",
+  "packet_file": "evidence/manual/packets/sampling-20261101T011619968896Z-02.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "manual_claude_ui",
+  "via_api": false,
+  "model_label": "Claude Sonnet",
+  "model_label_self_reported": true,
+  "fresh_conversation_attested_by_user": true,
+  "conversation_label": null,
+  "exported_at": "2026-11-01T01:21:19.036496+00:00",
+  "imported_at": "2026-11-01T01:23:04.841860+00:00",
+  "timestamps_note": "exported_at/imported_at are when the packet was exported and the reply imported here, not when Claude generated the reply.",
+  "response_sha256": "da47044f3e21e4d9f01184cfb720b0f7d21bdea846f3f2977f7ef871ad7f7c7d",
+  "response_text": "{“posting_id”:”8826920002\",”verdict”:”relevant”,”resume_evidence”:[{“field”:”target_roles”,”value”:”Frontend Engineer”},{“field”:”skills”,”value”:”React”},{“field”:”skills”,”value”:”TypeScript”},{“field”:”years_experience”,”value”:”4\"}],”posting_evidence”:[{“field”:”title”,”value”:”Senior Frontend Engineer”},{“field”:”description”,”value”:”Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript”},{“field”:”description”,”value”:”Design and ship moderately sized frontend features and improvements with minimal guidance”}],”justification”:”The candidate’s target_roles value “Frontend Engineer” matches the posting title “Senior Frontend Engineer”, and the skills values “React” and “TypeScript” appear in the description line “Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript”. The posting states no minimum number of years of experience, so the candidate’s years_experience value of 4 is not contradicted by a stated threshold. The senior-level scope, such as “Design and ship moderately sized frontend features and improvements with minimal guidance”, is a stretch at 4 years but plausible, and the role is a direct match for the candidate’s target role and core stack.”}\n",
+  "validation": {
+    "ok": false,
+    "errors": [
+      "invalid_json: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    ]
+  },
+  "judgment": null
+}

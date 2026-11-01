@@ -1,0 +1,18 @@
+{
+  "export_id": "experiment-dev-20261101T014203668774Z-05",
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "kind": "experiment",
+  "posting_id": "8871878002",
+  "prompt_name": "revision",
+  "prompt_sha256": "afae6ea2fc46deb7fcc9284ed90c62ba6e2f78b91105f4d59da611446925ecf3",
+  "trial": 1,
+  "arm": "revision",
+  "split": "dev",
+  "request_text_sha256": "35589e5336e7e4e746bd0801968d1e58e9e3211e92b314f4427424cc002da3e6",
+  "packet_file": "evidence/manual/packets/experiment-dev-20261101T014203668774Z-05.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "resume_view_sha256": "cd009b3c21af2158c708fa6000c5cbf4c2877b9d9c489d060a0d236a0c68a326",
+  "exported_at": "2026-11-01T01:55:50.455600+00:00",
+  "provenance": "manual_claude_ui"
+}

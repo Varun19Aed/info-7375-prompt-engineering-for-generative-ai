@@ -1,0 +1,63 @@
+{
+  "export_id": "experiment-dev-20261101T014203668774Z-02",
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "kind": "experiment",
+  "posting_id": "8826920002",
+  "prompt_name": "revision",
+  "prompt_sha256": "afae6ea2fc46deb7fcc9284ed90c62ba6e2f78b91105f4d59da611446925ecf3",
+  "trial": 1,
+  "arm": "revision",
+  "split": "dev",
+  "request_text_sha256": "74ff60cd1463c0b146bc69c620825d5fcb2182eaf566329c7a67f8ee659db93e",
+  "packet_file": "evidence/manual/packets/experiment-dev-20261101T014203668774Z-02.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "manual_claude_ui",
+  "via_api": false,
+  "model_label": "Claude Sonnet",
+  "model_label_self_reported": true,
+  "fresh_conversation_attested_by_user": true,
+  "conversation_label": null,
+  "exported_at": "2026-11-01T01:46:03.755290+00:00",
+  "imported_at": "2026-11-01T01:47:25.232565+00:00",
+  "timestamps_note": "exported_at/imported_at are when the packet was exported and the reply imported here, not when Claude generated the reply.",
+  "response_sha256": "5991ebda68808aa0e9a9c56e323e53d668afa6ec55c7905d46ba78e6a9e96684",
+  "response_text": "{\"posting_id\":\"8826920002\",\"verdict\":\"relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"skills\",\"value\":\"React\"},{\"field\":\"skills\",\"value\":\"TypeScript\"},{\"field\":\"years_experience\",\"value\":\"4\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Senior Frontend Engineer\"},{\"field\":\"description\",\"value\":\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\"}],\"justification\":\"The candidate's target_roles value \\\"Frontend Engineer\\\" matches the posting title \\\"Senior Frontend Engineer\\\". The candidate's skills include \\\"React\\\" and \\\"TypeScript\\\", which the description lists as \\\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\\\". The posting states no minimum number of years of experience, so the candidate's years_experience value of 4 does not trigger the disqualifying rule.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8826920002",
+    "verdict": "relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "skills",
+        "value": "React"
+      },
+      {
+        "field": "skills",
+        "value": "TypeScript"
+      },
+      {
+        "field": "years_experience",
+        "value": "4"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Senior Frontend Engineer"
+      },
+      {
+        "field": "description",
+        "value": "Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript"
+      }
+    ],
+    "justification": "The candidate's target_roles value \"Frontend Engineer\" matches the posting title \"Senior Frontend Engineer\". The candidate's skills include \"React\" and \"TypeScript\", which the description lists as \"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\". The posting states no minimum number of years of experience, so the candidate's years_experience value of 4 does not trigger the disqualifying rule."
+  }
+}

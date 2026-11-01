@@ -1,0 +1,16 @@
+[
+  "claude",
+  "-p",
+  "--model",
+  "sonnet",
+  "--no-session-persistence",
+  "--output-format",
+  "stream-json",
+  "--verbose",
+  "--restricted",
+  "--strict-mcp-config",
+  "--max-budget-usd",
+  "1.0",
+  "--tools",
+  ""
+]

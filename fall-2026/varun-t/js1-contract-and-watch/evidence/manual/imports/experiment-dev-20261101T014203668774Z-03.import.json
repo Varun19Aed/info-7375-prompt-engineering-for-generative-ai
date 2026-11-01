@@ -1,0 +1,67 @@
+{
+  "export_id": "experiment-dev-20261101T014203668774Z-03",
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "kind": "experiment",
+  "posting_id": "8899972002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 1,
+  "arm": "baseline",
+  "split": "dev",
+  "request_text_sha256": "f9ca38a6280de2579b59f684ed964a149bb0cb2fc1f558724b94d28f364b7d27",
+  "packet_file": "evidence/manual/packets/experiment-dev-20261101T014203668774Z-03.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "manual_claude_ui",
+  "via_api": false,
+  "model_label": "Claude Sonnet",
+  "model_label_self_reported": true,
+  "fresh_conversation_attested_by_user": true,
+  "conversation_label": null,
+  "exported_at": "2026-11-01T01:47:48.564942+00:00",
+  "imported_at": "2026-11-01T01:48:27.918654+00:00",
+  "timestamps_note": "exported_at/imported_at are when the packet was exported and the reply imported here, not when Claude generated the reply.",
+  "response_sha256": "0ead3a9ffdb1fc20add7bdeefbf84896f1dbf5ab9187b954a1ee9fa554dbd3ce",
+  "response_text": "{\"posting_id\":\"8899972002\",\"verdict\":\"not_relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"target_roles\",\"value\":\"Full Stack Engineer\"},{\"field\":\"target_roles\",\"value\":\"Web Developer\"},{\"field\":\"skills\",\"value\":\"JavaScript\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Engineering Manager, Tenant Scale: Gitaly\"},{\"field\":\"description\",\"value\":\"Experience managing engineering teams with direct reports, including hiring, performance management, and career development.\"},{\"field\":\"description\",\"value\":\"Hands-on background in version control systems, distributed systems, storage engines, or other low-level infrastructure domains\"}],\"justification\":\"The candidate's target_roles are \\\"Frontend Engineer\\\", \\\"Full Stack Engineer\\\" and \\\"Web Developer\\\", and their skills (e.g. \\\"JavaScript\\\") are web-focused, but the posting title is \\\"Engineering Manager, Tenant Scale: Gitaly\\\", a people-management role. The description asks for \\\"Experience managing engineering teams with direct reports, including hiring, performance management, and career development.\\\" and \\\"Hands-on background in version control systems, distributed systems, storage engines, or other low-level infrastructure domains\\\", none of which appear in the candidate's skills or target_roles. The posting states no minimum years of experience to compare against years_experience (4), but the management and low-level infrastructure focus does not match the candidate's target roles.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8899972002",
+    "verdict": "not_relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Full Stack Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Web Developer"
+      },
+      {
+        "field": "skills",
+        "value": "JavaScript"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Engineering Manager, Tenant Scale: Gitaly"
+      },
+      {
+        "field": "description",
+        "value": "Experience managing engineering teams with direct reports, including hiring, performance management, and career development."
+      },
+      {
+        "field": "description",
+        "value": "Hands-on background in version control systems, distributed systems, storage engines, or other low-level infrastructure domains"
+      }
+    ],
+    "justification": "The candidate's target_roles are \"Frontend Engineer\", \"Full Stack Engineer\" and \"Web Developer\", and their skills (e.g. \"JavaScript\") are web-focused, but the posting title is \"Engineering Manager, Tenant Scale: Gitaly\", a people-management role. The description asks for \"Experience managing engineering teams with direct reports, including hiring, performance management, and career development.\" and \"Hands-on background in version control systems, distributed systems, storage engines, or other low-level infrastructure domains\", none of which appear in the candidate's skills or target_roles. The posting states no minimum years of experience to compare against years_experience (4), but the management and low-level infrastructure focus does not match the candidate's target roles."
+  }
+}

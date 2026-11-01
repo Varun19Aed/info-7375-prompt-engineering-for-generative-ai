@@ -1,0 +1,33 @@
+{
+  "export_id": "sampling-20261101T011619968896Z-04",
+  "plan_id": "sampling-20261101T011619968896Z",
+  "kind": "sampling",
+  "posting_id": "8826965002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 4,
+  "arm": null,
+  "split": null,
+  "request_text_sha256": "a179a0f38a27f66455fa0b561495e0e92309c0c6d8c7168ff597c1e1040b69bc",
+  "packet_file": "evidence/manual/packets/sampling-20261101T011619968896Z-04.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "manual_claude_ui",
+  "via_api": false,
+  "model_label": "Claude Sonnet",
+  "model_label_self_reported": true,
+  "fresh_conversation_attested_by_user": true,
+  "conversation_label": null,
+  "exported_at": "2026-11-01T01:29:22.144640+00:00",
+  "imported_at": "2026-11-01T01:30:14.702637+00:00",
+  "timestamps_note": "exported_at/imported_at are when the packet was exported and the reply imported here, not when Claude generated the reply.",
+  "response_sha256": "64d246cc6e530444009647aade73489ede4ceeb9da1e3a0d90d0f3b0e313932a",
+  "response_text": "{“posting_id”:”8826965002\",”verdict”:”not_relevant”,”resume_evidence”:[{“field”:”years_experience”,”value”:”4\"},{“field”:”target_roles”,”value”:”Frontend Engineer”},{“field”:”skills”,”value”:”React”}],”posting_evidence”:[{“field”:”title”,”value”:”Staff Frontend Engineer”},{“field”:”description”,”value”:”A sustained record of technical leadership across teams or a broad product area.”},{“field”:”description”,”value”:”Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript”}],”justification”:”The candidate’s target_roles value “Frontend Engineer” and skills value “React” overlap with the posting title “Staff Frontend Engineer” and its description line “Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript”. However, the description requires “A sustained record of technical leadership across teams or a broad product area.” and “Deep frontend architecture and production experience in complex web applications.”, which is a staff-level seniority that does not match the candidate’s years_experience value of 4. The posting states no minimum number of years, so this judgment rests on the staff-level leadership requirements and not on a stated years threshold.”}\n",
+  "validation": {
+    "ok": false,
+    "errors": [
+      "invalid_json: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    ]
+  },
+  "judgment": null
+}

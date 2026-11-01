@@ -1,0 +1,93 @@
+{
+  "export_id": "experiment-heldout-20261101T020826257749Z-03",
+  "plan_id": "experiment-heldout-20261101T020826257749Z",
+  "kind": "experiment",
+  "posting_id": "8880999002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 1,
+  "arm": "baseline",
+  "split": "heldout",
+  "request_text_sha256": "87cdcebe5a6d99e02b2ce16b2763774335007b3e7fc264c886138ba4dd05809d",
+  "packet_file": "evidence/manual/packets/experiment-heldout-20261101T020826257749Z-03.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "model_label": "sonnet",
+  "exported_at": "2026-11-01T02:09:03.506837+00:00",
+  "imported_at": "2026-11-01T02:09:08.394262+00:00",
+  "response_sha256": "a2e275ca192b0217b6b3556f84e50f18b493b7a41af9825a9250dc8d663f6ab8",
+  "response_text": "{\"posting_id\":\"8880999002\",\"verdict\":\"not_relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"target_roles\",\"value\":\"Full Stack Engineer\"},{\"field\":\"target_roles\",\"value\":\"Web Developer\"},{\"field\":\"skills\",\"value\":\"React\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Customer Success Architect, Japan\"},{\"field\":\"description\",\"value\":\"Must be a Japanese citizen based in Japan\"},{\"field\":\"description\",\"value\":\"Mandatory Japanese (native or professional level) and English language proficiency\"}],\"justification\":\"The candidate's target_roles (Frontend Engineer, Full Stack Engineer, Web Developer) and skills (JavaScript, TypeScript, React, HTML, CSS, Node.js, Python) are web development focused, while the posting title 'Customer Success Architect, Japan' is a post-sales customer advisory role centered on CI/CD, DevSecOps and executive-level account management rather than building web frontends. The description also requires 'Must be a Japanese citizen based in Japan' and 'Mandatory Japanese (native or professional level) and English language proficiency', and expects a long career of enterprise account ownership that does not match the candidate's years_experience of 4 or the stated profile.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8880999002",
+    "verdict": "not_relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Full Stack Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Web Developer"
+      },
+      {
+        "field": "skills",
+        "value": "React"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Customer Success Architect, Japan"
+      },
+      {
+        "field": "description",
+        "value": "Must be a Japanese citizen based in Japan"
+      },
+      {
+        "field": "description",
+        "value": "Mandatory Japanese (native or professional level) and English language proficiency"
+      }
+    ],
+    "justification": "The candidate's target_roles (Frontend Engineer, Full Stack Engineer, Web Developer) and skills (JavaScript, TypeScript, React, HTML, CSS, Node.js, Python) are web development focused, while the posting title 'Customer Success Architect, Japan' is a post-sales customer advisory role centered on CI/CD, DevSecOps and executive-level account management rather than building web frontends. The description also requires 'Must be a Japanese citizen based in Japan' and 'Mandatory Japanese (native or professional level) and English language proficiency', and expects a long career of enterprise account ownership that does not match the candidate's years_experience of 4 or the stated profile."
+  },
+  "execution": "run_by_batch_run",
+  "model_label_self_reported": false,
+  "model_label_kind": "claude_code_cli_alias_requested",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "text",
+    "--tools",
+    ""
+  ],
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "returncode": 0,
+  "executed_started_at": "2026-11-01T02:09:03.616575+00:00",
+  "executed_finished_at": "2026-11-01T02:09:08.254825+00:00",
+  "anthropic_api_key_env_set": false,
+  "stderr_text": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "session_isolation": {
+    "separate_process_per_trial": true,
+    "no_session_persistence_flag": true,
+    "tools_disabled": true,
+    "stdin_only_packet": true,
+    "cwd": "fresh empty temporary directory"
+  },
+  "timestamps_note": "executed_started_at/executed_finished_at are when this tool ran the CLI process; imported_at is when the record was written.",
+  "note": "Run by the Claude Code CLI (`claude -p`): not the Claude app and not a direct Anthropic API call from this project. The CLI session still carries Claude Code's own system prompt and the user's Claude Code configuration, and the model label is the alias requested, not a resolved model ID."
+}

@@ -1,0 +1,18 @@
+{
+  "export_id": "replay-20261101T021551349957Z-03",
+  "plan_id": "replay-20261101T021551349957Z",
+  "kind": "replay",
+  "posting_id": "8646544002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 1,
+  "arm": null,
+  "split": null,
+  "request_text_sha256": "26f0c243be2f6c7dc7b2d8fd5c3d4a36813e3b429a5e4deb603549744e175a0e",
+  "packet_file": "evidence/manual/packets/replay-20261101T021551349957Z-03.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "resume_view_sha256": "cd009b3c21af2158c708fa6000c5cbf4c2877b9d9c489d060a0d236a0c68a326",
+  "exported_at": "2026-11-01T02:16:41.693826+00:00",
+  "provenance": "manual_claude_ui"
+}

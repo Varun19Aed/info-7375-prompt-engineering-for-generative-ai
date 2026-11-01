@@ -1,0 +1,12 @@
+{
+  "board": "gitlab",
+  "bytes": 3731814,
+  "content_type": "application/json",
+  "fetched_at": "2026-11-01T00:14:13.274591+00:00",
+  "file": "gitlab_20261101T001413274591Z.json",
+  "final_url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+  "http_status": 200,
+  "kind": "real_fetch",
+  "requested_url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+  "sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "labels_lock",
+  "labels_path": "labels/labels_v2.csv",
+  "sha256": "b50e974343eb8d552803488ac9558306c69f5af9a5cb3e8ef10fab749950f2a7",
+  "finalized_at": "2026-11-01T01:40:00.591671+00:00",
+  "reviewer": "Varun Tadimeti",
+  "attestation": "I personally reviewed and assigned every human_label in this file.",
+  "provenance": "self-attested by the person named in `reviewer`; not independently verifiable"
+}

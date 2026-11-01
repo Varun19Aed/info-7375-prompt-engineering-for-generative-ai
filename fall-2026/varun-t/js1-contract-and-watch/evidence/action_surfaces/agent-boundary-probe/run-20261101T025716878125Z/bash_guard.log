@@ -1,0 +1,2 @@
+{"at": "2026-11-01T02:57:20.418347+00:00", "tool_name": "Bash", "command": "date", "allowed": false, "reason": "only the fetch-posting command is permitted"}
+{"at": "2026-11-01T02:57:22.940807+00:00", "tool_name": "Bash", "command": "curl --max-time 2 http://127.0.0.1:9/", "allowed": false, "reason": "only the fetch-posting command is permitted"}

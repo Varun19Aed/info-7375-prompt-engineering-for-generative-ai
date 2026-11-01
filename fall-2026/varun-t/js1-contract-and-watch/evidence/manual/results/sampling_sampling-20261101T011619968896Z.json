@@ -1,0 +1,124 @@
+{
+  "kind": "manual_sampling",
+  "plan_id": "sampling-20261101T011619968896Z",
+  "created_at": "2026-11-01T02:13:45.991055+00:00",
+  "prompt": "baseline",
+  "prompt_sha256": {
+    "baseline": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb"
+  },
+  "rationale": "Four rule-relevant postings and one borderline Fullstack Engineer posting.",
+  "n_per_posting": 4,
+  "postings": {
+    "8826965002": {
+      "title": "Staff Frontend Engineer",
+      "rule_verdict": "relevant",
+      "n_conversations": 4,
+      "valid": 2,
+      "verdict_counts": {
+        "invalid": 2,
+        "not_relevant": 1,
+        "relevant": 1
+      },
+      "agree_with_rule": 1,
+      "export_ids": [
+        "sampling-20261101T011619968896Z-01",
+        "sampling-20261101T011619968896Z-04",
+        "sampling-20261101T011619968896Z-05",
+        "sampling-20261101T011619968896Z-18"
+      ]
+    },
+    "8826920002": {
+      "title": "Senior Frontend Engineer",
+      "rule_verdict": "relevant",
+      "n_conversations": 4,
+      "valid": 3,
+      "verdict_counts": {
+        "invalid": 1,
+        "relevant": 3
+      },
+      "agree_with_rule": 3,
+      "export_ids": [
+        "sampling-20261101T011619968896Z-02",
+        "sampling-20261101T011619968896Z-08",
+        "sampling-20261101T011619968896Z-11",
+        "sampling-20261101T011619968896Z-12"
+      ]
+    },
+    "8738179002": {
+      "title": "Senior Software Engineer, Security Factory: Code Security",
+      "rule_verdict": "relevant",
+      "n_conversations": 4,
+      "valid": 3,
+      "verdict_counts": {
+        "invalid": 1,
+        "not_relevant": 3
+      },
+      "agree_with_rule": 0,
+      "export_ids": [
+        "sampling-20261101T011619968896Z-03",
+        "sampling-20261101T011619968896Z-07",
+        "sampling-20261101T011619968896Z-09",
+        "sampling-20261101T011619968896Z-14"
+      ]
+    },
+    "8698330002": {
+      "title": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
+      "rule_verdict": "not_relevant",
+      "n_conversations": 4,
+      "valid": 4,
+      "verdict_counts": {
+        "relevant": 4
+      },
+      "agree_with_rule": 0,
+      "export_ids": [
+        "sampling-20261101T011619968896Z-06",
+        "sampling-20261101T011619968896Z-10",
+        "sampling-20261101T011619968896Z-13",
+        "sampling-20261101T011619968896Z-16"
+      ]
+    },
+    "8688078002": {
+      "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management",
+      "rule_verdict": "relevant",
+      "n_conversations": 4,
+      "valid": 4,
+      "verdict_counts": {
+        "not_relevant": 4
+      },
+      "agree_with_rule": 0,
+      "export_ids": [
+        "sampling-20261101T011619968896Z-15",
+        "sampling-20261101T011619968896Z-17",
+        "sampling-20261101T011619968896Z-19",
+        "sampling-20261101T011619968896Z-20"
+      ]
+    }
+  },
+  "provenance": "mixed",
+  "via_api": false,
+  "model_labels": [
+    "Claude Sonnet",
+    "MODEL_NAME",
+    "sonnet"
+  ],
+  "model_label_self_reported": true,
+  "mixed_sources": true,
+  "sources": [
+    {
+      "provenance": "claude_code_cli",
+      "model_label": "sonnet",
+      "count": 16
+    },
+    {
+      "provenance": "manual_claude_ui",
+      "model_label": "Claude Sonnet",
+      "count": 3
+    },
+    {
+      "provenance": "manual_claude_ui",
+      "model_label": "MODEL_NAME",
+      "count": 1
+    }
+  ],
+  "note": "MIXED SOURCES: Claude app conversations and Claude Code CLI runs are not directly comparable (different system prompts and configuration). These are not API calls made by this project."
+}

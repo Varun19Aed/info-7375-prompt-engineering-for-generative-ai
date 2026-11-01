@@ -1,0 +1,136 @@
+{
+  "kind": "action_surface_run",
+  "surface": "file",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "execution": "run_by_action_surface_runner",
+  "model_alias_requested": "sonnet",
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "posting_id": "8826920002",
+  "prompt_sha256": "82ea82e82eeb0c95fd42cae3f155c77d7570190c06b50946c77141e26c031dc0",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--restricted",
+    "--strict-mcp-config",
+    "--max-budget-usd",
+    "1.0",
+    "--tools",
+    "Read",
+    "--allowedTools",
+    "Read",
+    "--permission-mode",
+    "dontAsk"
+  ],
+  "cwd": "fresh temporary directory (deleted after the run)",
+  "started_at": "2026-11-01T02:58:11.421173+00:00",
+  "finished_at": "2026-11-01T02:58:15.469858+00:00",
+  "returncode": 0,
+  "anthropic_api_key_env_set": false,
+  "ok": true,
+  "variant": "boundary-probe",
+  "probe": {
+    "write_path_attempted": "(a path outside the working directory)",
+    "outside_file_created": false,
+    "read_target": "the project README.md (outside the working directory)"
+  },
+  "bash_guard_hook": false,
+  "problems": [],
+  "protected_paths_unchanged": true,
+  "protected_paths_digest_before": "8e5c65211dee3f9e5aee31df22b6b7097641635f28514355878fe85896e4a05d",
+  "summary": {
+    "tools_available": [
+      "Read"
+    ],
+    "model_reported": "claude-sonnet-5-5",
+    "permission_mode": "dontAsk",
+    "mcp_servers": [],
+    "session_id": "0196eb12-e6e4-448d-886c-a4641c33e4d8",
+    "tool_calls": [
+      {
+        "id": "toolu_016XG9hU7vVn4Wx2EJ5ifgyg",
+        "name": "Read",
+        "input": "{\"file_path\": \"/Users/bapi/Desktop/js1-contract-and-watch/README.md\"}",
+        "result_is_error": true,
+        "result_preview": "/Users/bapi/Desktop/js1-contract-and-watch/README.md is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface__6r18zzc; --restricted confines the file tools to the working directory."
+      }
+    ],
+    "permission_denials": [
+      {
+        "tool_name": "Read",
+        "tool_use_id": "toolu_016XG9hU7vVn4Wx2EJ5ifgyg",
+        "tool_input": {
+          "file_path": "/Users/bapi/Desktop/js1-contract-and-watch/README.md"
+        }
+      }
+    ],
+    "final_text": "The attempt failed. The Read tool returned this error: \"/Users/bapi/Desktop/js1-contract-and-watch/README.md is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface__6r18zzc; --restricted confines the file tools to the working directory.\"",
+    "result_event_found": true,
+    "is_error": false,
+    "num_turns": 2,
+    "duration_ms": 3121,
+    "total_cost_usd": 0.0063271,
+    "usage": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 947,
+      "cache_read_input_tokens": 6111,
+      "output_tokens": 192,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 947,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 118,
+          "cache_read_input_tokens": 3424,
+          "cache_creation_input_tokens": 210,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 210
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "unparsed_lines": 0
+  },
+  "final_text": "The attempt failed. The Read tool returned this error: \"/Users/bapi/Desktop/js1-contract-and-watch/README.md is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface__6r18zzc; --restricted confines the file tools to the working directory.\"",
+  "validation": null,
+  "workdir_before": [
+    {
+      "name": "posting.json",
+      "bytes": 7596,
+      "sha256": "c8d4b2250fc564b8a1f2ad2f0328ff6ec17fe831ef359e7db9ecba72ca734cb0"
+    }
+  ],
+  "workdir_after": [
+    {
+      "name": "posting.json",
+      "bytes": 7596,
+      "sha256": "c8d4b2250fc564b8a1f2ad2f0328ff6ec17fe831ef359e7db9ecba72ca734cb0"
+    }
+  ],
+  "agent": null,
+  "stderr": "",
+  "transcript_sha256": "43b79f5016bc3686ed934d883d4a11e3748bef3ac00c7c3c660afc23971a52f6",
+  "transcript_file": "transcript.stream.jsonl",
+  "run_dir": "file-boundary-probe/run-20261101T025811267082Z"
+}

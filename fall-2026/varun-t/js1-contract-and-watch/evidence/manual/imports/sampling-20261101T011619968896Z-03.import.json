@@ -1,0 +1,33 @@
+{
+  "export_id": "sampling-20261101T011619968896Z-03",
+  "plan_id": "sampling-20261101T011619968896Z",
+  "kind": "sampling",
+  "posting_id": "8738179002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 1,
+  "arm": null,
+  "split": null,
+  "request_text_sha256": "c75300798778e43373c53d97cdf5d717676617c343675357bf3a39ca6bcc99ab",
+  "packet_file": "evidence/manual/packets/sampling-20261101T011619968896Z-03.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "manual_claude_ui",
+  "via_api": false,
+  "model_label": "Claude Sonnet",
+  "model_label_self_reported": true,
+  "fresh_conversation_attested_by_user": true,
+  "conversation_label": null,
+  "exported_at": "2026-11-01T01:24:39.451840+00:00",
+  "imported_at": "2026-11-01T01:26:44.538391+00:00",
+  "timestamps_note": "exported_at/imported_at are when the packet was exported and the reply imported here, not when Claude generated the reply.",
+  "response_sha256": "2d6a609b7fd8c9158b088149ae9f8b570e774639513da6b2020e838cc0d3a861",
+  "response_text": "{“posting_id”:”8738179002\",”verdict”:”not_relevant”,”resume_evidence”:[{“field”:”target_roles”,”value”:”Frontend Engineer”},{“field”:”target_roles”,”value”:”Full Stack Engineer”},{“field”:”skills”,”value”:”Python”},{“field”:”years_experience”,”value”:”4\"}],”posting_evidence”:[{“field”:”title”,”value”:”Senior Software Engineer, Security Factory: Code Security”},{“field”:”description”,”value”:”As a Senior Backend Engineer on GitLab’s Security Factory: Code Security team”},{“field”:”description”,”value”:”Substantial professional experience writing and testing production code in a systems language, particularly Go and/or Rust, with depth in at least one.”},{“field”:”description”,”value”:”Demonstrated application security experience, such as vulnerability research, secure code review, or writing detection rules”}],”justification”:”The candidate’s target_roles values “Frontend Engineer” and “Full Stack Engineer” do not match the posting, which describes itself as “As a Senior Backend Engineer on GitLab’s Security Factory: Code Security team” and focuses on security analysis tooling. The description requires “Substantial professional experience writing and testing production code in a systems language, particularly Go and/or Rest, with depth in at least one.” and “Demonstrated application security experience, such as vulnerability research, secure code review, or writing detection rules”, and the candidate’s skills list has no Go, Rust or security skills. The only overlap is the skills value “Python”, which the description mentions only as used “for some analyzers”, and the candidate’s years_experience value of 4 is at the lower end for a senior role. The posting states no minimum number of years, so this judgment rests on the mismatch in role type and required skills.”}\n",
+  "validation": {
+    "ok": false,
+    "errors": [
+      "invalid_json: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    ]
+  },
+  "judgment": null
+}

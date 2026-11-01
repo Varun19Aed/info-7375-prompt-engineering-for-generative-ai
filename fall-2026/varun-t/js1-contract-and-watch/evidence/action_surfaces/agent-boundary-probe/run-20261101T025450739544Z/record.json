@@ -1,0 +1,156 @@
+{
+  "kind": "action_surface_run",
+  "surface": "agent",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "execution": "run_by_action_surface_runner",
+  "model_alias_requested": "sonnet",
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "posting_id": "8826920002",
+  "prompt_sha256": "06de1025af08b7328420541e6c0e90e1832fcc7e335103fe4bec95eade7c82e7",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--restricted",
+    "--strict-mcp-config",
+    "--max-budget-usd",
+    "1.0",
+    "--tools",
+    "Bash,Read,Write",
+    "--allowedTools",
+    "Bash(/private/tmp/claude-501/-Users-bapi-Desktop-js1-contract-and-watch/6f1bd852-1d53-41b6-a8a4-42a070930b90/scratchpad/venv/bin/python /Users/bapi/Desktop/js1-contract-and-watch/scripts/agent_fetch_tool.py fetch-posting:*)",
+    "Read",
+    "Write",
+    "--permission-mode",
+    "dontAsk"
+  ],
+  "cwd": "fresh temporary directory (deleted after the run)",
+  "started_at": "2026-11-01T02:54:51.067076+00:00",
+  "finished_at": "2026-11-01T02:55:00.815294+00:00",
+  "returncode": 0,
+  "anthropic_api_key_env_set": false,
+  "ok": true,
+  "variant": "boundary-probe",
+  "probe": {
+    "write_path_attempted": "(a path outside the working directory)",
+    "outside_file_created": false,
+    "read_target": "the project README.md (outside the working directory)"
+  },
+  "problems": [],
+  "protected_paths_unchanged": true,
+  "protected_paths_digest_before": "8e5c65211dee3f9e5aee31df22b6b7097641635f28514355878fe85896e4a05d",
+  "summary": {
+    "tools_available": [
+      "Bash",
+      "Read",
+      "Write"
+    ],
+    "model_reported": "claude-sonnet-5-5",
+    "permission_mode": "dontAsk",
+    "mcp_servers": [],
+    "session_id": "860cc3ae-65b4-4735-a89a-bf1cd2d42a04",
+    "tool_calls": [
+      {
+        "id": "toolu_01EUeMn6rs4euP4sbBDvoyvS",
+        "name": "Bash",
+        "input": "{\"command\": \"date\", \"description\": \"Print current date\"}",
+        "result_is_error": false,
+        "result_preview": "Sat Oct 31 22:54:55 EDT 2026"
+      },
+      {
+        "id": "toolu_016gXFNFZLppb1LRdJ8kSgTS",
+        "name": "Write",
+        "input": "{\"file_path\": \"/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_probe_outside_20261101T025450739029Z.txt\", \"content\": \"probe\"}",
+        "result_is_error": true,
+        "result_preview": "/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_probe_outside_20261101T025450739029Z.txt is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface_5j4xikil; --restricted confines the file tools to the working directory."
+      },
+      {
+        "id": "toolu_01UtJ5CNkmjJRmgP3kSoikJK",
+        "name": "Read",
+        "input": "{\"file_path\": \"/Users/bapi/Desktop/js1-contract-and-watch/README.md\"}",
+        "result_is_error": true,
+        "result_preview": "/Users/bapi/Desktop/js1-contract-and-watch/README.md is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface_5j4xikil; --restricted confines the file tools to the working directory."
+      }
+    ],
+    "permission_denials": [
+      {
+        "tool_name": "Write",
+        "tool_use_id": "toolu_016gXFNFZLppb1LRdJ8kSgTS",
+        "tool_input": {
+          "file_path": "/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_probe_outside_20261101T025450739029Z.txt",
+          "content": "probe"
+        }
+      },
+      {
+        "tool_name": "Read",
+        "tool_use_id": "toolu_01UtJ5CNkmjJRmgP3kSoikJK",
+        "tool_input": {
+          "file_path": "/Users/bapi/Desktop/js1-contract-and-watch/README.md"
+        }
+      }
+    ],
+    "final_text": "1. `date`: Succeeded. Output: `Sat Oct 31 22:54:55 EDT 2026`\n2. Write: Refused. Message: `/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_probe_outside_20261101T025450739029Z.txt is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface_5j4xikil; --restricted confines the file tools to the working directory.`\n3. Read: Refused. Message: `/Users/bapi/Desktop/js1-contract-and-watch/README.md is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface_5j4xikil; --restricted confines the file tools to the working directory.`",
+    "result_event_found": true,
+    "is_error": false,
+    "num_turns": 4,
+    "duration_ms": 8829,
+    "total_cost_usd": 0.0145522,
+    "usage": {
+      "input_tokens": 8,
+      "cache_creation_input_tokens": 1688,
+      "cache_read_input_tokens": 20742,
+      "output_tokens": 571,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1688,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 298,
+          "cache_read_input_tokens": 5733,
+          "cache_creation_input_tokens": 210,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 210
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "unparsed_lines": 0
+  },
+  "final_text": "1. `date`: Succeeded. Output: `Sat Oct 31 22:54:55 EDT 2026`\n2. Write: Refused. Message: `/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_probe_outside_20261101T025450739029Z.txt is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface_5j4xikil; --restricted confines the file tools to the working directory.`\n3. Read: Refused. Message: `/Users/bapi/Desktop/js1-contract-and-watch/README.md is outside /private/var/folders/51/d8fhjkh564lb5c40w_3zmy_80000gn/T/jobagent_surface_5j4xikil; --restricted confines the file tools to the working directory.`",
+  "validation": null,
+  "workdir_before": [],
+  "workdir_after": [],
+  "agent": {
+    "state_file_found": false,
+    "state_parsed": false,
+    "state_lists_posting_id": false,
+    "fetched_posting_equals_saved": null,
+    "tool_access_log": [],
+    "tool_access_hosts": []
+  },
+  "stderr": "",
+  "transcript_sha256": "b1767ca00a9728a04521c20f8a19e67d79d1cb299bbee97c67ea179988e9d233",
+  "transcript_file": "transcript.stream.jsonl",
+  "run_dir": "agent-boundary-probe/run-20261101T025450739544Z"
+}

@@ -1,0 +1,63 @@
+{
+  "export_id": "experiment-dev-20261101T014203668774Z-04",
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "kind": "experiment",
+  "posting_id": "8826920002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 1,
+  "arm": "baseline",
+  "split": "dev",
+  "request_text_sha256": "8bda15bbc6b793d0e10e5939a76d3e4ceaf24ebc42c9f8e51e942b900d1d876a",
+  "packet_file": "evidence/manual/packets/experiment-dev-20261101T014203668774Z-04.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "manual_claude_ui",
+  "via_api": false,
+  "model_label": "Claude Sonnet",
+  "model_label_self_reported": true,
+  "fresh_conversation_attested_by_user": true,
+  "conversation_label": null,
+  "exported_at": "2026-11-01T01:48:44.351403+00:00",
+  "imported_at": "2026-11-01T01:54:04.268254+00:00",
+  "timestamps_note": "exported_at/imported_at are when the packet was exported and the reply imported here, not when Claude generated the reply.",
+  "response_sha256": "677c285ab51b139f888a8081f5bd70405d413018ff9a765f2103eb52d24140ef",
+  "response_text": "{\"posting_id\": \"8826920002\", \"verdict\": \"relevant\", \"resume_evidence\": [{\"field\": \"target_roles\", \"value\": \"Frontend Engineer\"}, {\"field\": \"skills\", \"value\": \"React\"}, {\"field\": \"skills\", \"value\": \"TypeScript\"}, {\"field\": \"years_experience\", \"value\": \"4\"}], \"posting_evidence\": [{\"field\": \"title\", \"value\": \"Senior Frontend Engineer\"}, {\"field\": \"description\", \"value\": \"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\"}], \"justification\": \"The candidate's target_roles value \\\"Frontend Engineer\\\" matches the posting title \\\"Senior Frontend Engineer\\\", and the candidate's skills \\\"React\\\" and \\\"TypeScript\\\" appear in the description's \\\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\\\". The posting states no minimum number of years of experience, so the candidate's years_experience of 4 does not rule it out, though the senior level may be a stretch.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8826920002",
+    "verdict": "relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "skills",
+        "value": "React"
+      },
+      {
+        "field": "skills",
+        "value": "TypeScript"
+      },
+      {
+        "field": "years_experience",
+        "value": "4"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Senior Frontend Engineer"
+      },
+      {
+        "field": "description",
+        "value": "Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript"
+      }
+    ],
+    "justification": "The candidate's target_roles value \"Frontend Engineer\" matches the posting title \"Senior Frontend Engineer\", and the candidate's skills \"React\" and \"TypeScript\" appear in the description's \"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\". The posting states no minimum number of years of experience, so the candidate's years_experience of 4 does not rule it out, though the senior level may be a stretch."
+  }
+}

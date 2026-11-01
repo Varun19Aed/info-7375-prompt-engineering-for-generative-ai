@@ -1,0 +1,93 @@
+{
+  "export_id": "experiment-heldout-20261101T020826257749Z-02",
+  "plan_id": "experiment-heldout-20261101T020826257749Z",
+  "kind": "experiment",
+  "posting_id": "8808549002",
+  "prompt_name": "revision",
+  "prompt_sha256": "afae6ea2fc46deb7fcc9284ed90c62ba6e2f78b91105f4d59da611446925ecf3",
+  "trial": 1,
+  "arm": "revision",
+  "split": "heldout",
+  "request_text_sha256": "e8d00eb2c9832df049a4d44e62e6b22903d782367fcace334857684116813fab",
+  "packet_file": "evidence/manual/packets/experiment-heldout-20261101T020826257749Z-02.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "model_label": "sonnet",
+  "exported_at": "2026-11-01T02:08:58.692246+00:00",
+  "imported_at": "2026-11-01T02:09:03.506365+00:00",
+  "response_sha256": "9cfb414870610b3feb1bdcb049ff00ff654b7a5468848db1f8469ccdcda66d7a",
+  "response_text": "{\"posting_id\":\"8808549002\",\"verdict\":\"not_relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"target_roles\",\"value\":\"Full Stack Engineer\"},{\"field\":\"target_roles\",\"value\":\"Web Developer\"},{\"field\":\"skills\",\"value\":\"Python\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Senior Customer Success Engineer, Japan\"},{\"field\":\"description\",\"value\":\"Must be based in Japan, with full working rights in Japan\"},{\"field\":\"description\",\"value\":\"Must be fluent in Japanese and English\"}],\"justification\":\"The candidate's target_roles are \\\"Frontend Engineer\\\", \\\"Full Stack Engineer\\\" and \\\"Web Developer\\\", while the posting title is \\\"Senior Customer Success Engineer, Japan\\\", a customer-facing technical advisory role focused on DevSecOps consultancy, workshops and renewals support rather than building web applications. The candidate's skills (e.g. \\\"Python\\\") are not what the description emphasizes, and nothing in the candidate profile shows the location or language requirements are met: the description states \\\"Must be based in Japan, with full working rights in Japan\\\" and \\\"Must be fluent in Japanese and English\\\". With years_experience of 4 and no stated minimum years in the posting, experience is not the blocker, but the role mismatch and eligibility requirements make it not relevant.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8808549002",
+    "verdict": "not_relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Full Stack Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Web Developer"
+      },
+      {
+        "field": "skills",
+        "value": "Python"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Senior Customer Success Engineer, Japan"
+      },
+      {
+        "field": "description",
+        "value": "Must be based in Japan, with full working rights in Japan"
+      },
+      {
+        "field": "description",
+        "value": "Must be fluent in Japanese and English"
+      }
+    ],
+    "justification": "The candidate's target_roles are \"Frontend Engineer\", \"Full Stack Engineer\" and \"Web Developer\", while the posting title is \"Senior Customer Success Engineer, Japan\", a customer-facing technical advisory role focused on DevSecOps consultancy, workshops and renewals support rather than building web applications. The candidate's skills (e.g. \"Python\") are not what the description emphasizes, and nothing in the candidate profile shows the location or language requirements are met: the description states \"Must be based in Japan, with full working rights in Japan\" and \"Must be fluent in Japanese and English\". With years_experience of 4 and no stated minimum years in the posting, experience is not the blocker, but the role mismatch and eligibility requirements make it not relevant."
+  },
+  "execution": "run_by_batch_run",
+  "model_label_self_reported": false,
+  "model_label_kind": "claude_code_cli_alias_requested",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "text",
+    "--tools",
+    ""
+  ],
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "returncode": 0,
+  "executed_started_at": "2026-11-01T02:08:58.805344+00:00",
+  "executed_finished_at": "2026-11-01T02:09:03.365920+00:00",
+  "anthropic_api_key_env_set": false,
+  "stderr_text": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "session_isolation": {
+    "separate_process_per_trial": true,
+    "no_session_persistence_flag": true,
+    "tools_disabled": true,
+    "stdin_only_packet": true,
+    "cwd": "fresh empty temporary directory"
+  },
+  "timestamps_note": "executed_started_at/executed_finished_at are when this tool ran the CLI process; imported_at is when the record was written.",
+  "note": "Run by the Claude Code CLI (`claude -p`): not the Claude app and not a direct Anthropic API call from this project. The CLI session still carries Claude Code's own system prompt and the user's Claude Code configuration, and the model label is the alias requested, not a resolved model ID."
+}

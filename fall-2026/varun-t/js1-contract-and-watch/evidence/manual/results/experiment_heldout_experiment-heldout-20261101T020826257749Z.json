@@ -1,0 +1,208 @@
+{
+  "kind": "manual_prompt_experiment",
+  "plan_id": "experiment-heldout-20261101T020826257749Z",
+  "split": "heldout",
+  "created_at": "2026-11-01T02:10:51.836468+00:00",
+  "labels_sha256": "b50e974343eb8d552803488ac9558306c69f5af9a5cb3e8ef10fab749950f2a7",
+  "prompt_sha256": {
+    "baseline": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+    "revision": "afae6ea2fc46deb7fcc9284ed90c62ba6e2f78b91105f4d59da611446925ecf3"
+  },
+  "arms": {
+    "baseline": {
+      "scores": {
+        "n": 10,
+        "valid": 10,
+        "correct": 10,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 10
+        }
+      },
+      "per_posting": [
+        {
+          "posting_id": "8688078002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-19",
+          "errors": []
+        },
+        {
+          "posting_id": "8739391002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-15",
+          "errors": []
+        },
+        {
+          "posting_id": "8808549002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-04",
+          "errors": []
+        },
+        {
+          "posting_id": "8826965002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-09",
+          "errors": []
+        },
+        {
+          "posting_id": "8845277002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-18",
+          "errors": []
+        },
+        {
+          "posting_id": "8859224002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-12",
+          "errors": []
+        },
+        {
+          "posting_id": "8880947002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-10",
+          "errors": []
+        },
+        {
+          "posting_id": "8880999002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-03",
+          "errors": []
+        },
+        {
+          "posting_id": "8883003002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-16",
+          "errors": []
+        },
+        {
+          "posting_id": "8922013002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-08",
+          "errors": []
+        }
+      ]
+    },
+    "revision": {
+      "scores": {
+        "n": 10,
+        "valid": 10,
+        "correct": 9,
+        "accuracy_all": 0.9,
+        "accuracy_valid_only": 0.9,
+        "confusion": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 9
+        }
+      },
+      "per_posting": [
+        {
+          "posting_id": "8688078002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-13",
+          "errors": []
+        },
+        {
+          "posting_id": "8739391002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-20",
+          "errors": []
+        },
+        {
+          "posting_id": "8808549002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-02",
+          "errors": []
+        },
+        {
+          "posting_id": "8826965002",
+          "human_label": "not_relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-17",
+          "errors": []
+        },
+        {
+          "posting_id": "8845277002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-05",
+          "errors": []
+        },
+        {
+          "posting_id": "8859224002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-14",
+          "errors": []
+        },
+        {
+          "posting_id": "8880947002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-06",
+          "errors": []
+        },
+        {
+          "posting_id": "8880999002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-07",
+          "errors": []
+        },
+        {
+          "posting_id": "8883003002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-11",
+          "errors": []
+        },
+        {
+          "posting_id": "8922013002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-heldout-20261101T020826257749Z-01",
+          "errors": []
+        }
+      ]
+    }
+  },
+  "paired": {
+    "both_correct": 9,
+    "baseline_only_correct": 1,
+    "revision_only_correct": 0,
+    "neither_correct": 0
+  },
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "model_labels": [
+    "sonnet"
+  ],
+  "model_label_self_reported": false,
+  "mixed_sources": false,
+  "sources": [
+    {
+      "provenance": "claude_code_cli",
+      "model_label": "sonnet",
+      "count": 20
+    }
+  ],
+  "note": "Claude Code CLI executions (`claude -p`): not the Claude app and not direct Anthropic API calls from this project. Model labels are CLI aliases, not resolved model IDs; replies imported from outside this tool are self-reported."
+}

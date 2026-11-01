@@ -1,0 +1,41 @@
+# --- secrets and real personal data: never commit ---
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+data/resume.real*.json
+data/*.real.json
+labels/*.real.csv
+
+# --- virtual environments and caches ---
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- temporary / editor / OS files ---
+*.tmp
+*.log
+# the action-surface access and guard logs are required evidence, so they are NOT ignored
+!evidence/**/*.log
+*.swp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- build output (the final ZIP is built on purpose, outside the repo) ---
+*.zip
+
+# NOT ignored on purpose, these are required evidence:
+#   evidence/ (raw fetches + .meta.json, constructed, replay, model_calls, experiments, reports)
+#   state.json, labels/labels.csv, data/resume.json (fictional), prompts/

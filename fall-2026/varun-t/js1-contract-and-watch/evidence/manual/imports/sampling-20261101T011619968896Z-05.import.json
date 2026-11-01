@@ -1,0 +1,89 @@
+{
+  "export_id": "sampling-20261101T011619968896Z-05",
+  "plan_id": "sampling-20261101T011619968896Z",
+  "kind": "sampling",
+  "posting_id": "8826965002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 3,
+  "arm": null,
+  "split": null,
+  "request_text_sha256": "a179a0f38a27f66455fa0b561495e0e92309c0c6d8c7168ff597c1e1040b69bc",
+  "packet_file": "evidence/manual/packets/sampling-20261101T011619968896Z-05.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "model_label": "sonnet",
+  "exported_at": "2026-11-01T02:11:42.692494+00:00",
+  "imported_at": "2026-11-01T02:11:48.624874+00:00",
+  "response_sha256": "7ee4de86e98f1dcc6b1264958019409ba6034d5a77e6a47929bc28ee310817c0",
+  "response_text": "{\"posting_id\":\"8826965002\",\"verdict\":\"relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"skills\",\"value\":\"TypeScript\"},{\"field\":\"skills\",\"value\":\"React\"},{\"field\":\"years_experience\",\"value\":\"4\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Staff Frontend Engineer\"},{\"field\":\"description\",\"value\":\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\"}],\"justification\":\"The posting title \\\"Staff Frontend Engineer\\\" matches the candidate's target_roles value \\\"Frontend Engineer\\\", and the description lists \\\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\\\", which overlaps the candidate's skills \\\"TypeScript\\\" and \\\"React\\\". The posting states no minimum years of experience, though the staff-level scope (\\\"A sustained record of technical leadership across teams or a broad product area\\\") is a stretch for the candidate's years_experience of 4; the role is still on-target for their frontend focus, so it is judged relevant with that seniority caveat.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8826965002",
+    "verdict": "relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "skills",
+        "value": "TypeScript"
+      },
+      {
+        "field": "skills",
+        "value": "React"
+      },
+      {
+        "field": "years_experience",
+        "value": "4"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Staff Frontend Engineer"
+      },
+      {
+        "field": "description",
+        "value": "Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript"
+      }
+    ],
+    "justification": "The posting title \"Staff Frontend Engineer\" matches the candidate's target_roles value \"Frontend Engineer\", and the description lists \"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\", which overlaps the candidate's skills \"TypeScript\" and \"React\". The posting states no minimum years of experience, though the staff-level scope (\"A sustained record of technical leadership across teams or a broad product area\") is a stretch for the candidate's years_experience of 4; the role is still on-target for their frontend focus, so it is judged relevant with that seniority caveat."
+  },
+  "execution": "run_by_batch_run",
+  "model_label_self_reported": false,
+  "model_label_kind": "claude_code_cli_alias_requested",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "text",
+    "--tools",
+    ""
+  ],
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "returncode": 0,
+  "executed_started_at": "2026-11-01T02:11:42.805171+00:00",
+  "executed_finished_at": "2026-11-01T02:11:48.488074+00:00",
+  "anthropic_api_key_env_set": false,
+  "stderr_text": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "session_isolation": {
+    "separate_process_per_trial": true,
+    "no_session_persistence_flag": true,
+    "tools_disabled": true,
+    "stdin_only_packet": true,
+    "cwd": "fresh empty temporary directory"
+  },
+  "timestamps_note": "executed_started_at/executed_finished_at are when this tool ran the CLI process; imported_at is when the record was written.",
+  "note": "Run by the Claude Code CLI (`claude -p`): not the Claude app and not a direct Anthropic API call from this project. The CLI session still carries Claude Code's own system prompt and the user's Claude Code configuration, and the model label is the alias requested, not a resolved model ID."
+}

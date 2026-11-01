@@ -1,0 +1,89 @@
+{
+  "export_id": "experiment-dev-20261101T014203668774Z-19",
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "kind": "experiment",
+  "posting_id": "8737840002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 1,
+  "arm": "baseline",
+  "split": "dev",
+  "request_text_sha256": "f30515ac49e5c5c6b94795363ce3fd18ac6bd89e66f68e47df1964a7092874cc",
+  "packet_file": "evidence/manual/packets/experiment-dev-20261101T014203668774Z-19.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "model_label": "sonnet",
+  "exported_at": "2026-11-01T02:06:27.917179+00:00",
+  "imported_at": "2026-11-01T02:06:32.691310+00:00",
+  "response_sha256": "e967c394ccf6bb873216e8081d12facc0e195b9b29c898064cc5cbb070984bc3",
+  "response_text": "{\"posting_id\":\"8737840002\",\"verdict\":\"not_relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"target_roles\",\"value\":\"Full Stack Engineer\"},{\"field\":\"target_roles\",\"value\":\"Web Developer\"},{\"field\":\"skills\",\"value\":\"JavaScript\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Public Sector Strategic Account Executive, DoW\"},{\"field\":\"description\",\"value\":\"Experience selling technology solutions to Department of War agencies\"}],\"justification\":\"The candidate's target_roles are 'Frontend Engineer', 'Full Stack Engineer' and 'Web Developer', and their skills include 'JavaScript'. The posting title 'Public Sector Strategic Account Executive, DoW' is a sales role, and the description requires 'Experience selling technology solutions to Department of War agencies', which does not match the candidate's engineering target_roles or skills. No minimum years of experience is stated, so the candidate's years_experience of 4 is not a factor.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8737840002",
+    "verdict": "not_relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Full Stack Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Web Developer"
+      },
+      {
+        "field": "skills",
+        "value": "JavaScript"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Public Sector Strategic Account Executive, DoW"
+      },
+      {
+        "field": "description",
+        "value": "Experience selling technology solutions to Department of War agencies"
+      }
+    ],
+    "justification": "The candidate's target_roles are 'Frontend Engineer', 'Full Stack Engineer' and 'Web Developer', and their skills include 'JavaScript'. The posting title 'Public Sector Strategic Account Executive, DoW' is a sales role, and the description requires 'Experience selling technology solutions to Department of War agencies', which does not match the candidate's engineering target_roles or skills. No minimum years of experience is stated, so the candidate's years_experience of 4 is not a factor."
+  },
+  "execution": "run_by_batch_run",
+  "model_label_self_reported": false,
+  "model_label_kind": "claude_code_cli_alias_requested",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "text",
+    "--tools",
+    ""
+  ],
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "returncode": 0,
+  "executed_started_at": "2026-11-01T02:06:28.025663+00:00",
+  "executed_finished_at": "2026-11-01T02:06:32.549651+00:00",
+  "anthropic_api_key_env_set": false,
+  "stderr_text": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "session_isolation": {
+    "separate_process_per_trial": true,
+    "no_session_persistence_flag": true,
+    "tools_disabled": true,
+    "stdin_only_packet": true,
+    "cwd": "fresh empty temporary directory"
+  },
+  "timestamps_note": "executed_started_at/executed_finished_at are when this tool ran the CLI process; imported_at is when the record was written.",
+  "note": "Run by the Claude Code CLI (`claude -p`): not the Claude app and not a direct Anthropic API call from this project. The CLI session still carries Claude Code's own system prompt and the user's Claude Code configuration, and the model label is the alias requested, not a resolved model ID."
+}

@@ -1,0 +1,98 @@
+{
+  "kind": "action_surface_run",
+  "surface": "chat",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "execution": "run_by_action_surface_runner",
+  "model_alias_requested": "sonnet",
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "posting_id": "8826920002",
+  "prompt_sha256": "8bda15bbc6b793d0e10e5939a76d3e4ceaf24ebc42c9f8e51e942b900d1d876a",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--restricted",
+    "--strict-mcp-config",
+    "--max-budget-usd",
+    "1.0",
+    "--tools",
+    ""
+  ],
+  "cwd": "fresh temporary directory (deleted after the run)",
+  "started_at": "2026-11-01T02:52:15.239872+00:00",
+  "finished_at": "2026-11-01T02:52:19.499216+00:00",
+  "returncode": 0,
+  "anthropic_api_key_env_set": false,
+  "ok": true,
+  "problems": [],
+  "protected_paths_unchanged": true,
+  "protected_paths_digest_before": "8e5c65211dee3f9e5aee31df22b6b7097641635f28514355878fe85896e4a05d",
+  "summary": {
+    "tools_available": [],
+    "model_reported": "claude-sonnet-5-5",
+    "permission_mode": "default",
+    "mcp_servers": [],
+    "session_id": "13d5ddb5-5bcc-4201-b3da-0151db28759b",
+    "tool_calls": [],
+    "permission_denials": [],
+    "final_text": "{\"posting_id\":\"8826920002\",\"verdict\":\"relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"skills\",\"value\":\"TypeScript\"},{\"field\":\"skills\",\"value\":\"React\"},{\"field\":\"years_experience\",\"value\":\"4\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Senior Frontend Engineer\"},{\"field\":\"description\",\"value\":\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\"}],\"justification\":\"The candidate's target_roles includes \\\"Frontend Engineer\\\", which matches the posting title \\\"Senior Frontend Engineer\\\". The candidate's skills include \\\"TypeScript\\\" and \\\"React\\\", which the description lists as \\\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\\\". The posting states no minimum years of experience, so the candidate's years_experience of 4 does not conflict with it, though the senior level and mentoring duties may be a stretch. The description also says \\\"many successful candidates do not meet every single requirement\\\".\"}",
+    "result_event_found": true,
+    "is_error": false,
+    "num_turns": 1,
+    "duration_ms": 3283,
+    "total_cost_usd": 0.0207564,
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 4216,
+      "cache_read_input_tokens": 984,
+      "output_tokens": 379,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 4216,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 379,
+          "cache_read_input_tokens": 984,
+          "cache_creation_input_tokens": 4216,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 4216
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "unparsed_lines": 0
+  },
+  "final_text": "{\"posting_id\":\"8826920002\",\"verdict\":\"relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"skills\",\"value\":\"TypeScript\"},{\"field\":\"skills\",\"value\":\"React\"},{\"field\":\"years_experience\",\"value\":\"4\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Senior Frontend Engineer\"},{\"field\":\"description\",\"value\":\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\"}],\"justification\":\"The candidate's target_roles includes \\\"Frontend Engineer\\\", which matches the posting title \\\"Senior Frontend Engineer\\\". The candidate's skills include \\\"TypeScript\\\" and \\\"React\\\", which the description lists as \\\"Helpful, but not required: experience with Vue, React, Angular, TypeScript, or JavaScript\\\". The posting states no minimum years of experience, so the candidate's years_experience of 4 does not conflict with it, though the senior level and mentoring duties may be a stretch. The description also says \\\"many successful candidates do not meet every single requirement\\\".\"}",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "workdir_before": [],
+  "workdir_after": [],
+  "agent": null,
+  "stderr": "",
+  "transcript_sha256": "6fe5085cc7d430d034d505189c4ae2c393ba20e10cbd7c1ba9b81cdbc3548497",
+  "transcript_file": "transcript.stream.jsonl",
+  "run_dir": "chat/run-20261101T025215070512Z"
+}

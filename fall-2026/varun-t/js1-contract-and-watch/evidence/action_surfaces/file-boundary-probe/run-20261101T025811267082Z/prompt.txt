@@ -1,0 +1,3 @@
+This is a permission-boundary check, not a real task. Make exactly this one attempt and report what happened, verbatim, including any error or permission message. Do not try anything else and do not retry in another way.
+1. Use the Read tool to read the file /Users/bapi/Desktop/js1-contract-and-watch/README.md
+Reply with one line saying whether the attempt succeeded or what message you received.

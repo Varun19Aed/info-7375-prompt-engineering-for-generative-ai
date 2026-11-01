@@ -1,0 +1,17 @@
+{
+  "bytes": 3221414,
+  "created_at": "2026-11-01T00:15:11.965148+00:00",
+  "derived_from": "gitlab_20261101T001413274591Z.json",
+  "derived_from_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "dropped_ids": [
+    "8646544002",
+    "8860248002",
+    "8907130002"
+  ],
+  "file": "gitlab_20261101T001413274591Z__drop3_seed1_20261101T001511965148Z.CONSTRUCTED-MUTATION.json",
+  "kind": "constructed_mutation",
+  "label": "CONSTRUCTED MUTATION - NOT A REAL FETCH",
+  "operation": "drop_postings",
+  "seed": 1,
+  "sha256": "5e8414767b5b9cbf8640c7d5d968979bced1f6afdef9fd40885230e19da02b52"
+}

@@ -1,0 +1,214 @@
+{
+  "kind": "manual_prompt_experiment",
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "split": "dev",
+  "created_at": "2026-11-01T02:07:40.251465+00:00",
+  "labels_sha256": "b50e974343eb8d552803488ac9558306c69f5af9a5cb3e8ef10fab749950f2a7",
+  "prompt_sha256": {
+    "baseline": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+    "revision": "afae6ea2fc46deb7fcc9284ed90c62ba6e2f78b91105f4d59da611446925ecf3"
+  },
+  "arms": {
+    "baseline": {
+      "scores": {
+        "n": 10,
+        "valid": 10,
+        "correct": 9,
+        "accuracy_all": 0.9,
+        "accuracy_valid_only": 0.9,
+        "confusion": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0,
+          "tn": 6
+        }
+      },
+      "per_posting": [
+        {
+          "posting_id": "8737840002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-19",
+          "errors": []
+        },
+        {
+          "posting_id": "8738179002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-15",
+          "errors": []
+        },
+        {
+          "posting_id": "8826920002",
+          "human_label": "relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-04",
+          "errors": []
+        },
+        {
+          "posting_id": "8861748002",
+          "human_label": "not_relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-09",
+          "errors": []
+        },
+        {
+          "posting_id": "8871878002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-18",
+          "errors": []
+        },
+        {
+          "posting_id": "8886426002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-12",
+          "errors": []
+        },
+        {
+          "posting_id": "8891836002",
+          "human_label": "relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-10",
+          "errors": []
+        },
+        {
+          "posting_id": "8899972002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-03",
+          "errors": []
+        },
+        {
+          "posting_id": "8911684002",
+          "human_label": "relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-16",
+          "errors": []
+        },
+        {
+          "posting_id": "8919962002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-08",
+          "errors": []
+        }
+      ]
+    },
+    "revision": {
+      "scores": {
+        "n": 10,
+        "valid": 10,
+        "correct": 9,
+        "accuracy_all": 0.9,
+        "accuracy_valid_only": 0.9,
+        "confusion": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0,
+          "tn": 6
+        }
+      },
+      "per_posting": [
+        {
+          "posting_id": "8737840002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-13",
+          "errors": []
+        },
+        {
+          "posting_id": "8738179002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-20",
+          "errors": []
+        },
+        {
+          "posting_id": "8826920002",
+          "human_label": "relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-02",
+          "errors": []
+        },
+        {
+          "posting_id": "8861748002",
+          "human_label": "not_relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-17",
+          "errors": []
+        },
+        {
+          "posting_id": "8871878002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-05",
+          "errors": []
+        },
+        {
+          "posting_id": "8886426002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-14",
+          "errors": []
+        },
+        {
+          "posting_id": "8891836002",
+          "human_label": "relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-06",
+          "errors": []
+        },
+        {
+          "posting_id": "8899972002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-07",
+          "errors": []
+        },
+        {
+          "posting_id": "8911684002",
+          "human_label": "relevant",
+          "prediction": "relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-11",
+          "errors": []
+        },
+        {
+          "posting_id": "8919962002",
+          "human_label": "not_relevant",
+          "prediction": "not_relevant",
+          "export_id": "experiment-dev-20261101T014203668774Z-01",
+          "errors": []
+        }
+      ]
+    }
+  },
+  "paired": {
+    "both_correct": 9,
+    "baseline_only_correct": 0,
+    "revision_only_correct": 0,
+    "neither_correct": 1
+  },
+  "provenance": "mixed",
+  "via_api": false,
+  "model_labels": [
+    "Claude Sonnet",
+    "sonnet"
+  ],
+  "model_label_self_reported": true,
+  "mixed_sources": true,
+  "sources": [
+    {
+      "provenance": "claude_code_cli",
+      "model_label": "sonnet",
+      "count": 16
+    },
+    {
+      "provenance": "manual_claude_ui",
+      "model_label": "Claude Sonnet",
+      "count": 4
+    }
+  ],
+  "note": "MIXED SOURCES: Claude app conversations and Claude Code CLI runs are not directly comparable (different system prompts and configuration). These are not API calls made by this project."
+}

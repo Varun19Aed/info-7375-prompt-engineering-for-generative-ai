@@ -1,0 +1,55 @@
+{
+  "export_id": "experiment-dev-20261101T014203668774Z-01",
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "kind": "experiment",
+  "posting_id": "8919962002",
+  "prompt_name": "revision",
+  "prompt_sha256": "afae6ea2fc46deb7fcc9284ed90c62ba6e2f78b91105f4d59da611446925ecf3",
+  "trial": 1,
+  "arm": "revision",
+  "split": "dev",
+  "request_text_sha256": "34cb9555b8296644d94eaa134fef447cfd87c24f9f678aaf07c2e4f99912dc91",
+  "packet_file": "evidence/manual/packets/experiment-dev-20261101T014203668774Z-01.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "manual_claude_ui",
+  "via_api": false,
+  "model_label": "Claude Sonnet",
+  "model_label_self_reported": true,
+  "fresh_conversation_attested_by_user": true,
+  "conversation_label": null,
+  "exported_at": "2026-11-01T01:42:26.514975+00:00",
+  "imported_at": "2026-11-01T01:43:40.778634+00:00",
+  "timestamps_note": "exported_at/imported_at are when the packet was exported and the reply imported here, not when Claude generated the reply.",
+  "response_sha256": "eca92cd7e040b1ed1d0ec734e0dd7053effdc70c193dc2aec95266eb089dc6fb",
+  "response_text": "{\"posting_id\": \"8919962002\", \"verdict\": \"not_relevant\", \"resume_evidence\": [{\"field\": \"target_roles\", \"value\": \"Frontend Engineer\"}, {\"field\": \"skills\", \"value\": \"JavaScript\"}], \"posting_evidence\": [{\"field\": \"title\", \"value\": \"Senior Executive Assistant\"}, {\"field\": \"description\", \"value\": \"Own complex, high-volume calendars across multiple time zones for both VPs\"}], \"justification\": \"The candidate's target_roles are \\\"Frontend Engineer\\\", \\\"Full Stack Engineer\\\" and \\\"Web Developer\\\", and their skills include \\\"JavaScript\\\", but the posting title is \\\"Senior Executive Assistant\\\" and the description centers on administrative work such as \\\"Own complex, high-volume calendars across multiple time zones for both VPs\\\", which does not match the candidate's engineering target roles or skills.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8919962002",
+    "verdict": "not_relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "skills",
+        "value": "JavaScript"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Senior Executive Assistant"
+      },
+      {
+        "field": "description",
+        "value": "Own complex, high-volume calendars across multiple time zones for both VPs"
+      }
+    ],
+    "justification": "The candidate's target_roles are \"Frontend Engineer\", \"Full Stack Engineer\" and \"Web Developer\", and their skills include \"JavaScript\", but the posting title is \"Senior Executive Assistant\" and the description centers on administrative work such as \"Own complex, high-volume calendars across multiple time zones for both VPs\", which does not match the candidate's engineering target roles or skills."
+  }
+}

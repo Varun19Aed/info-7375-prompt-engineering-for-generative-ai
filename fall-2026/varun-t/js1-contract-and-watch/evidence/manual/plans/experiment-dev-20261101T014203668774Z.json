@@ -1,0 +1,240 @@
+{
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "kind": "experiment",
+  "created_at": "2026-11-01T01:42:03.668774+00:00",
+  "provenance": "manual_claude_ui",
+  "params": {
+    "split": "dev",
+    "labels_path": "labels/labels_v2.csv",
+    "labels_sha256": "b50e974343eb8d552803488ac9558306c69f5af9a5cb3e8ef10fab749950f2a7",
+    "seed": 42,
+    "calls_per_posting_per_arm": 1,
+    "prompt_sha256": {
+      "baseline": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+      "revision": "afae6ea2fc46deb7fcc9284ed90c62ba6e2f78b91105f4d59da611446925ecf3"
+    },
+    "resume_view_sha256": "cd009b3c21af2158c708fa6000c5cbf4c2877b9d9c489d060a0d236a0c68a326"
+  },
+  "items": [
+    {
+      "posting_id": "8919962002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 1,
+      "export_id": "experiment-dev-20261101T014203668774Z-01"
+    },
+    {
+      "posting_id": "8826920002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 2,
+      "export_id": "experiment-dev-20261101T014203668774Z-02"
+    },
+    {
+      "posting_id": "8899972002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 3,
+      "export_id": "experiment-dev-20261101T014203668774Z-03"
+    },
+    {
+      "posting_id": "8826920002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 4,
+      "export_id": "experiment-dev-20261101T014203668774Z-04"
+    },
+    {
+      "posting_id": "8871878002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 5,
+      "export_id": "experiment-dev-20261101T014203668774Z-05"
+    },
+    {
+      "posting_id": "8891836002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 6,
+      "export_id": "experiment-dev-20261101T014203668774Z-06"
+    },
+    {
+      "posting_id": "8899972002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 7,
+      "export_id": "experiment-dev-20261101T014203668774Z-07"
+    },
+    {
+      "posting_id": "8919962002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 8,
+      "export_id": "experiment-dev-20261101T014203668774Z-08"
+    },
+    {
+      "posting_id": "8861748002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 9,
+      "export_id": "experiment-dev-20261101T014203668774Z-09"
+    },
+    {
+      "posting_id": "8891836002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 10,
+      "export_id": "experiment-dev-20261101T014203668774Z-10"
+    },
+    {
+      "posting_id": "8911684002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 11,
+      "export_id": "experiment-dev-20261101T014203668774Z-11"
+    },
+    {
+      "posting_id": "8886426002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 12,
+      "export_id": "experiment-dev-20261101T014203668774Z-12"
+    },
+    {
+      "posting_id": "8737840002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 13,
+      "export_id": "experiment-dev-20261101T014203668774Z-13"
+    },
+    {
+      "posting_id": "8886426002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 14,
+      "export_id": "experiment-dev-20261101T014203668774Z-14"
+    },
+    {
+      "posting_id": "8738179002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 15,
+      "export_id": "experiment-dev-20261101T014203668774Z-15"
+    },
+    {
+      "posting_id": "8911684002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 16,
+      "export_id": "experiment-dev-20261101T014203668774Z-16"
+    },
+    {
+      "posting_id": "8861748002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 17,
+      "export_id": "experiment-dev-20261101T014203668774Z-17"
+    },
+    {
+      "posting_id": "8871878002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 18,
+      "export_id": "experiment-dev-20261101T014203668774Z-18"
+    },
+    {
+      "posting_id": "8737840002",
+      "prompt": "baseline",
+      "arm": "baseline",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 19,
+      "export_id": "experiment-dev-20261101T014203668774Z-19"
+    },
+    {
+      "posting_id": "8738179002",
+      "prompt": "revision",
+      "arm": "revision",
+      "split": "dev",
+      "trial": 1,
+      "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+      "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "index": 20,
+      "export_id": "experiment-dev-20261101T014203668774Z-20"
+    }
+  ]
+}

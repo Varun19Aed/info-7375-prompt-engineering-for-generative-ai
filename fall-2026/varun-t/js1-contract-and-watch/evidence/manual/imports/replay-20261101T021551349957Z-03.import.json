@@ -1,0 +1,93 @@
+{
+  "export_id": "replay-20261101T021551349957Z-03",
+  "plan_id": "replay-20261101T021551349957Z",
+  "kind": "replay",
+  "posting_id": "8646544002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 1,
+  "arm": null,
+  "split": null,
+  "request_text_sha256": "26f0c243be2f6c7dc7b2d8fd5c3d4a36813e3b429a5e4deb603549744e175a0e",
+  "packet_file": "evidence/manual/packets/replay-20261101T021551349957Z-03.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "model_label": "sonnet",
+  "exported_at": "2026-11-01T02:16:41.693826+00:00",
+  "imported_at": "2026-11-01T02:16:47.068811+00:00",
+  "response_sha256": "00747fc880b2c624a3912c39158d46221a1a58254d4209ec5d13005112205e42",
+  "response_text": "{\"posting_id\":\"8646544002\",\"verdict\":\"not_relevant\",\"resume_evidence\":[{\"field\":\"target_roles\",\"value\":\"Frontend Engineer\"},{\"field\":\"target_roles\",\"value\":\"Full Stack Engineer\"},{\"field\":\"years_experience\",\"value\":\"4\"},{\"field\":\"skills\",\"value\":\"Python\"}],\"posting_evidence\":[{\"field\":\"title\",\"value\":\"Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity\"},{\"field\":\"description\",\"value\":\"Strong distributed systems and computer science fundamentals, including coordination, consistency, idempotency, rate limiting, failure modes, and degradation under load.\"},{\"field\":\"description\",\"value\":\"Experience building reliable agentic or large language model (LLM)-based systems, including multi-step orchestration, tool use, guardrails, and recovery.\"}],\"justification\":\"The candidate's target_roles are \\\"Frontend Engineer\\\", \\\"Full Stack Engineer\\\" and \\\"Web Developer\\\", but the posting title is \\\"Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity\\\", a staff-level backend and architecture role. The description asks for \\\"Strong distributed systems and computer science fundamentals, including coordination, consistency, idempotency, rate limiting, failure modes, and degradation under load\\\" and \\\"Experience building reliable agentic or large language model (LLM)-based systems\\\", which are not reflected in the candidate's skills (JavaScript, TypeScript, React, HTML, CSS, Node.js, Python). Python overlaps with the posting's \\\"Proficiency in Go, Rust, or Python\\\", but that is a single match. With years_experience of 4, the candidate is also likely below the seniority implied by a Staff role, although the posting states no minimum number of years.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8646544002",
+    "verdict": "not_relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "target_roles",
+        "value": "Full Stack Engineer"
+      },
+      {
+        "field": "years_experience",
+        "value": "4"
+      },
+      {
+        "field": "skills",
+        "value": "Python"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity"
+      },
+      {
+        "field": "description",
+        "value": "Strong distributed systems and computer science fundamentals, including coordination, consistency, idempotency, rate limiting, failure modes, and degradation under load."
+      },
+      {
+        "field": "description",
+        "value": "Experience building reliable agentic or large language model (LLM)-based systems, including multi-step orchestration, tool use, guardrails, and recovery."
+      }
+    ],
+    "justification": "The candidate's target_roles are \"Frontend Engineer\", \"Full Stack Engineer\" and \"Web Developer\", but the posting title is \"Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity\", a staff-level backend and architecture role. The description asks for \"Strong distributed systems and computer science fundamentals, including coordination, consistency, idempotency, rate limiting, failure modes, and degradation under load\" and \"Experience building reliable agentic or large language model (LLM)-based systems\", which are not reflected in the candidate's skills (JavaScript, TypeScript, React, HTML, CSS, Node.js, Python). Python overlaps with the posting's \"Proficiency in Go, Rust, or Python\", but that is a single match. With years_experience of 4, the candidate is also likely below the seniority implied by a Staff role, although the posting states no minimum number of years."
+  },
+  "execution": "run_by_batch_run",
+  "model_label_self_reported": false,
+  "model_label_kind": "claude_code_cli_alias_requested",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "text",
+    "--tools",
+    ""
+  ],
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "returncode": 0,
+  "executed_started_at": "2026-11-01T02:16:41.803831+00:00",
+  "executed_finished_at": "2026-11-01T02:16:46.926414+00:00",
+  "anthropic_api_key_env_set": false,
+  "stderr_text": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "session_isolation": {
+    "separate_process_per_trial": true,
+    "no_session_persistence_flag": true,
+    "tools_disabled": true,
+    "stdin_only_packet": true,
+    "cwd": "fresh empty temporary directory"
+  },
+  "timestamps_note": "executed_started_at/executed_finished_at are when this tool ran the CLI process; imported_at is when the record was written.",
+  "note": "Run by the Claude Code CLI (`claude -p`): not the Claude app and not a direct Anthropic API call from this project. The CLI session still carries Claude Code's own system prompt and the user's Claude Code configuration, and the model label is the alias requested, not a resolved model ID."
+}

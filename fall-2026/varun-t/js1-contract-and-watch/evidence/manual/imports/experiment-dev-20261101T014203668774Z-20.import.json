@@ -1,0 +1,85 @@
+{
+  "export_id": "experiment-dev-20261101T014203668774Z-20",
+  "plan_id": "experiment-dev-20261101T014203668774Z",
+  "kind": "experiment",
+  "posting_id": "8738179002",
+  "prompt_name": "revision",
+  "prompt_sha256": "afae6ea2fc46deb7fcc9284ed90c62ba6e2f78b91105f4d59da611446925ecf3",
+  "trial": 1,
+  "arm": "revision",
+  "split": "dev",
+  "request_text_sha256": "fe45260975fe407e363e193bd5c917355c04ce58de26fd30b8e74a45ec25922f",
+  "packet_file": "evidence/manual/packets/experiment-dev-20261101T014203668774Z-20.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "provenance": "claude_code_cli",
+  "via_api": false,
+  "model_label": "sonnet",
+  "exported_at": "2026-11-01T02:06:32.691743+00:00",
+  "imported_at": "2026-11-01T02:06:37.765642+00:00",
+  "response_sha256": "aca1f16af7e9374f29a2bc2f74370021488bbc0c3c4939c9c865d6bf70dc0b0e",
+  "response_text": "{\"posting_id\": \"8738179002\", \"verdict\": \"not_relevant\", \"resume_evidence\": [{\"field\": \"target_roles\", \"value\": \"Frontend Engineer\"}, {\"field\": \"skills\", \"value\": \"Python\"}, {\"field\": \"years_experience\", \"value\": \"4\"}], \"posting_evidence\": [{\"field\": \"title\", \"value\": \"Senior Software Engineer, Security Factory: Code Security\"}, {\"field\": \"description\", \"value\": \"Substantial professional experience writing and testing production code in a systems language, particularly Go and/or Rust, with depth in at least one.\"}], \"justification\": \"The candidate's target_roles (Frontend Engineer, Full Stack Engineer, Web Developer) and years_experience (4) do not match the title 'Senior Software Engineer, Security Factory: Code Security', which is a backend application security role. The description asks for 'Substantial professional experience writing and testing production code in a systems language, particularly Go and/or Rust, with depth in at least one', while the candidate's skills (JavaScript, TypeScript, React, HTML, CSS, Node.js, Python) list neither Go nor Rust; only Python overlaps, which the posting mentions for 'some analyzers'. The posting states no explicit minimum years of experience, but the senior scope and the security and systems-language focus make it not relevant.\"}\n",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "judgment": {
+    "posting_id": "8738179002",
+    "verdict": "not_relevant",
+    "resume_evidence": [
+      {
+        "field": "target_roles",
+        "value": "Frontend Engineer"
+      },
+      {
+        "field": "skills",
+        "value": "Python"
+      },
+      {
+        "field": "years_experience",
+        "value": "4"
+      }
+    ],
+    "posting_evidence": [
+      {
+        "field": "title",
+        "value": "Senior Software Engineer, Security Factory: Code Security"
+      },
+      {
+        "field": "description",
+        "value": "Substantial professional experience writing and testing production code in a systems language, particularly Go and/or Rust, with depth in at least one."
+      }
+    ],
+    "justification": "The candidate's target_roles (Frontend Engineer, Full Stack Engineer, Web Developer) and years_experience (4) do not match the title 'Senior Software Engineer, Security Factory: Code Security', which is a backend application security role. The description asks for 'Substantial professional experience writing and testing production code in a systems language, particularly Go and/or Rust, with depth in at least one', while the candidate's skills (JavaScript, TypeScript, React, HTML, CSS, Node.js, Python) list neither Go nor Rust; only Python overlaps, which the posting mentions for 'some analyzers'. The posting states no explicit minimum years of experience, but the senior scope and the security and systems-language focus make it not relevant."
+  },
+  "execution": "run_by_batch_run",
+  "model_label_self_reported": false,
+  "model_label_kind": "claude_code_cli_alias_requested",
+  "argv": [
+    "claude",
+    "-p",
+    "--model",
+    "sonnet",
+    "--no-session-persistence",
+    "--output-format",
+    "text",
+    "--tools",
+    ""
+  ],
+  "claude_cli_version": "2.1.316 (Claude Code)",
+  "returncode": 0,
+  "executed_started_at": "2026-11-01T02:06:32.800185+00:00",
+  "executed_finished_at": "2026-11-01T02:06:37.596559+00:00",
+  "anthropic_api_key_env_set": false,
+  "stderr_text": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "session_isolation": {
+    "separate_process_per_trial": true,
+    "no_session_persistence_flag": true,
+    "tools_disabled": true,
+    "stdin_only_packet": true,
+    "cwd": "fresh empty temporary directory"
+  },
+  "timestamps_note": "executed_started_at/executed_finished_at are when this tool ran the CLI process; imported_at is when the record was written.",
+  "note": "Run by the Claude Code CLI (`claude -p`): not the Claude app and not a direct Anthropic API call from this project. The CLI session still carries Claude Code's own system prompt and the user's Claude Code configuration, and the model label is the alias requested, not a resolved model ID."
+}

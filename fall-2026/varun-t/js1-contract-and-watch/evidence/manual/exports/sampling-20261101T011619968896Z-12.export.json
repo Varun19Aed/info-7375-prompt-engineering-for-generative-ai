@@ -1,0 +1,18 @@
+{
+  "export_id": "sampling-20261101T011619968896Z-12",
+  "plan_id": "sampling-20261101T011619968896Z",
+  "kind": "sampling",
+  "posting_id": "8826920002",
+  "prompt_name": "baseline",
+  "prompt_sha256": "1ac1b80e66c4b72bae591bdd44a84421f7e964ac160c5e80d982f4e667dddddb",
+  "trial": 1,
+  "arm": null,
+  "split": null,
+  "request_text_sha256": "8bda15bbc6b793d0e10e5939a76d3e4ceaf24ebc42c9f8e51e942b900d1d876a",
+  "packet_file": "evidence/manual/packets/sampling-20261101T011619968896Z-12.prompt.txt",
+  "evidence_file": "evidence/raw/gitlab_20261101T001413274591Z.json",
+  "evidence_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+  "resume_view_sha256": "cd009b3c21af2158c708fa6000c5cbf4c2877b9d9c489d060a0d236a0c68a326",
+  "exported_at": "2026-11-01T02:12:18.539535+00:00",
+  "provenance": "manual_claude_ui"
+}

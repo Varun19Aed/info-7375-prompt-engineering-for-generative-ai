@@ -1,0 +1,32 @@
+{
+  "kind": "rule_vs_human",
+  "created_at": "2026-11-01T00:30:28.940671+00:00",
+  "splits": {
+    "dev": {
+      "n": 10,
+      "valid": 10,
+      "correct": 9,
+      "accuracy_all": 0.9,
+      "accuracy_valid_only": 0.9,
+      "confusion": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 9
+      }
+    },
+    "heldout": {
+      "n": 10,
+      "valid": 10,
+      "correct": 10,
+      "accuracy_all": 1.0,
+      "accuracy_valid_only": 1.0,
+      "confusion": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10
+      }
+    }
+  }
+}

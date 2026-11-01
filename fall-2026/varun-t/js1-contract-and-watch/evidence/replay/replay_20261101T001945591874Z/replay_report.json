@@ -1,0 +1,176 @@
+{
+  "offline_record_only": true,
+  "banner": "OFFLINE RECORD-ONLY: no Claude call was made. Only the deterministic rule ran. The two-judge requirement is NOT satisfied.\nSEEDED REPLAY | earlier: CONSTRUCTED MUTATION derived from gitlab_20261101T001413274591Z.json, dropped 3 real postings (NOT a real fetch) (gitlab_20261101T001413274591Z__drop3_seed1_20261101T001511965148Z.CONSTRUCTED-MUTATION.json) | later: REAL fetch of board 'gitlab' at 2026-11-01T00:14:13.274591+00:00 (gitlab_20261101T001413274591Z.json)",
+  "inputs": {
+    "earlier": {
+      "bytes": 3221414,
+      "created_at": "2026-11-01T00:15:11.965148+00:00",
+      "derived_from": "gitlab_20261101T001413274591Z.json",
+      "derived_from_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "dropped_ids": [
+        "8646544002",
+        "8860248002",
+        "8907130002"
+      ],
+      "file": "gitlab_20261101T001413274591Z__drop3_seed1_20261101T001511965148Z.CONSTRUCTED-MUTATION.json",
+      "kind": "constructed_mutation",
+      "label": "CONSTRUCTED MUTATION - NOT A REAL FETCH",
+      "operation": "drop_postings",
+      "seed": 1,
+      "sha256": "5e8414767b5b9cbf8640c7d5d968979bced1f6afdef9fd40885230e19da02b52"
+    },
+    "later": {
+      "board": "gitlab",
+      "bytes": 3731814,
+      "content_type": "application/json",
+      "fetched_at": "2026-11-01T00:14:13.274591+00:00",
+      "file": "gitlab_20261101T001413274591Z.json",
+      "final_url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+      "http_status": 200,
+      "kind": "real_fetch",
+      "requested_url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+      "sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a"
+    }
+  },
+  "state_path": "/Users/bapi/Desktop/js1-contract-and-watch/evidence/replay/replay_20261101T001945591874Z/state.json",
+  "step1": {
+    "board": "gitlab",
+    "generated_at": "2026-11-01T00:19:45.591874+00:00",
+    "source": {
+      "bytes": 3221414,
+      "created_at": "2026-11-01T00:15:11.965148+00:00",
+      "derived_from": "gitlab_20261101T001413274591Z.json",
+      "derived_from_sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a",
+      "dropped_ids": [
+        "8646544002",
+        "8860248002",
+        "8907130002"
+      ],
+      "file": "gitlab_20261101T001413274591Z__drop3_seed1_20261101T001511965148Z.CONSTRUCTED-MUTATION.json",
+      "kind": "constructed_mutation",
+      "label": "CONSTRUCTED MUTATION - NOT A REAL FETCH",
+      "operation": "drop_postings",
+      "seed": 1,
+      "sha256": "5e8414767b5b9cbf8640c7d5d968979bced1f6afdef9fd40885230e19da02b52"
+    },
+    "valid_postings_in_response": 235,
+    "duplicate_ids": [],
+    "invalid_postings": [],
+    "new_postings": [],
+    "disclaimer": "deterministic_record is a rule-based fact about the text; model_judgment is Claude's opinion, not an objective fact or a hiring decision.",
+    "offline_record_only": true,
+    "two_judge_requirement_satisfied": false,
+    "offline_note": "OFFLINE RECORD-ONLY: no Claude call was made. Only the deterministic rule ran. The two-judge requirement is NOT satisfied.",
+    "mode": "baseline",
+    "state_advanced": true
+  },
+  "step2": {
+    "board": "gitlab",
+    "generated_at": "2026-11-01T00:19:45.591874+00:00",
+    "source": {
+      "board": "gitlab",
+      "bytes": 3731814,
+      "content_type": "application/json",
+      "fetched_at": "2026-11-01T00:14:13.274591+00:00",
+      "file": "gitlab_20261101T001413274591Z.json",
+      "final_url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+      "http_status": 200,
+      "kind": "real_fetch",
+      "requested_url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+      "sha256": "60d347d0c48d2a0be4afc9a50732840992c6cc8e20212902de64ff7d976dae5a"
+    },
+    "valid_postings_in_response": 238,
+    "duplicate_ids": [],
+    "invalid_postings": [],
+    "new_postings": [
+      {
+        "posting_id": "8860248002",
+        "title": "Regional Sales Director - France",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860248002",
+        "deterministic_record": {
+          "record_type": "deterministic_rule",
+          "posting_id": "8860248002",
+          "verdict": "not_relevant",
+          "title_match": null,
+          "skill_match": null,
+          "experience": {
+            "required_years": null,
+            "all_requirements_found": [],
+            "resume_years": 4,
+            "passes": true,
+            "manual_review": false,
+            "review_notes": []
+          },
+          "justification": "title \"Regional Sales Director - France\" contains none of the required phrases; no resume skill (JavaScript, TypeScript, React, HTML, CSS, Node.js, Python) found as a whole word in title or description; no explicit minimum-years requirement parsed; resume years_experience 4: passes"
+        },
+        "model_judgment": {
+          "record_type": "model_judgment",
+          "status": "NOT_RUN_NO_CREDENTIALS"
+        },
+        "verdicts_agree": null
+      },
+      {
+        "posting_id": "8907130002",
+        "title": "Solutions Architect - SLED (West)",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907130002",
+        "deterministic_record": {
+          "record_type": "deterministic_rule",
+          "posting_id": "8907130002",
+          "verdict": "not_relevant",
+          "title_match": null,
+          "skill_match": null,
+          "experience": {
+            "required_years": null,
+            "all_requirements_found": [],
+            "resume_years": 4,
+            "passes": true,
+            "manual_review": false,
+            "review_notes": []
+          },
+          "justification": "title \"Solutions Architect - SLED (West)\" contains none of the required phrases; no resume skill (JavaScript, TypeScript, React, HTML, CSS, Node.js, Python) found as a whole word in title or description; no explicit minimum-years requirement parsed; resume years_experience 4: passes"
+        },
+        "model_judgment": {
+          "record_type": "model_judgment",
+          "status": "NOT_RUN_NO_CREDENTIALS"
+        },
+        "verdicts_agree": null
+      },
+      {
+        "posting_id": "8646544002",
+        "title": "Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8646544002",
+        "deterministic_record": {
+          "record_type": "deterministic_rule",
+          "posting_id": "8646544002",
+          "verdict": "not_relevant",
+          "title_match": null,
+          "skill_match": {
+            "skill": "Python",
+            "where": "description",
+            "matched_text": "Python"
+          },
+          "experience": {
+            "required_years": null,
+            "all_requirements_found": [],
+            "resume_years": 4,
+            "passes": true,
+            "manual_review": false,
+            "review_notes": []
+          },
+          "justification": "title \"Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity\" contains none of the required phrases; resume skill \"Python\" found in posting description; no explicit minimum-years requirement parsed; resume years_experience 4: passes"
+        },
+        "model_judgment": {
+          "record_type": "model_judgment",
+          "status": "NOT_RUN_NO_CREDENTIALS"
+        },
+        "verdicts_agree": null
+      }
+    ],
+    "disclaimer": "deterministic_record is a rule-based fact about the text; model_judgment is Claude's opinion, not an objective fact or a hiring decision.",
+    "offline_record_only": true,
+    "two_judge_requirement_satisfied": false,
+    "offline_note": "OFFLINE RECORD-ONLY: no Claude call was made. Only the deterministic rule ran. The two-judge requirement is NOT satisfied.",
+    "mode": "update",
+    "state_advanced": true
+  }
+}
