@@ -1,0 +1,161 @@
+{
+  "shortlist": [
+    {
+      "id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "title": "Full Stack Software Engineer - Application Development",
+      "company": "Palantir",
+      "url": "https://jobs.lever.co/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "source": "data/raw/02.json",
+      "score": 8,
+      "claims": [
+        {
+          "claim": "The posting mentions React and TypeScript.",
+          "label": "SUPPORTED",
+          "field": "description",
+          "quote": "Typescript, React, CSS Modules and GraphQL."
+        },
+        {
+          "claim": "The title identifies a software engineering role.",
+          "label": "SUPPORTED",
+          "field": "title",
+          "quote": "Full Stack Software Engineer - Application Development"
+        },
+        {
+          "claim": "The keyword score proves the candidate meets all requirements.",
+          "label": "INSUFFICIENT",
+          "quote": null,
+          "explanation": "Keyword relevance does not establish eligibility."
+        },
+        {
+          "claim": "The candidate is eligible for visa sponsorship.",
+          "label": "INSUFFICIENT",
+          "quote": null,
+          "explanation": "Not established by the cited evidence. I cannot tell."
+        }
+      ]
+    },
+    {
+      "id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "title": "Full Stack Software Engineer - Application Development",
+      "company": "Palantir",
+      "url": "https://jobs.lever.co/palantir/c44510a1-9537-4c52-ae81-51546979fe47",
+      "source": "data/raw/02.json",
+      "score": 8,
+      "claims": [
+        {
+          "claim": "React is used in frontend development.",
+          "label": "SUPPORTED",
+          "field": "description",
+          "quote": "Typescript, React, and GQL are central to our frontend development."
+        },
+        {
+          "claim": "The title identifies a software engineering role.",
+          "label": "SUPPORTED",
+          "field": "title",
+          "quote": "Full Stack Software Engineer - Application Development"
+        },
+        {
+          "claim": "The keyword score proves the candidate meets all requirements.",
+          "label": "INSUFFICIENT",
+          "quote": null,
+          "explanation": "Keyword relevance does not establish eligibility."
+        },
+        {
+          "claim": "The candidate is eligible for visa sponsorship.",
+          "label": "INSUFFICIENT",
+          "quote": null,
+          "explanation": "Not established by the cited evidence. I cannot tell."
+        }
+      ]
+    },
+    {
+      "id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "title": "Software Engineer - Frontend Developer Productivity",
+      "company": "Palantir",
+      "url": "https://jobs.lever.co/palantir/71ed917e-850a-484b-9454-fa66bdf24540",
+      "source": "data/raw/02.json",
+      "score": 8,
+      "claims": [
+        {
+          "claim": "The role focuses on frontend developer productivity.",
+          "label": "SUPPORTED",
+          "field": "description",
+          "quote": "Frontend Developer Productivity"
+        },
+        {
+          "claim": "The title identifies a software engineering role.",
+          "label": "SUPPORTED",
+          "field": "title",
+          "quote": "Software Engineer - Frontend Developer Productivity"
+        },
+        {
+          "claim": "The keyword score proves the candidate meets all requirements.",
+          "label": "INSUFFICIENT",
+          "quote": null,
+          "explanation": "Keyword relevance does not establish eligibility."
+        },
+        {
+          "claim": "The candidate is eligible for visa sponsorship.",
+          "label": "INSUFFICIENT",
+          "quote": null,
+          "explanation": "Not established by the cited evidence. I cannot tell."
+        }
+      ]
+    },
+    {
+      "id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "title": "Software Engineer - Core Interfaces",
+      "company": "Palantir",
+      "url": "https://jobs.lever.co/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "source": "data/raw/02.json",
+      "score": 6,
+      "claims": [
+        {
+          "claim": "The posting mentions frontend technologies.",
+          "label": "SUPPORTED",
+          "field": "description",
+          "quote": "TypeScript and React for frontend development"
+        },
+        {
+          "claim": "The title identifies a software engineering role.",
+          "label": "SUPPORTED",
+          "field": "title",
+          "quote": "Software Engineer - Core Interfaces"
+        },
+        {
+          "claim": "The keyword score proves the candidate meets all requirements.",
+          "label": "INSUFFICIENT",
+          "quote": null,
+          "explanation": "Keyword relevance does not establish eligibility."
+        },
+        {
+          "claim": "The candidate is eligible for visa sponsorship.",
+          "label": "INSUFFICIENT",
+          "quote": null,
+          "explanation": "Not established by the cited evidence. I cannot tell."
+        }
+      ]
+    }
+  ],
+  "counterexample": {
+    "id": "Palantir:774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
+    "title": "Deployment Strategist, Internship",
+    "source": "data/raw/02.json",
+    "claims": [
+      {
+        "claim": "This is a regular non-internship role.",
+        "label": "CONTRADICTED",
+        "field": "title",
+        "quote": "Deployment Strategist, Internship"
+      },
+      {
+        "claim": "The word react establishes use of the React library.",
+        "label": "INSUFFICIENT",
+        "field": "description",
+        "quote": "react quickly to new stimuli",
+        "explanation": "The quoted word is an ordinary verb."
+      }
+    ]
+  },
+  "limitation": "Relevance is not entailment or eligibility."
+}

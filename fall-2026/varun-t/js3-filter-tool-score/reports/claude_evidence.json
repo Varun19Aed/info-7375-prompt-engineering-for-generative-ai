@@ -1,0 +1,24 @@
+[
+  {
+    "type": "system",
+    "mcp_servers": [
+      {
+        "name": "js3-job-tools",
+        "status": "connected",
+        "source": "local"
+      }
+    ],
+    "tools": [
+      "mcp__js3-job-tools__explain_score",
+      "mcp__js3-job-tools__get_posting",
+      "mcp__js3-job-tools__search_jobs"
+    ]
+  },
+  {
+    "type": "result",
+    "is_error": true,
+    "api_error_status": 429,
+    "api_error": "usage_limit_reached",
+    "result": "You've hit your individual spend limit \u00b7 run /usage-credits to ask your admin for a higher limit"
+  }
+]

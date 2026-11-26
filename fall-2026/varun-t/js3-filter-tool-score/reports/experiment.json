@@ -1,0 +1,39 @@
+{
+  "change": "Case-sensitive React matching only",
+  "baseline": {
+    "tp": 0,
+    "tn": 16,
+    "fp": 0,
+    "fn": 0,
+    "excluded": 4,
+    "evaluated": 16,
+    "accuracy": 1.0
+  },
+  "candidate": {
+    "tp": 0,
+    "tn": 16,
+    "fp": 0,
+    "fn": 0,
+    "excluded": 4,
+    "evaluated": 16,
+    "accuracy": 1.0
+  },
+  "population_score_changes": 2,
+  "population_decision_changes": 0,
+  "changed_postings": [
+    {
+      "id": "Palantir:774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
+      "title": "Deployment Strategist, Internship",
+      "before": -2,
+      "after": -3,
+      "decision_changed": false
+    },
+    {
+      "id": "Palantir:a49d4181-a289-435a-b581-7f5af0497c8e",
+      "title": "Deployment Strategist, Internship - US Government",
+      "before": -2,
+      "after": -3,
+      "decision_changed": false
+    }
+  ]
+}
