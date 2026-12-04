@@ -1,0 +1,14 @@
+{
+  "attempts": 1,
+  "bytes": 15742,
+  "capture_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1",
+  "fetched_at": "2026-12-03T23:53:56.146934Z",
+  "id": "53fb4c05-f949-4146-a046-5c063c36a628",
+  "id_match": true,
+  "kind": "detail",
+  "reason": "ok",
+  "redirect_location": null,
+  "status": 200,
+  "url": "https://api.lever.co/v0/postings/palantir/53fb4c05-f949-4146-a046-5c063c36a628",
+  "worker": "palantir"
+}

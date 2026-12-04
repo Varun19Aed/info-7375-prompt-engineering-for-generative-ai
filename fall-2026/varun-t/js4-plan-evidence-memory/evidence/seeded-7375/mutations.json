@@ -1,0 +1,33 @@
+{
+  "banner": "SEEDED REPLAY - FABRICATED INPUTS. Nothing below describes the real job boards. elapsed_real_days: 0. It tests how the pipeline reacts to changed inputs only.",
+  "elapsed_real_days": 0,
+  "mutations": [
+    {
+      "fabricated": true,
+      "id": "29630180-0f10-4826-801f-12e226d3c7f1",
+      "op": "fabricated_404_and_fabricated_complete_list",
+      "worker": "palantir"
+    },
+    {
+      "fabricated": true,
+      "id": "9000000350",
+      "op": "fabricated_new_posting",
+      "worker": "gitlab"
+    },
+    {
+      "fabricated": true,
+      "id": "72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "op": "fabricated_new_posting",
+      "worker": "palantir"
+    },
+    {
+      "fabricated": true,
+      "id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "op": "fabricated_location_change",
+      "worker": "palantir"
+    }
+  ],
+  "network_requests": 0,
+  "run_kind": "seeded_replay",
+  "seed": 7375
+}

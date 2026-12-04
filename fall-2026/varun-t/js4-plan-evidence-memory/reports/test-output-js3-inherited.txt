@@ -1,0 +1,25 @@
+# Inherited JS3 tests (test_engine.py, unmodified)
+# command: python3 -B -m unittest -v test_engine
+# run at (UTC): 2026-12-03T23:45:17Z
+# git HEAD: d7773831c947a79a865fa6d11c06f29b0054297e
+# python: Python 3.13.5
+# platform: Darwin 24.6.0
+# env JS4_FAILURE_PHASE=unset
+# network: none (offline; no live endpoint is contacted)
+
+test_cap (test_engine.Tests.test_cap) ... ok
+test_direct (test_engine.Tests.test_direct) ... ok
+test_exclusive (test_engine.Tests.test_exclusive) ... ok
+test_false_friend (test_engine.Tests.test_false_friend) ... ok
+test_general (test_engine.Tests.test_general) ... ok
+test_missing (test_engine.Tests.test_missing) ... ok
+test_penalties (test_engine.Tests.test_penalties) ... ok
+test_repetition (test_engine.Tests.test_repetition) ... ok
+test_snapshot (test_engine.Tests.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.030s
+
+OK
+
+# exit code: 0

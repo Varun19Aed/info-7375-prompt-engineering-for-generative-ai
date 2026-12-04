@@ -1,0 +1,13 @@
+{
+  "candidates": [
+    {
+      "fabricated": true,
+      "id": "9000000350",
+      "reasons": {
+        "R1": 5
+      },
+      "score": 5
+    }
+  ],
+  "new_ids_in_list": 78
+}

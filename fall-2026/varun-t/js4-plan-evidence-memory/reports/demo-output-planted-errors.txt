@@ -1,0 +1,23 @@
+# Planted-error demonstration run
+# command: python3 -B tests/demo_planted_errors.py
+# run at (UTC): 2026-12-03T23:46:53Z
+# git HEAD: d7773831c947a79a865fa6d11c06f29b0054297e
+# python: Python 3.13.5
+# platform: Darwin 24.6.0
+# env JS4_FAILURE_PHASE=unset
+# network: none (offline; no live endpoint is contacted)
+
+| E4 claim contradicts its own quote | FAIL | FAIL | yes | claimed low=1 high=2 is not a range stated in the quote (quote says [(135000, 200000)]) |
+| E5 fabricated quote | FAIL | FAIL | yes | quote does not occur in the cited field of the cited record; claimed low=1000 high=2000 is not a range stated in the cited field |
+
+## Summary
+- Cases run: 16 (real-text 10, synthetic 6).
+- Planted wrong claims caught: 12 of 12.
+- Correct controls accepted: 4 of 4.
+- Cases not as expected: 0.
+
+## Limits
+- The checker and the planting rules were written by the same author; the owner skipped the optional blind planted claim, so no wrong claim here was invented by anyone else.
+- The checker was first too weak: a planted wrong low figure passed because the quote contained other numbers. It was corrected (see `reviews/IMPLEMENTATION_FINDINGS.md`, IMPL-3) before these results.
+
+# exit code: 0

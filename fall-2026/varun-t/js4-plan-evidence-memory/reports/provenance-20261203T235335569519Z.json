@@ -1,0 +1,2863 @@
+{
+  "claims": [
+    {
+      "assertion": "not_found_at_fetch",
+      "claim_id": "c0001",
+      "dimension": "liveness",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "8698330002",
+        "source_file": "raw/gitlab/8698330002.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "4e03cc3a86e89da41116bb84a729d3ed00e8a9016a5dcb96772e239377f7a3fb"
+      },
+      "posting_id": "GitLab:8698330002",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:37.957806Z",
+        "http_status": 404,
+        "request_log_line": 3,
+        "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8698330002"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0002",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/title",
+        "record_id": "8698330002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8698330002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0003",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/first_published",
+        "record_id": "8698330002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8698330002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "Remote, Canada",
+      "claim_id": "c0004",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "record_id": "8698330002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8698330002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "remote",
+      "claim_id": "c0005",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "record_id": "8698330002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8698330002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0006",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8698330002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0007",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8698330002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0008",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8698330002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "not_found_at_fetch",
+      "claim_id": "c0009",
+      "dimension": "liveness",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "8891836002",
+        "source_file": "raw/gitlab/8891836002.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "e894d62088059d0d3159b76ed892993d5e148d10a6b52cb3788f1d6524ba1358"
+      },
+      "posting_id": "GitLab:8891836002",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:39.083896Z",
+        "http_status": 404,
+        "request_log_line": 4,
+        "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8891836002"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0010",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/title",
+        "record_id": "8891836002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8891836002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0011",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/first_published",
+        "record_id": "8891836002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8891836002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "Remote, United Kingdom",
+      "claim_id": "c0012",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "record_id": "8891836002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8891836002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "remote",
+      "claim_id": "c0013",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "record_id": "8891836002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8891836002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0014",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8891836002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0015",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8891836002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0016",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8891836002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "not_found_at_fetch",
+      "claim_id": "c0017",
+      "dimension": "liveness",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "8911684002",
+        "source_file": "raw/gitlab/8911684002.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "4a7af5de30077601a11eec5d0757374829eadc4450c38c0ec6ed6a65d462cdfd"
+      },
+      "posting_id": "GitLab:8911684002",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:40.218384Z",
+        "http_status": 404,
+        "request_log_line": 5,
+        "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8911684002"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0018",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/title",
+        "record_id": "8911684002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8911684002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0019",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/first_published",
+        "record_id": "8911684002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8911684002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "Remote, Poland",
+      "claim_id": "c0020",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "record_id": "8911684002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8911684002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "remote",
+      "claim_id": "c0021",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "record_id": "8911684002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8911684002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0022",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8911684002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0023",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8911684002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0024",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8911684002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0025",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "818c34dfb9f41f4dea7d41ed6ed97e11e2f5bc0f3625cb32eb4542f3e47b6261"
+      },
+      "posting_id": "GitLab:8922249002",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:36.754102Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8922249002"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0026",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/title",
+        "record_id": "8922249002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "posting_id": "GitLab:8922249002",
+      "snapshot_source": "data/raw/00.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0027",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/first_published",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.capture",
+        "source_kind": "capture",
+        "source_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+      },
+      "posting_id": "GitLab:8922249002",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:36.754102Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8922249002"
+      }
+    },
+    {
+      "assertion": "Remote, Canada; Remote, United States",
+      "claim_id": "c0028",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.capture",
+        "source_kind": "capture",
+        "source_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+      },
+      "posting_id": "GitLab:8922249002",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:36.754102Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8922249002"
+      }
+    },
+    {
+      "assertion": "remote",
+      "claim_id": "c0029",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.capture",
+        "source_kind": "capture",
+        "source_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+      },
+      "posting_id": "GitLab:8922249002",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:36.754102Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8922249002"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0030",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8922249002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0031",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "GitLab:8922249002",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "states_range",
+      "claim_id": "c0032",
+      "dimension": "pay",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/content",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.capture",
+        "source_kind": "capture",
+        "source_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+      },
+      "posting_id": "GitLab:8922249002",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:36.754102Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8922249002"
+      }
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0033",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "261565279f8e91ed285a7172a6d850351d2cb9b7579c17f63f443e0d5479ab37"
+      },
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:39.415099Z",
+        "http_status": 200,
+        "request_log_line": 3,
+        "url": "https://api.lever.co/v0/postings/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0034",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0035",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "source_kind": "capture",
+        "source_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086"
+      },
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:39.415099Z",
+        "http_status": 200,
+        "request_log_line": 3,
+        "url": "https://api.lever.co/v0/postings/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7"
+      }
+    },
+    {
+      "assertion": "New York, NY",
+      "claim_id": "c0036",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "source_kind": "capture",
+        "source_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086"
+      },
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:39.415099Z",
+        "http_status": 200,
+        "request_log_line": 3,
+        "url": "https://api.lever.co/v0/postings/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0037",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "source_kind": "capture",
+        "source_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086"
+      },
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:39.415099Z",
+        "http_status": 200,
+        "request_log_line": 3,
+        "url": "https://api.lever.co/v0/postings/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0038",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0039",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0040",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0041",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "43b93dba9e4ac6a8fb956b9f9fb861fe4ca9789ca801078127b3a5fb9b958db1"
+      },
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:40.916876Z",
+        "http_status": 200,
+        "request_log_line": 4,
+        "url": "https://api.lever.co/v0/postings/palantir/71ed917e-850a-484b-9454-fa66bdf24540"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0042",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0043",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.capture",
+        "source_kind": "capture",
+        "source_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d"
+      },
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:40.916876Z",
+        "http_status": 200,
+        "request_log_line": 4,
+        "url": "https://api.lever.co/v0/postings/palantir/71ed917e-850a-484b-9454-fa66bdf24540"
+      }
+    },
+    {
+      "assertion": "New York, NY",
+      "claim_id": "c0044",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.capture",
+        "source_kind": "capture",
+        "source_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d"
+      },
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:40.916876Z",
+        "http_status": 200,
+        "request_log_line": 4,
+        "url": "https://api.lever.co/v0/postings/palantir/71ed917e-850a-484b-9454-fa66bdf24540"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0045",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.capture",
+        "source_kind": "capture",
+        "source_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d"
+      },
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:40.916876Z",
+        "http_status": 200,
+        "request_log_line": 4,
+        "url": "https://api.lever.co/v0/postings/palantir/71ed917e-850a-484b-9454-fa66bdf24540"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0046",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0047",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0048",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0049",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "10f350dd572f87b3bf36f988b7c33debde737e481b132d6a8cb0edd4cbb2bfa0"
+      },
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:42.540110Z",
+        "http_status": 200,
+        "request_log_line": 5,
+        "url": "https://api.lever.co/v0/postings/palantir/c44510a1-9537-4c52-ae81-51546979fe47"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0050",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0051",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "source_kind": "capture",
+        "source_sha256": "9c6beff8e3459997125bf6dee125218c0066853b7c136a3a4d68345780c68279"
+      },
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:42.540110Z",
+        "http_status": 200,
+        "request_log_line": 5,
+        "url": "https://api.lever.co/v0/postings/palantir/c44510a1-9537-4c52-ae81-51546979fe47"
+      }
+    },
+    {
+      "assertion": "London, United Kingdom",
+      "claim_id": "c0052",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "source_kind": "capture",
+        "source_sha256": "9c6beff8e3459997125bf6dee125218c0066853b7c136a3a4d68345780c68279"
+      },
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:42.540110Z",
+        "http_status": 200,
+        "request_log_line": 5,
+        "url": "https://api.lever.co/v0/postings/palantir/c44510a1-9537-4c52-ae81-51546979fe47"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0053",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "source_kind": "capture",
+        "source_sha256": "9c6beff8e3459997125bf6dee125218c0066853b7c136a3a4d68345780c68279"
+      },
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:42.540110Z",
+        "http_status": 200,
+        "request_log_line": 5,
+        "url": "https://api.lever.co/v0/postings/palantir/c44510a1-9537-4c52-ae81-51546979fe47"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0054",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0055",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0056",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0057",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "fdc185aac6f81101b35530668448c51bc47cf3cc79af58faa8dccc07e2ed0969"
+      },
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:37.881379Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://api.lever.co/v0/postings/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0058",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0059",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+        "source_kind": "capture",
+        "source_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+      },
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:37.881379Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://api.lever.co/v0/postings/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278"
+      }
+    },
+    {
+      "assertion": "New York, NY",
+      "claim_id": "c0060",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+        "source_kind": "capture",
+        "source_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+      },
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:37.881379Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://api.lever.co/v0/postings/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0061",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+        "source_kind": "capture",
+        "source_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+      },
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:37.881379Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://api.lever.co/v0/postings/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0062",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0063",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "states_range",
+      "claim_id": "c0064",
+      "dimension": "pay",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+        "source_kind": "capture",
+        "source_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+      },
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:37.881379Z",
+        "http_status": 200,
+        "request_log_line": 2,
+        "url": "https://api.lever.co/v0/postings/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278"
+      }
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0065",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "c855526e25075f8c089c1d5680feb6c40daaf94070c58f9e2a725fd995e62544"
+      },
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:44.034332Z",
+        "http_status": 200,
+        "request_log_line": 6,
+        "url": "https://api.lever.co/v0/postings/palantir/15844944-fb69-4b57-9531-e988650b20c6"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0066",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0067",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "source_kind": "capture",
+        "source_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+      },
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:44.034332Z",
+        "http_status": 200,
+        "request_log_line": 6,
+        "url": "https://api.lever.co/v0/postings/palantir/15844944-fb69-4b57-9531-e988650b20c6"
+      }
+    },
+    {
+      "assertion": "Washington, D.C.",
+      "claim_id": "c0068",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "source_kind": "capture",
+        "source_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+      },
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:44.034332Z",
+        "http_status": 200,
+        "request_log_line": 6,
+        "url": "https://api.lever.co/v0/postings/palantir/15844944-fb69-4b57-9531-e988650b20c6"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0069",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "source_kind": "capture",
+        "source_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+      },
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:44.034332Z",
+        "http_status": 200,
+        "request_log_line": 6,
+        "url": "https://api.lever.co/v0/postings/palantir/15844944-fb69-4b57-9531-e988650b20c6"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0070",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0071",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "states_range",
+      "claim_id": "c0072",
+      "dimension": "pay",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "source_kind": "capture",
+        "source_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+      },
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:44.034332Z",
+        "http_status": 200,
+        "request_log_line": 6,
+        "url": "https://api.lever.co/v0/postings/palantir/15844944-fb69-4b57-9531-e988650b20c6"
+      }
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0073",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "1055f1c203aa761f05adc0b2e7a5a257a3fee6278745ed2e7b8b43aa8d129007"
+      },
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:45.555260Z",
+        "http_status": 200,
+        "request_log_line": 7,
+        "url": "https://api.lever.co/v0/postings/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0074",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0075",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+        "source_kind": "capture",
+        "source_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+      },
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:45.555260Z",
+        "http_status": 200,
+        "request_log_line": 7,
+        "url": "https://api.lever.co/v0/postings/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79"
+      }
+    },
+    {
+      "assertion": "Washington, D.C.",
+      "claim_id": "c0076",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+        "source_kind": "capture",
+        "source_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+      },
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:45.555260Z",
+        "http_status": 200,
+        "request_log_line": 7,
+        "url": "https://api.lever.co/v0/postings/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0077",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+        "source_kind": "capture",
+        "source_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+      },
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:45.555260Z",
+        "http_status": 200,
+        "request_log_line": 7,
+        "url": "https://api.lever.co/v0/postings/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0078",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0079",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "states_range",
+      "claim_id": "c0080",
+      "dimension": "pay",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+        "source_kind": "capture",
+        "source_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+      },
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:45.555260Z",
+        "http_status": 200,
+        "request_log_line": 7,
+        "url": "https://api.lever.co/v0/postings/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79"
+      }
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0081",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "c11c915957c735416fb1232496e1310e727b7fa0434b85080c45046f13085253"
+      },
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:47.049671Z",
+        "http_status": 200,
+        "request_log_line": 8,
+        "url": "https://api.lever.co/v0/postings/palantir/2458ba08-de79-4e8f-b553-060f9568727e"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0082",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0083",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+        "source_kind": "capture",
+        "source_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+      },
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:47.049671Z",
+        "http_status": 200,
+        "request_log_line": 8,
+        "url": "https://api.lever.co/v0/postings/palantir/2458ba08-de79-4e8f-b553-060f9568727e"
+      }
+    },
+    {
+      "assertion": "Singapore, Singapore",
+      "claim_id": "c0084",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+        "source_kind": "capture",
+        "source_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+      },
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:47.049671Z",
+        "http_status": 200,
+        "request_log_line": 8,
+        "url": "https://api.lever.co/v0/postings/palantir/2458ba08-de79-4e8f-b553-060f9568727e"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0085",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+        "source_kind": "capture",
+        "source_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+      },
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:47.049671Z",
+        "http_status": 200,
+        "request_log_line": 8,
+        "url": "https://api.lever.co/v0/postings/palantir/2458ba08-de79-4e8f-b553-060f9568727e"
+      }
+    },
+    {
+      "assertion": "preferred",
+      "claim_id": "c0086",
+      "dimension": "work_authorization",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/lists/2/content",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+        "source_kind": "capture",
+        "source_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+      },
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:47.049671Z",
+        "http_status": 200,
+        "request_log_line": 8,
+        "url": "https://api.lever.co/v0/postings/palantir/2458ba08-de79-4e8f-b553-060f9568727e"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0087",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0088",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0089",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "0c7ab61b517d20d296a4d0f6bfbe5ac2fdd8d350e4bf780efe21f001d558aee0"
+      },
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:48.558064Z",
+        "http_status": 200,
+        "request_log_line": 9,
+        "url": "https://api.lever.co/v0/postings/palantir/29630180-0f10-4826-801f-12e226d3c7f1"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0090",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0091",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.capture",
+        "source_kind": "capture",
+        "source_sha256": "56c3495eb34b332ce570636afc3a558b56e09d5c56bf823eb5581a054463ae52"
+      },
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:48.558064Z",
+        "http_status": 200,
+        "request_log_line": 9,
+        "url": "https://api.lever.co/v0/postings/palantir/29630180-0f10-4826-801f-12e226d3c7f1"
+      }
+    },
+    {
+      "assertion": "Laurel, MD",
+      "claim_id": "c0092",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.capture",
+        "source_kind": "capture",
+        "source_sha256": "56c3495eb34b332ce570636afc3a558b56e09d5c56bf823eb5581a054463ae52"
+      },
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:48.558064Z",
+        "http_status": 200,
+        "request_log_line": 9,
+        "url": "https://api.lever.co/v0/postings/palantir/29630180-0f10-4826-801f-12e226d3c7f1"
+      }
+    },
+    {
+      "assertion": "onsite",
+      "claim_id": "c0093",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.capture",
+        "source_kind": "capture",
+        "source_sha256": "56c3495eb34b332ce570636afc3a558b56e09d5c56bf823eb5581a054463ae52"
+      },
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:48.558064Z",
+        "http_status": 200,
+        "request_log_line": 9,
+        "url": "https://api.lever.co/v0/postings/palantir/29630180-0f10-4826-801f-12e226d3c7f1"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0094",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0095",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "states_range",
+      "claim_id": "c0096",
+      "dimension": "pay",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.capture",
+        "source_kind": "capture",
+        "source_sha256": "56c3495eb34b332ce570636afc3a558b56e09d5c56bf823eb5581a054463ae52"
+      },
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:48.558064Z",
+        "http_status": 200,
+        "request_log_line": 9,
+        "url": "https://api.lever.co/v0/postings/palantir/29630180-0f10-4826-801f-12e226d3c7f1"
+      }
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0097",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "e293fbcc8bf46217bb0581ce1bc661908ba6e9b1e7c90806d44e5347808c732a"
+      },
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:50.082893Z",
+        "http_status": 200,
+        "request_log_line": 10,
+        "url": "https://api.lever.co/v0/postings/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0098",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0099",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d17d3bc9898b6df55ecfb0784fae2c3373830123575f58c68c8381166d3b012"
+      },
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:50.082893Z",
+        "http_status": 200,
+        "request_log_line": 10,
+        "url": "https://api.lever.co/v0/postings/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa"
+      }
+    },
+    {
+      "assertion": "New York, NY",
+      "claim_id": "c0100",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d17d3bc9898b6df55ecfb0784fae2c3373830123575f58c68c8381166d3b012"
+      },
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:50.082893Z",
+        "http_status": 200,
+        "request_log_line": 10,
+        "url": "https://api.lever.co/v0/postings/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa"
+      }
+    },
+    {
+      "assertion": "onsite",
+      "claim_id": "c0101",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d17d3bc9898b6df55ecfb0784fae2c3373830123575f58c68c8381166d3b012"
+      },
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:50.082893Z",
+        "http_status": 200,
+        "request_log_line": 10,
+        "url": "https://api.lever.co/v0/postings/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0102",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0103",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0104",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0105",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "049758d2c6d40e41fb0b2c5f03fae4cc986cf493298437f499f361c78401d859"
+      },
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:51.587917Z",
+        "http_status": 200,
+        "request_log_line": 11,
+        "url": "https://api.lever.co/v0/postings/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0106",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0107",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+        "source_kind": "capture",
+        "source_sha256": "56a7e3f2224a193083f46d408f3545157480bcddd602743976b5f601f54a0806"
+      },
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:51.587917Z",
+        "http_status": 200,
+        "request_log_line": 11,
+        "url": "https://api.lever.co/v0/postings/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
+      }
+    },
+    {
+      "assertion": "New York, NY",
+      "claim_id": "c0108",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+        "source_kind": "capture",
+        "source_sha256": "56a7e3f2224a193083f46d408f3545157480bcddd602743976b5f601f54a0806"
+      },
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:51.587917Z",
+        "http_status": 200,
+        "request_log_line": 11,
+        "url": "https://api.lever.co/v0/postings/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0109",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+        "source_kind": "capture",
+        "source_sha256": "56a7e3f2224a193083f46d408f3545157480bcddd602743976b5f601f54a0806"
+      },
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:51.587917Z",
+        "http_status": 200,
+        "request_log_line": 11,
+        "url": "https://api.lever.co/v0/postings/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0110",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0111",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "states_range",
+      "claim_id": "c0112",
+      "dimension": "pay",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+        "source_kind": "capture",
+        "source_sha256": "56a7e3f2224a193083f46d408f3545157480bcddd602743976b5f601f54a0806"
+      },
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:51.587917Z",
+        "http_status": 200,
+        "request_log_line": 11,
+        "url": "https://api.lever.co/v0/postings/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
+      }
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0113",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "7c1329460268586bb2e204b3e3e99c94d9cfa418e0872db86c709d93a1f1a77a"
+      },
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:53.093342Z",
+        "http_status": 200,
+        "request_log_line": 12,
+        "url": "https://api.lever.co/v0/postings/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0114",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0115",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "source_kind": "capture",
+        "source_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+      },
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:53.093342Z",
+        "http_status": 200,
+        "request_log_line": 12,
+        "url": "https://api.lever.co/v0/postings/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af"
+      }
+    },
+    {
+      "assertion": "Seattle, WA",
+      "claim_id": "c0116",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "source_kind": "capture",
+        "source_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+      },
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:53.093342Z",
+        "http_status": 200,
+        "request_log_line": 12,
+        "url": "https://api.lever.co/v0/postings/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0117",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "source_kind": "capture",
+        "source_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+      },
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:53.093342Z",
+        "http_status": 200,
+        "request_log_line": 12,
+        "url": "https://api.lever.co/v0/postings/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0118",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0119",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "states_range",
+      "claim_id": "c0120",
+      "dimension": "pay",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "source_kind": "capture",
+        "source_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+      },
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:53.093342Z",
+        "http_status": 200,
+        "request_log_line": 12,
+        "url": "https://api.lever.co/v0/postings/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af"
+      }
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0121",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "20a8bb1d2b33f8de41e76f8a102e30c806b4fba18605a9becec91025a7a209bd"
+      },
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:54.601564Z",
+        "http_status": 200,
+        "request_log_line": 13,
+        "url": "https://api.lever.co/v0/postings/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a"
+      }
+    },
+    {
+      "assertion": "in_snapshot",
+      "claim_id": "c0122",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "snapshot_source": "data/raw/02.json",
+      "source_response": null
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0123",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+        "source_kind": "capture",
+        "source_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+      },
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:54.601564Z",
+        "http_status": 200,
+        "request_log_line": 13,
+        "url": "https://api.lever.co/v0/postings/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a"
+      }
+    },
+    {
+      "assertion": "New York, NY",
+      "claim_id": "c0124",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+        "source_kind": "capture",
+        "source_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+      },
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:54.601564Z",
+        "http_status": 200,
+        "request_log_line": 13,
+        "url": "https://api.lever.co/v0/postings/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a"
+      }
+    },
+    {
+      "assertion": "hybrid",
+      "claim_id": "c0125",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+        "source_kind": "capture",
+        "source_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+      },
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:54.601564Z",
+        "http_status": 200,
+        "request_log_line": 13,
+        "url": "https://api.lever.co/v0/postings/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0126",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0127",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "states_range",
+      "claim_id": "c0128",
+      "dimension": "pay",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+        "source_kind": "capture",
+        "source_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+      },
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:54.601564Z",
+        "http_status": 200,
+        "request_log_line": 13,
+        "url": "https://api.lever.co/v0/postings/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a"
+      }
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0129",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "fa7b70e2f71affdbd67ca1b308a4f9933664cb57b69cea2f8ba9a95061163f75"
+      },
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:56.146934Z",
+        "http_status": 200,
+        "request_log_line": 14,
+        "url": "https://api.lever.co/v0/postings/palantir/53fb4c05-f949-4146-a046-5c063c36a628"
+      }
+    },
+    {
+      "assertion": "new_to_snapshot",
+      "claim_id": "c0130",
+      "dimension": "new",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/list.capture",
+        "source_kind": "capture",
+        "source_sha256": "fb36ce04af7a6242c49c2072d753b102c2a7bdba53abdd1c5845ba3993249b74"
+      },
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:36.348602Z",
+        "http_status": 200,
+        "request_log_line": 1,
+        "url": "https://api.lever.co/v0/postings/palantir"
+      }
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0131",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.capture",
+        "source_kind": "capture",
+        "source_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1"
+      },
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:56.146934Z",
+        "http_status": 200,
+        "request_log_line": 14,
+        "url": "https://api.lever.co/v0/postings/palantir/53fb4c05-f949-4146-a046-5c063c36a628"
+      }
+    },
+    {
+      "assertion": "Madrid, Spain",
+      "claim_id": "c0132",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.capture",
+        "source_kind": "capture",
+        "source_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1"
+      },
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:56.146934Z",
+        "http_status": 200,
+        "request_log_line": 14,
+        "url": "https://api.lever.co/v0/postings/palantir/53fb4c05-f949-4146-a046-5c063c36a628"
+      }
+    },
+    {
+      "assertion": "onsite",
+      "claim_id": "c0133",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.capture",
+        "source_kind": "capture",
+        "source_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1"
+      },
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:56.146934Z",
+        "http_status": 200,
+        "request_log_line": 14,
+        "url": "https://api.lever.co/v0/postings/palantir/53fb4c05-f949-4146-a046-5c063c36a628"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0134",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0135",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0136",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "live_at_fetch",
+      "claim_id": "c0137",
+      "dimension": "liveness",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "66885306718054d90424469809f966d58a9c3c47afb0795b972d2a994b606bb4"
+      },
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:57.658737Z",
+        "http_status": 200,
+        "request_log_line": 15,
+        "url": "https://api.lever.co/v0/postings/palantir/8f15d728-99cc-4003-9add-928bd72a7f30"
+      }
+    },
+    {
+      "assertion": "new_to_snapshot",
+      "claim_id": "c0138",
+      "dimension": "new",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/text",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/list.capture",
+        "source_kind": "capture",
+        "source_sha256": "fb36ce04af7a6242c49c2072d753b102c2a7bdba53abdd1c5845ba3993249b74"
+      },
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:36.348602Z",
+        "http_status": 200,
+        "request_log_line": 1,
+        "url": "https://api.lever.co/v0/postings/palantir"
+      }
+    },
+    {
+      "assertion": "published_before_inferred_snapshot_time",
+      "claim_id": "c0139",
+      "dimension": "new",
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.capture",
+        "source_kind": "capture",
+        "source_sha256": "c745160b8cd934083b4906f4af6ffa59fe0305478f101f04d5e8269f5e80a55a"
+      },
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:57.658737Z",
+        "http_status": 200,
+        "request_log_line": 15,
+        "url": "https://api.lever.co/v0/postings/palantir/8f15d728-99cc-4003-9add-928bd72a7f30"
+      }
+    },
+    {
+      "assertion": "Canberra, Australia",
+      "claim_id": "c0140",
+      "dimension": "location",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.capture",
+        "source_kind": "capture",
+        "source_sha256": "c745160b8cd934083b4906f4af6ffa59fe0305478f101f04d5e8269f5e80a55a"
+      },
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:57.658737Z",
+        "http_status": 200,
+        "request_log_line": 15,
+        "url": "https://api.lever.co/v0/postings/palantir/8f15d728-99cc-4003-9add-928bd72a7f30"
+      }
+    },
+    {
+      "assertion": "onsite",
+      "claim_id": "c0141",
+      "dimension": "remote",
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.capture",
+        "source_kind": "capture",
+        "source_sha256": "c745160b8cd934083b4906f4af6ffa59fe0305478f101f04d5e8269f5e80a55a"
+      },
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "snapshot_source": null,
+      "source_response": {
+        "fetched_at": "2026-12-03T23:53:57.658737Z",
+        "http_status": 200,
+        "request_log_line": 15,
+        "url": "https://api.lever.co/v0/postings/palantir/8f15d728-99cc-4003-9add-928bd72a7f30"
+      }
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0142",
+      "dimension": "work_authorization",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0143",
+      "dimension": "sponsorship",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "snapshot_source": null,
+      "source_response": null
+    },
+    {
+      "assertion": "cannot_tell",
+      "claim_id": "c0144",
+      "dimension": "pay",
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "snapshot_source": null,
+      "source_response": null
+    }
+  ],
+  "preserved_snapshot_hashes": {
+    "FILTER.md": {
+      "bytes": 4278,
+      "sha256": "0fe051f1b6efcc6e72052ddde5085ab477857e39a599c949c30c4b1e8d57fae5"
+    },
+    "data/js2_summary.json": {
+      "bytes": 93,
+      "sha256": "be6633a020ac244e6417bf683bb63c2903be62c531936575be2e1e6adae0a615"
+    },
+    "data/raw/00.json": {
+      "bytes": 177318,
+      "sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+    },
+    "data/raw/01.json": {
+      "bytes": 483831,
+      "sha256": "49b4d62d4f2f4c65d71bec58c6cc76f15ac0ad3bd201b6d1d07e4f99ecc06732"
+    },
+    "data/raw/02.json": {
+      "bytes": 5931064,
+      "sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+    },
+    "engine.py": {
+      "bytes": 1853,
+      "sha256": "3eff7554c2ccddddc9146dfa6a57bf25e193baadc04f5300b29ec7a9ea9fc22b"
+    }
+  },
+  "responses": [
+    {
+      "attempts": 1,
+      "bytes": 166861,
+      "capture_file": "raw/gitlab/list.capture",
+      "capture_sha256": "fb49887aafe70936c2b0ec192e6b6f7b00bb76068ce43e8e5a4d65fa61a2d092",
+      "fetched_at": "2026-12-03T23:53:36.349093Z",
+      "http_status": 200,
+      "id": "list",
+      "indexed_by_note": {
+        "entry_sha256": "9cace509ef32242c33713858d5d8722e193698db171ee6613cc6e35abc3f1f0a",
+        "kind": "board_status_start",
+        "version_written": 1,
+        "worker": "gitlab"
+      },
+      "kind": "list",
+      "meta_file": "raw/gitlab/list.meta.json",
+      "meta_sha256": "592811218120e2d0e950223bb0e23bcf7f62a190b8a24717a42f7f11a392ff93",
+      "request_log_line": 1,
+      "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs",
+      "worker": "gitlab"
+    },
+    {
+      "attempts": 1,
+      "bytes": 18852,
+      "capture_file": "raw/gitlab/8922249002.capture",
+      "capture_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398",
+      "fetched_at": "2026-12-03T23:53:36.754102Z",
+      "http_status": 200,
+      "id": "8922249002",
+      "indexed_by_note": {
+        "entry_sha256": "6a26c6e97e2649257630475b2c598269179b96c0cd046d0e178efa6cc0919d28",
+        "kind": "posting",
+        "version_written": 7,
+        "worker": "gitlab"
+      },
+      "kind": "detail",
+      "meta_file": "raw/gitlab/8922249002.meta.json",
+      "meta_sha256": "818c34dfb9f41f4dea7d41ed6ed97e11e2f5bc0f3625cb32eb4542f3e47b6261",
+      "request_log_line": 2,
+      "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8922249002",
+      "worker": "gitlab"
+    },
+    {
+      "attempts": 1,
+      "bytes": 0,
+      "capture_file": null,
+      "capture_sha256": null,
+      "fetched_at": "2026-12-03T23:53:37.957806Z",
+      "http_status": 404,
+      "id": "8698330002",
+      "indexed_by_note": {
+        "entry_sha256": "47eac39262aa8a331f5b400e986cf8606b1d892d567157494f40704c5d766a57",
+        "kind": "posting",
+        "version_written": 2,
+        "worker": "gitlab"
+      },
+      "kind": "detail",
+      "meta_file": "raw/gitlab/8698330002.meta.json",
+      "meta_sha256": "4e03cc3a86e89da41116bb84a729d3ed00e8a9016a5dcb96772e239377f7a3fb",
+      "request_log_line": 3,
+      "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8698330002",
+      "worker": "gitlab"
+    },
+    {
+      "attempts": 1,
+      "bytes": 0,
+      "capture_file": null,
+      "capture_sha256": null,
+      "fetched_at": "2026-12-03T23:53:39.083896Z",
+      "http_status": 404,
+      "id": "8891836002",
+      "indexed_by_note": {
+        "entry_sha256": "7d5e2fba68e2963fe9642cc95bc97d6e77b3c38b9e79fa304f65feaf2228206d",
+        "kind": "posting",
+        "version_written": 4,
+        "worker": "gitlab"
+      },
+      "kind": "detail",
+      "meta_file": "raw/gitlab/8891836002.meta.json",
+      "meta_sha256": "e894d62088059d0d3159b76ed892993d5e148d10a6b52cb3788f1d6524ba1358",
+      "request_log_line": 4,
+      "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8891836002",
+      "worker": "gitlab"
+    },
+    {
+      "attempts": 1,
+      "bytes": 0,
+      "capture_file": null,
+      "capture_sha256": null,
+      "fetched_at": "2026-12-03T23:53:40.218384Z",
+      "http_status": 404,
+      "id": "8911684002",
+      "indexed_by_note": {
+        "entry_sha256": "ed2fe7b134b804f20f6b6d90739d8a1cf1a3f33976e6824d5d812cdf9a5a4f72",
+        "kind": "posting",
+        "version_written": 6,
+        "worker": "gitlab"
+      },
+      "kind": "detail",
+      "meta_file": "raw/gitlab/8911684002.meta.json",
+      "meta_sha256": "4a7af5de30077601a11eec5d0757374829eadc4450c38c0ec6ed6a65d462cdfd",
+      "request_log_line": 5,
+      "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8911684002",
+      "worker": "gitlab"
+    },
+    {
+      "attempts": 1,
+      "bytes": 5888110,
+      "capture_file": "raw/palantir/list.capture",
+      "capture_sha256": "fb36ce04af7a6242c49c2072d753b102c2a7bdba53abdd1c5845ba3993249b74",
+      "fetched_at": "2026-12-03T23:53:36.348602Z",
+      "http_status": 200,
+      "id": "list",
+      "indexed_by_note": {
+        "entry_sha256": "e72ccee15b6cf08e7b72e8e919d08ef6548214f972aeee6b16b1eddce06bc8c4",
+        "kind": "board_status_start",
+        "version_written": 3,
+        "worker": "palantir"
+      },
+      "kind": "list",
+      "meta_file": "raw/palantir/list.meta.json",
+      "meta_sha256": "42c18f05f89c1b8ee65a7b390fcd456a11b4a68ff3d0283118781c93b6baf8c9",
+      "request_log_line": 1,
+      "url": "https://api.lever.co/v0/postings/palantir",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 26003,
+      "capture_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+      "capture_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b",
+      "fetched_at": "2026-12-03T23:53:37.881379Z",
+      "http_status": 200,
+      "id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "indexed_by_note": {
+        "entry_sha256": "7abe222dc3820110ab15eed42943557e6f06e88b01c7e1a2aec0c127349cc6ef",
+        "kind": "posting",
+        "version_written": 11,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.meta.json",
+      "meta_sha256": "fdc185aac6f81101b35530668448c51bc47cf3cc79af58faa8dccc07e2ed0969",
+      "request_log_line": 2,
+      "url": "https://api.lever.co/v0/postings/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 29325,
+      "capture_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+      "capture_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086",
+      "fetched_at": "2026-12-03T23:53:39.415099Z",
+      "http_status": 200,
+      "id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "indexed_by_note": {
+        "entry_sha256": "9e4c879a65464e7b1137eb73aacbd4b5a57c6c3175de98a8eac9029f1f606671",
+        "kind": "posting",
+        "version_written": 5,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.meta.json",
+      "meta_sha256": "261565279f8e91ed285a7172a6d850351d2cb9b7579c17f63f443e0d5479ab37",
+      "request_log_line": 3,
+      "url": "https://api.lever.co/v0/postings/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 20158,
+      "capture_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.capture",
+      "capture_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d",
+      "fetched_at": "2026-12-03T23:53:40.916876Z",
+      "http_status": 200,
+      "id": "71ed917e-850a-484b-9454-fa66bdf24540",
+      "indexed_by_note": {
+        "entry_sha256": "2be02c5fdbc06615a58a828b2fdc906c8e367cc5d6392f92502684d1c3dbc1d1",
+        "kind": "posting",
+        "version_written": 9,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.meta.json",
+      "meta_sha256": "43b93dba9e4ac6a8fb956b9f9fb861fe4ca9789ca801078127b3a5fb9b958db1",
+      "request_log_line": 4,
+      "url": "https://api.lever.co/v0/postings/palantir/71ed917e-850a-484b-9454-fa66bdf24540",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 23966,
+      "capture_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+      "capture_sha256": "9c6beff8e3459997125bf6dee125218c0066853b7c136a3a4d68345780c68279",
+      "fetched_at": "2026-12-03T23:53:42.540110Z",
+      "http_status": 200,
+      "id": "c44510a1-9537-4c52-ae81-51546979fe47",
+      "indexed_by_note": {
+        "entry_sha256": "b7ade7927462f575a4360b75dab346f675280e9556cb48a3d35f08ef34ad814f",
+        "kind": "posting",
+        "version_written": 10,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.meta.json",
+      "meta_sha256": "10f350dd572f87b3bf36f988b7c33debde737e481b132d6a8cb0edd4cbb2bfa0",
+      "request_log_line": 5,
+      "url": "https://api.lever.co/v0/postings/palantir/c44510a1-9537-4c52-ae81-51546979fe47",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 28152,
+      "capture_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+      "capture_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1",
+      "fetched_at": "2026-12-03T23:53:44.034332Z",
+      "http_status": 200,
+      "id": "15844944-fb69-4b57-9531-e988650b20c6",
+      "indexed_by_note": {
+        "entry_sha256": "40e41fa0e1bb778bed5922e07e4755b405ab304f43d3c22bcfff307078f38d57",
+        "kind": "posting",
+        "version_written": 12,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.meta.json",
+      "meta_sha256": "c855526e25075f8c089c1d5680feb6c40daaf94070c58f9e2a725fd995e62544",
+      "request_log_line": 6,
+      "url": "https://api.lever.co/v0/postings/palantir/15844944-fb69-4b57-9531-e988650b20c6",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 26011,
+      "capture_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+      "capture_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1",
+      "fetched_at": "2026-12-03T23:53:45.555260Z",
+      "http_status": 200,
+      "id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "indexed_by_note": {
+        "entry_sha256": "3fe484e92672df1b3e88de0734b8f9805672b54ecd19ce2a726ca42423369c41",
+        "kind": "posting",
+        "version_written": 13,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.meta.json",
+      "meta_sha256": "1055f1c203aa761f05adc0b2e7a5a257a3fee6278745ed2e7b8b43aa8d129007",
+      "request_log_line": 7,
+      "url": "https://api.lever.co/v0/postings/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 22038,
+      "capture_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+      "capture_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1",
+      "fetched_at": "2026-12-03T23:53:47.049671Z",
+      "http_status": 200,
+      "id": "2458ba08-de79-4e8f-b553-060f9568727e",
+      "indexed_by_note": {
+        "entry_sha256": "28131b536e22e3c1b07ecd86b9d653a24eccb4f451dea43e7def1c67d261a572",
+        "kind": "posting",
+        "version_written": 14,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.meta.json",
+      "meta_sha256": "c11c915957c735416fb1232496e1310e727b7fa0434b85080c45046f13085253",
+      "request_log_line": 8,
+      "url": "https://api.lever.co/v0/postings/palantir/2458ba08-de79-4e8f-b553-060f9568727e",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 21634,
+      "capture_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.capture",
+      "capture_sha256": "56c3495eb34b332ce570636afc3a558b56e09d5c56bf823eb5581a054463ae52",
+      "fetched_at": "2026-12-03T23:53:48.558064Z",
+      "http_status": 200,
+      "id": "29630180-0f10-4826-801f-12e226d3c7f1",
+      "indexed_by_note": {
+        "entry_sha256": "04f39cc49cc2be9950b820ee2e10fe3274e4ee9a4bd02ebdc55ae81384bc4820",
+        "kind": "posting",
+        "version_written": 15,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.meta.json",
+      "meta_sha256": "0c7ab61b517d20d296a4d0f6bfbe5ac2fdd8d350e4bf780efe21f001d558aee0",
+      "request_log_line": 9,
+      "url": "https://api.lever.co/v0/postings/palantir/29630180-0f10-4826-801f-12e226d3c7f1",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 24983,
+      "capture_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+      "capture_sha256": "8d17d3bc9898b6df55ecfb0784fae2c3373830123575f58c68c8381166d3b012",
+      "fetched_at": "2026-12-03T23:53:50.082893Z",
+      "http_status": 200,
+      "id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "indexed_by_note": {
+        "entry_sha256": "0d12733977124c5b4ea4420c0f0971856997d85e1df02c0cfcfb38ded7dc7159",
+        "kind": "posting",
+        "version_written": 16,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.meta.json",
+      "meta_sha256": "e293fbcc8bf46217bb0581ce1bc661908ba6e9b1e7c90806d44e5347808c732a",
+      "request_log_line": 10,
+      "url": "https://api.lever.co/v0/postings/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 28956,
+      "capture_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+      "capture_sha256": "56a7e3f2224a193083f46d408f3545157480bcddd602743976b5f601f54a0806",
+      "fetched_at": "2026-12-03T23:53:51.587917Z",
+      "http_status": 200,
+      "id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "indexed_by_note": {
+        "entry_sha256": "d3f840b77346e68b842eb75366d1d68184e965922434ddb3fb41eb0adac68433",
+        "kind": "posting",
+        "version_written": 17,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.meta.json",
+      "meta_sha256": "049758d2c6d40e41fb0b2c5f03fae4cc986cf493298437f499f361c78401d859",
+      "request_log_line": 11,
+      "url": "https://api.lever.co/v0/postings/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 28142,
+      "capture_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+      "capture_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e",
+      "fetched_at": "2026-12-03T23:53:53.093342Z",
+      "http_status": 200,
+      "id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "indexed_by_note": {
+        "entry_sha256": "79ad6a0a7bce43abe53f9f94335763ba7d9954c19222ec0a95ba2863b5f87bc6",
+        "kind": "posting",
+        "version_written": 18,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.meta.json",
+      "meta_sha256": "7c1329460268586bb2e204b3e3e99c94d9cfa418e0872db86c709d93a1f1a77a",
+      "request_log_line": 12,
+      "url": "https://api.lever.co/v0/postings/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 19007,
+      "capture_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+      "capture_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920",
+      "fetched_at": "2026-12-03T23:53:54.601564Z",
+      "http_status": 200,
+      "id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "indexed_by_note": {
+        "entry_sha256": "59e86a0d49dc56107aca3edf32d576833454cd55646bd3c9332e9bf3fb14773d",
+        "kind": "posting",
+        "version_written": 19,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.meta.json",
+      "meta_sha256": "20a8bb1d2b33f8de41e76f8a102e30c806b4fba18605a9becec91025a7a209bd",
+      "request_log_line": 13,
+      "url": "https://api.lever.co/v0/postings/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 15742,
+      "capture_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.capture",
+      "capture_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1",
+      "fetched_at": "2026-12-03T23:53:56.146934Z",
+      "http_status": 200,
+      "id": "53fb4c05-f949-4146-a046-5c063c36a628",
+      "indexed_by_note": {
+        "entry_sha256": "c628f9951df02c2bc20626b688a37ef96e9e00f937b5e857240765a55392bf3c",
+        "kind": "posting",
+        "version_written": 20,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.meta.json",
+      "meta_sha256": "fa7b70e2f71affdbd67ca1b308a4f9933664cb57b69cea2f8ba9a95061163f75",
+      "request_log_line": 14,
+      "url": "https://api.lever.co/v0/postings/palantir/53fb4c05-f949-4146-a046-5c063c36a628",
+      "worker": "palantir"
+    },
+    {
+      "attempts": 1,
+      "bytes": 16183,
+      "capture_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.capture",
+      "capture_sha256": "c745160b8cd934083b4906f4af6ffa59fe0305478f101f04d5e8269f5e80a55a",
+      "fetched_at": "2026-12-03T23:53:57.658737Z",
+      "http_status": 200,
+      "id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+      "indexed_by_note": {
+        "entry_sha256": "837653e4b818378812001e4e71953a727b3f3b605df200414ca3f7b561898c0b",
+        "kind": "posting",
+        "version_written": 21,
+        "worker": "palantir"
+      },
+      "kind": "detail",
+      "meta_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.meta.json",
+      "meta_sha256": "66885306718054d90424469809f966d58a9c3c47afb0795b972d2a994b606bb4",
+      "request_log_line": 15,
+      "url": "https://api.lever.co/v0/postings/palantir/8f15d728-99cc-4003-9add-928bd72a7f30",
+      "worker": "palantir"
+    }
+  ],
+  "run": "run-20261203T235335569519Z",
+  "run_kind": "real",
+  "t0": {
+    "basis": "inferred_from_run_id",
+    "iso": "2026-11-10T18:42:50.624583Z",
+    "run_id": "20261110T184250624583Z"
+  }
+}

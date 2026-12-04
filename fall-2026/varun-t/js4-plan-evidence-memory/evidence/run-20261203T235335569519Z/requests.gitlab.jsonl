@@ -1,0 +1,5 @@
+{"attempt":0,"requests_left":29,"url":"https://boards-api.greenhouse.io/v1/boards/gitlab/jobs","worker":"gitlab"}
+{"attempt":0,"requests_left":28,"url":"https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8922249002","worker":"gitlab"}
+{"attempt":0,"requests_left":27,"url":"https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8698330002","worker":"gitlab"}
+{"attempt":0,"requests_left":26,"url":"https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8891836002","worker":"gitlab"}
+{"attempt":0,"requests_left":25,"url":"https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8911684002","worker":"gitlab"}

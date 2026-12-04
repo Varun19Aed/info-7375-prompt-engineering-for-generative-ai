@@ -1,0 +1,19 @@
+{
+  "ids": {
+    "gitlab": [
+      "8698330002",
+      "8891836002",
+      "8911684002",
+      "8922249002"
+    ],
+    "palantir": [
+      "15844944-fb69-4b57-9531-e988650b20c6",
+      "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "c44510a1-9537-4c52-ae81-51546979fe47"
+    ]
+  },
+  "note": "no human verdicts exist; the owner judges raw records before seeing verifier output",
+  "seed": 7375
+}

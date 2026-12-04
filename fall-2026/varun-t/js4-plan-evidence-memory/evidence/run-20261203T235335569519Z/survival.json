@@ -1,0 +1,37 @@
+{
+  "killed": [],
+  "notes_sha256": "34a5673c0cd25ac529de55a7fdc50235f01ac01385c0969c9a7c9dd74993c13c",
+  "requests": {
+    "failures": [],
+    "ok": true,
+    "per_worker": {
+      "gitlab": 5,
+      "palantir": 15
+    },
+    "total": 20
+  },
+  "survival": {
+    "counts": {
+      "accepted_total": 22,
+      "captures_on_disk": 37,
+      "entries": 22,
+      "gitlab": {
+        "accepted": 6,
+        "entries_in_notes": 6,
+        "stale": 0
+      },
+      "palantir": {
+        "accepted": 16,
+        "entries_in_notes": 16,
+        "stale": 0
+      },
+      "version": 22,
+      "worker_states": {
+        "gitlab": "ENDPOINT_STOP",
+        "palantir": "DONE"
+      }
+    },
+    "failures": [],
+    "ok": true
+  }
+}

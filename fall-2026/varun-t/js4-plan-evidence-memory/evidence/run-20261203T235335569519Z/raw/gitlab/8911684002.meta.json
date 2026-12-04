@@ -1,0 +1,14 @@
+{
+  "attempts": 1,
+  "bytes": 0,
+  "capture_sha256": null,
+  "fetched_at": "2026-12-03T23:53:40.218384Z",
+  "id": "8911684002",
+  "id_match": null,
+  "kind": "detail",
+  "reason": "http_404",
+  "redirect_location": null,
+  "status": 404,
+  "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs/8911684002",
+  "worker": "gitlab"
+}

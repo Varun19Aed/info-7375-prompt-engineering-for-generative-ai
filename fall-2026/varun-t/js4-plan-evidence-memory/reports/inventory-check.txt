@@ -1,0 +1,21 @@
+# Test inventory check
+# command: python3 -B tests/check_inventory.py
+# run at (UTC): 2026-12-03T23:45:17Z
+# git HEAD: d7773831c947a79a865fa6d11c06f29b0054297e
+# python: Python 3.13.5
+# platform: Darwin 24.6.0
+# env JS4_FAILURE_PHASE=unset
+# network: none (offline; no live endpoint is contacted)
+
+inventory IDs in PLAN.md: 44 (T01 .. T44)
+test methods found: 188
+IDs without any test: none
+test IDs not in the inventory: none
+gated (failure-triggering) methods:
+  T26  test_T26_the_broken_variant_loses_an_update_in_every_round_and_the_survival_check_catches_it
+  T28  test_T28_a_process_killed_while_holding_the_lock_does_not_wedge_the_file
+  T28  test_T28_a_process_killed_between_temp_write_and_replace_leaves_the_notes_valid
+  T36  test_T36_a_deliberately_wrong_verifier_cannot_make_the_checker_agree_with_it
+  T37  test_T37_a_deliberately_vulnerable_stub_that_follows_urls_in_text_is_caught_by_the_same_assertion
+
+# exit code: 0

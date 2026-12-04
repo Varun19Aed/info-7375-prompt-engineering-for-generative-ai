@@ -1,0 +1,186 @@
+{
+  "differences": [
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "live_at_fetch",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "live_at_fetch",
+      "dimension": "liveness",
+      "fabricated_difference": true,
+      "posting_id": "GitLab:9000000350"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "Remote, FABRICATED",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "Remote, FABRICATED",
+      "dimension": "location",
+      "fabricated_difference": true,
+      "posting_id": "GitLab:9000000350"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "new_to_snapshot",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "new_to_snapshot",
+      "dimension": "new",
+      "fabricated_difference": true,
+      "posting_id": "GitLab:9000000350"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "published_after_inferred_snapshot_time",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "published_after_snapshot",
+      "dimension": "new",
+      "fabricated_difference": true,
+      "posting_id": "GitLab:9000000350"
+    },
+    {
+      "after_label": "INSUFFICIENT",
+      "after_observed": null,
+      "before_label": null,
+      "before_observed": null,
+      "claim": "states_range",
+      "dimension": "pay",
+      "fabricated_difference": true,
+      "posting_id": "GitLab:9000000350"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "remote",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "remote",
+      "dimension": "remote",
+      "fabricated_difference": true,
+      "posting_id": "GitLab:9000000350"
+    },
+    {
+      "after_label": "INSUFFICIENT",
+      "after_observed": null,
+      "before_label": null,
+      "before_observed": null,
+      "claim": null,
+      "dimension": "sponsorship",
+      "fabricated_difference": true,
+      "posting_id": "GitLab:9000000350"
+    },
+    {
+      "after_label": "INSUFFICIENT",
+      "after_observed": null,
+      "before_label": null,
+      "before_observed": null,
+      "claim": null,
+      "dimension": "work_authorization",
+      "fabricated_difference": true,
+      "posting_id": "GitLab:9000000350"
+    },
+    {
+      "after_label": "CONTRADICTED",
+      "after_observed": "not_found_at_fetch",
+      "before_label": "SUPPORTED",
+      "before_observed": "live_at_fetch",
+      "claim": "live_at_fetch",
+      "dimension": "liveness",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1"
+    },
+    {
+      "after_label": "CONTRADICTED",
+      "after_observed": "FABRICATED, Elsewhere",
+      "before_label": "SUPPORTED",
+      "before_observed": "New York, NY",
+      "claim": "New York, NY",
+      "dimension": "location",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "live_at_fetch",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "live_at_fetch",
+      "dimension": "liveness",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "FABRICATED",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "FABRICATED",
+      "dimension": "location",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "new_to_snapshot",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "new_to_snapshot",
+      "dimension": "new",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "published_after_inferred_snapshot_time",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "published_after_snapshot",
+      "dimension": "new",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c"
+    },
+    {
+      "after_label": "INSUFFICIENT",
+      "after_observed": null,
+      "before_label": null,
+      "before_observed": null,
+      "claim": "states_range",
+      "dimension": "pay",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c"
+    },
+    {
+      "after_label": "SUPPORTED",
+      "after_observed": "remote",
+      "before_label": null,
+      "before_observed": null,
+      "claim": "remote",
+      "dimension": "remote",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c"
+    },
+    {
+      "after_label": "INSUFFICIENT",
+      "after_observed": null,
+      "before_label": null,
+      "before_observed": null,
+      "claim": null,
+      "dimension": "sponsorship",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c"
+    },
+    {
+      "after_label": "INSUFFICIENT",
+      "after_observed": null,
+      "before_label": null,
+      "before_observed": null,
+      "claim": null,
+      "dimension": "work_authorization",
+      "fabricated_difference": true,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c"
+    }
+  ],
+  "note": "Every difference was produced by a labelled fabricated mutation. None was observed in the world.",
+  "run_kind": "seeded_replay"
+}

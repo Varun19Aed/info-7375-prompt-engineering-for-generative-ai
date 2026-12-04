@@ -1,0 +1,12 @@
+{
+  "bytes_read": 185713,
+  "consecutive_failures": 0,
+  "detail_404": 3,
+  "detail_attempted": 3,
+  "notes_written": 6,
+  "reason": "every detail request after the canary returned 404",
+  "requests_made": 5,
+  "retries_made": 0,
+  "state": "ENDPOINT_STOP",
+  "worker": "gitlab"
+}

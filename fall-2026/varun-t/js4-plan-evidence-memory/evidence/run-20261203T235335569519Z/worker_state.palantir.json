@@ -1,0 +1,11 @@
+{
+  "bytes_read": 6218410,
+  "consecutive_failures": 0,
+  "detail_404": 0,
+  "detail_attempted": 13,
+  "notes_written": 16,
+  "requests_made": 15,
+  "retries_made": 0,
+  "state": "DONE",
+  "worker": "palantir"
+}

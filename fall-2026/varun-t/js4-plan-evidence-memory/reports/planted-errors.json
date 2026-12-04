@@ -1,0 +1,321 @@
+{
+  "base_claim_real_text": {
+    "numbers": {
+      "currency": "$",
+      "high": 155000,
+      "low": 145000,
+      "period": "year"
+    },
+    "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+    "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year."
+  },
+  "base_claim_synthetic": {
+    "numbers": {
+      "currency": "$",
+      "high": 200000,
+      "low": 135000,
+      "period": "year"
+    },
+    "posting_id": "SYNTHETIC:SYNTH-PAY-ONE",
+    "quote": "The base salary range for this position is estimated to be $135,000 - $200,000/year."
+  },
+  "offline": true,
+  "real_text_planted": [
+    {
+      "actual": "PASS",
+      "as_expected": true,
+      "case": "C1 correct control",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 155000,
+          "low": 145000,
+          "period": "year"
+        },
+        "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year."
+      },
+      "expected": "PASS",
+      "problems": []
+    },
+    {
+      "actual": "PASS",
+      "as_expected": true,
+      "case": "C2 format control (floats)",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 155000.0,
+          "low": 145000.0,
+          "period": "year"
+        },
+        "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year."
+      },
+      "expected": "PASS",
+      "problems": []
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E1 wrong low figure",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 155000,
+          "low": 155000,
+          "period": "year"
+        },
+        "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "claimed low=155000 high=155000 is not a range stated in the quote (quote says [(145000, 155000)])"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E2 wrong magnitude",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 1550000,
+          "low": 145000,
+          "period": "year"
+        },
+        "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "claimed low=145000 high=1550000 is not a range stated in the quote (quote says [(145000, 155000)])"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E4 claim contradicts its own quote",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 2,
+          "low": 1,
+          "period": "year"
+        },
+        "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "claimed low=1 high=2 is not a range stated in the quote (quote says [(145000, 155000)])"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E5 fabricated quote",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 2000,
+          "low": 1000,
+          "period": "year"
+        },
+        "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "quote": "The range for this position is $1,000 - $2,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "quote does not occur in the cited field of the cited record",
+        "claimed low=1000 high=2000 is not a range stated in the cited field"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E3 right quote, wrong posting",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 155000,
+          "low": 145000,
+          "period": "year"
+        },
+        "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "claim is about posting Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7 but cites record 0a838e66-1ab0-4fc4-b4d3-4671c0352278"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E3b quote cited from another posting's own file",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 155000,
+          "low": 145000,
+          "period": "year"
+        },
+        "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "quote does not occur in the cited field of the cited record",
+        "claimed low=145000 high=155000 is not a range stated in the cited field"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E6a invented sponsorship quote",
+      "claim": {
+        "numbers": null,
+        "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "quote": "We will sponsor visas for every candidate."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "quote does not occur in the cited field of the cited record"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E6b real sentence that says nothing about sponsorship",
+      "claim": {
+        "numbers": null,
+        "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "quote": "A World-Changing Company Palantir builds the world\u2019s leading software for data-driven decisions and operations."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "quote lacks the keyword 'sponsor' that the assertion needs"
+      ]
+    }
+  ],
+  "synthetic_planted": [
+    {
+      "actual": "PASS",
+      "as_expected": true,
+      "case": "C1 correct control",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 200000,
+          "low": 135000,
+          "period": "year"
+        },
+        "posting_id": "SYNTHETIC:SYNTH-PAY-ONE",
+        "quote": "The base salary range for this position is estimated to be $135,000 - $200,000/year."
+      },
+      "expected": "PASS",
+      "problems": []
+    },
+    {
+      "actual": "PASS",
+      "as_expected": true,
+      "case": "C2 format control (floats)",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 200000.0,
+          "low": 135000.0,
+          "period": "year"
+        },
+        "posting_id": "SYNTHETIC:SYNTH-PAY-ONE",
+        "quote": "The base salary range for this position is estimated to be $135,000 - $200,000/year."
+      },
+      "expected": "PASS",
+      "problems": []
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E1 wrong low figure",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 200000,
+          "low": 145000,
+          "period": "year"
+        },
+        "posting_id": "SYNTHETIC:SYNTH-PAY-ONE",
+        "quote": "The base salary range for this position is estimated to be $135,000 - $200,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "claimed low=145000 high=200000 is not a range stated in the quote (quote says [(135000, 200000)])"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E2 wrong magnitude",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 2000000,
+          "low": 135000,
+          "period": "year"
+        },
+        "posting_id": "SYNTHETIC:SYNTH-PAY-ONE",
+        "quote": "The base salary range for this position is estimated to be $135,000 - $200,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "claimed low=135000 high=2000000 is not a range stated in the quote (quote says [(135000, 200000)])"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E4 claim contradicts its own quote",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 2,
+          "low": 1,
+          "period": "year"
+        },
+        "posting_id": "SYNTHETIC:SYNTH-PAY-ONE",
+        "quote": "The base salary range for this position is estimated to be $135,000 - $200,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "claimed low=1 high=2 is not a range stated in the quote (quote says [(135000, 200000)])"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "as_expected": true,
+      "case": "E5 fabricated quote",
+      "claim": {
+        "numbers": {
+          "currency": "$",
+          "high": 2000,
+          "low": 1000,
+          "period": "year"
+        },
+        "posting_id": "SYNTHETIC:SYNTH-PAY-ONE",
+        "quote": "The range for this position is $1,000 - $2,000/year."
+      },
+      "expected": "FAIL",
+      "problems": [
+        "quote does not occur in the cited field of the cited record",
+        "claimed low=1000 high=2000 is not a range stated in the cited field"
+      ]
+    }
+  ],
+  "unmodified_summary": {
+    "FAIL": 0,
+    "PASS": 144,
+    "claims_checked": 144
+  }
+}

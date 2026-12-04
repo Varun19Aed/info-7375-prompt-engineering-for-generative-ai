@@ -1,0 +1,35 @@
+{
+  "files": {
+    "FILTER.md": {
+      "bytes": 4278,
+      "sha256": "0fe051f1b6efcc6e72052ddde5085ab477857e39a599c949c30c4b1e8d57fae5"
+    },
+    "data/js2_summary.json": {
+      "bytes": 93,
+      "sha256": "be6633a020ac244e6417bf683bb63c2903be62c531936575be2e1e6adae0a615"
+    },
+    "data/raw/00.json": {
+      "bytes": 177318,
+      "sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+    },
+    "data/raw/01.json": {
+      "bytes": 483831,
+      "sha256": "49b4d62d4f2f4c65d71bec58c6cc76f15ac0ad3bd201b6d1d07e4f99ecc06732"
+    },
+    "data/raw/02.json": {
+      "bytes": 5931064,
+      "sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+    },
+    "engine.py": {
+      "bytes": 1853,
+      "sha256": "3eff7554c2ccddddc9146dfa6a57bf25e193baadc04f5300b29ec7a9ea9fc22b"
+    }
+  },
+  "git_commit": "8d000bbbb3b4e5f96cf0d838e96d485e0ee6353a",
+  "plan_version": "1.1",
+  "t0": {
+    "basis": "inferred_from_run_id",
+    "iso": "2026-11-10T18:42:50.624583Z",
+    "run_id": "20261110T184250624583Z"
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "entries": [
+    {
+      "base_version": 0,
+      "capture_index": [
+        {
+          "bytes": 166861,
+          "capture_file": "raw/gitlab/list.capture",
+          "capture_sha256": "fb49887aafe70936c2b0ec192e6b6f7b00bb76068ce43e8e5a4d65fa61a2d092"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/gitlab/list.meta.json",
+          "capture_sha256": "592811218120e2d0e950223bb0e23bcf7f62a190b8a24717a42f7f11a392ff93"
+        }
+      ],
+      "kind": "board_status_start",
+      "payload": {
+        "canary": "ok",
+        "endpoint_suspect": false,
+        "list_complete": true,
+        "list_reasons": [],
+        "requests_made": 2,
+        "shared_cause_suspected": false,
+        "state": "RUNNING"
+      },
+      "posting_id": null,
+      "prev_entry_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "run_kind": "real",
+      "seq": 1,
+      "submitted_sha256": "c331f27aa8384ab232442af99d92482642ca321940545a3958f9d162941db0a5",
+      "verdict_inputs": [],
+      "version_written": 1,
+      "worker": "gitlab",
+      "written_at": "2026-12-03T23:53:37.957168Z"
+    },
+    {
+      "base_version": 1,
+      "capture_index": [
+        {
+          "bytes": null,
+          "capture_file": "raw/gitlab/8698330002.meta.json",
+          "capture_sha256": "4e03cc3a86e89da41116bb84a729d3ed00e8a9016a5dcb96772e239377f7a3fb"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "GitLab:8698330002",
+      "prev_entry_sha256": "9cace509ef32242c33713858d5d8722e193698db171ee6613cc6e35abc3f1f0a",
+      "run_kind": "real",
+      "seq": 2,
+      "submitted_sha256": "30539c3f3b393c1a06494087b54635c6b7fdfb5908ee5087fd4fe65d8fe507cb",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 404
+        },
+        {
+          "observation": "in_list",
+          "value": false
+        },
+        {
+          "observation": "list_complete",
+          "value": true
+        }
+      ],
+      "version_written": 2,
+      "worker": "gitlab",
+      "written_at": "2026-12-03T23:53:39.082731Z"
+    },
+    {
+      "base_version": 2,
+      "capture_index": [
+        {
+          "bytes": 5888110,
+          "capture_file": "raw/palantir/list.capture",
+          "capture_sha256": "fb36ce04af7a6242c49c2072d753b102c2a7bdba53abdd1c5845ba3993249b74"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/list.meta.json",
+          "capture_sha256": "42c18f05f89c1b8ee65a7b390fcd456a11b4a68ff3d0283118781c93b6baf8c9"
+        }
+      ],
+      "kind": "board_status_start",
+      "payload": {
+        "canary": "ok",
+        "endpoint_suspect": false,
+        "list_complete": false,
+        "list_reasons": [
+          "no_completeness_signal"
+        ],
+        "requests_made": 2,
+        "shared_cause_suspected": false,
+        "state": "RUNNING"
+      },
+      "posting_id": null,
+      "prev_entry_sha256": "47eac39262aa8a331f5b400e986cf8606b1d892d567157494f40704c5d766a57",
+      "run_kind": "real",
+      "seq": 3,
+      "submitted_sha256": "91cc7b38d7fef844ae2c489bf62aa4f800990c4ded0891ae5b580136191e41c4",
+      "verdict_inputs": [],
+      "version_written": 3,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:39.413789Z"
+    },
+    {
+      "base_version": 3,
+      "capture_index": [
+        {
+          "bytes": null,
+          "capture_file": "raw/gitlab/8891836002.meta.json",
+          "capture_sha256": "e894d62088059d0d3159b76ed892993d5e148d10a6b52cb3788f1d6524ba1358"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "GitLab:8891836002",
+      "prev_entry_sha256": "e72ccee15b6cf08e7b72e8e919d08ef6548214f972aeee6b16b1eddce06bc8c4",
+      "run_kind": "real",
+      "seq": 4,
+      "submitted_sha256": "1ecd62c44b93652c3c3f36c1df9c2820f69a6d736dbfa0fad01c500b36f66cf2",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 404
+        },
+        {
+          "observation": "in_list",
+          "value": false
+        },
+        {
+          "observation": "list_complete",
+          "value": true
+        }
+      ],
+      "version_written": 4,
+      "worker": "gitlab",
+      "written_at": "2026-12-03T23:53:40.217204Z"
+    },
+    {
+      "base_version": 4,
+      "capture_index": [
+        {
+          "bytes": 29325,
+          "capture_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+          "capture_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.meta.json",
+          "capture_sha256": "261565279f8e91ed285a7172a6d850351d2cb9b7579c17f63f443e0d5479ab37"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "prev_entry_sha256": "7d5e2fba68e2963fe9642cc95bc97d6e77b3c38b9e79fa304f65feaf2228206d",
+      "run_kind": "real",
+      "seq": 5,
+      "submitted_sha256": "eab18c57ef387e097d54e1cc45796d3c161b84c884d25f6c91a20fea7f22e9bb",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 5,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:40.915519Z"
+    },
+    {
+      "base_version": 5,
+      "capture_index": [
+        {
+          "bytes": null,
+          "capture_file": "raw/gitlab/8911684002.meta.json",
+          "capture_sha256": "4a7af5de30077601a11eec5d0757374829eadc4450c38c0ec6ed6a65d462cdfd"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "GitLab:8911684002",
+      "prev_entry_sha256": "9e4c879a65464e7b1137eb73aacbd4b5a57c6c3175de98a8eac9029f1f606671",
+      "run_kind": "real",
+      "seq": 6,
+      "submitted_sha256": "f2de0b46c89334bb90892842e174e52b9ff6df8eb8cd0df185234879c8b21715",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 404
+        },
+        {
+          "observation": "in_list",
+          "value": false
+        },
+        {
+          "observation": "list_complete",
+          "value": true
+        }
+      ],
+      "version_written": 6,
+      "worker": "gitlab",
+      "written_at": "2026-12-03T23:53:41.351269Z"
+    },
+    {
+      "base_version": 6,
+      "capture_index": [
+        {
+          "bytes": 18852,
+          "capture_file": "raw/gitlab/8922249002.capture",
+          "capture_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/gitlab/8922249002.meta.json",
+          "capture_sha256": "818c34dfb9f41f4dea7d41ed6ed97e11e2f5bc0f3625cb32eb4542f3e47b6261"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "GitLab:8922249002",
+      "prev_entry_sha256": "ed2fe7b134b804f20f6b6d90739d8a1cf1a3f33976e6824d5d812cdf9a5a4f72",
+      "run_kind": "real",
+      "seq": 7,
+      "submitted_sha256": "70cc0d7dc3b013845fe4c9fde610c738db4824a8fea4d716cb02e77b98db0124",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": true
+        }
+      ],
+      "version_written": 7,
+      "worker": "gitlab",
+      "written_at": "2026-12-03T23:53:41.353071Z"
+    },
+    {
+      "base_version": 7,
+      "capture_index": [],
+      "kind": "board_status_end",
+      "payload": {
+        "endpoint_suspect": true,
+        "many_404_after_canary": true,
+        "shared_cause_suspected": false,
+        "state": "ENDPOINT_STOP"
+      },
+      "posting_id": null,
+      "prev_entry_sha256": "6a26c6e97e2649257630475b2c598269179b96c0cd046d0e178efa6cc0919d28",
+      "run_kind": "real",
+      "seq": 8,
+      "submitted_sha256": "7572bfcc9733346eee1cfa4321d59659ff06c66a2fa9f813874d8a215ded62c6",
+      "verdict_inputs": [],
+      "version_written": 8,
+      "worker": "gitlab",
+      "written_at": "2026-12-03T23:53:41.354734Z"
+    },
+    {
+      "base_version": 8,
+      "capture_index": [
+        {
+          "bytes": 20158,
+          "capture_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.capture",
+          "capture_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.meta.json",
+          "capture_sha256": "43b93dba9e4ac6a8fb956b9f9fb861fe4ca9789ca801078127b3a5fb9b958db1"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "prev_entry_sha256": "461c19e391725959e1af382d750bc5e65e75b03c60882a1e1eb0b50e020cb585",
+      "run_kind": "real",
+      "seq": 9,
+      "submitted_sha256": "c92d91fd6051f1c6df869a838b8837b49b68b1102b68ded01b715e46cbb7b2ec",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 9,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:42.538594Z"
+    },
+    {
+      "base_version": 9,
+      "capture_index": [
+        {
+          "bytes": 23966,
+          "capture_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+          "capture_sha256": "9c6beff8e3459997125bf6dee125218c0066853b7c136a3a4d68345780c68279"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.meta.json",
+          "capture_sha256": "10f350dd572f87b3bf36f988b7c33debde737e481b132d6a8cb0edd4cbb2bfa0"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "prev_entry_sha256": "2be02c5fdbc06615a58a828b2fdc906c8e367cc5d6392f92502684d1c3dbc1d1",
+      "run_kind": "real",
+      "seq": 10,
+      "submitted_sha256": "49757fa8894a084fc0c8988bbfcefbf47dba16a8629799c5ca18c4c2dfac1dc9",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 10,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:44.030652Z"
+    },
+    {
+      "base_version": 10,
+      "capture_index": [
+        {
+          "bytes": 26003,
+          "capture_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+          "capture_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.meta.json",
+          "capture_sha256": "fdc185aac6f81101b35530668448c51bc47cf3cc79af58faa8dccc07e2ed0969"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "prev_entry_sha256": "b7ade7927462f575a4360b75dab346f675280e9556cb48a3d35f08ef34ad814f",
+      "run_kind": "real",
+      "seq": 11,
+      "submitted_sha256": "2a64de4d066d5c51bf06ec4be82a8e72749c631e7f48325ecbf916f4ee0fa6b4",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 11,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:44.033004Z"
+    },
+    {
+      "base_version": 11,
+      "capture_index": [
+        {
+          "bytes": 28152,
+          "capture_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+          "capture_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.meta.json",
+          "capture_sha256": "c855526e25075f8c089c1d5680feb6c40daaf94070c58f9e2a725fd995e62544"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "prev_entry_sha256": "7abe222dc3820110ab15eed42943557e6f06e88b01c7e1a2aec0c127349cc6ef",
+      "run_kind": "real",
+      "seq": 12,
+      "submitted_sha256": "8d56e562dc5cf5c65affb7056dc2e8a05b95b625b16b46cdf489ad9502b6dfd5",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 12,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:45.553001Z"
+    },
+    {
+      "base_version": 12,
+      "capture_index": [
+        {
+          "bytes": 26011,
+          "capture_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+          "capture_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.meta.json",
+          "capture_sha256": "1055f1c203aa761f05adc0b2e7a5a257a3fee6278745ed2e7b8b43aa8d129007"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "prev_entry_sha256": "40e41fa0e1bb778bed5922e07e4755b405ab304f43d3c22bcfff307078f38d57",
+      "run_kind": "real",
+      "seq": 13,
+      "submitted_sha256": "352e4782ea10af27fb43185fe1bcb7d9c5d6ecebe740b0943ebd958e74a10125",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 13,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:47.047101Z"
+    },
+    {
+      "base_version": 13,
+      "capture_index": [
+        {
+          "bytes": 22038,
+          "capture_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+          "capture_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.meta.json",
+          "capture_sha256": "c11c915957c735416fb1232496e1310e727b7fa0434b85080c45046f13085253"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "prev_entry_sha256": "3fe484e92672df1b3e88de0734b8f9805672b54ecd19ce2a726ca42423369c41",
+      "run_kind": "real",
+      "seq": 14,
+      "submitted_sha256": "6d5afa948927065af41d0322ee1a94f081bf8ab8bc0ed1235ab4b61c3976f069",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 14,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:48.555938Z"
+    },
+    {
+      "base_version": 14,
+      "capture_index": [
+        {
+          "bytes": 21634,
+          "capture_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.capture",
+          "capture_sha256": "56c3495eb34b332ce570636afc3a558b56e09d5c56bf823eb5581a054463ae52"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.meta.json",
+          "capture_sha256": "0c7ab61b517d20d296a4d0f6bfbe5ac2fdd8d350e4bf780efe21f001d558aee0"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "prev_entry_sha256": "28131b536e22e3c1b07ecd86b9d653a24eccb4f451dea43e7def1c67d261a572",
+      "run_kind": "real",
+      "seq": 15,
+      "submitted_sha256": "9a363dd5ab939099ee997078cfcd7c82bbbacf7130dec2e5885b4afc07cac73a",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 15,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:50.081262Z"
+    },
+    {
+      "base_version": 15,
+      "capture_index": [
+        {
+          "bytes": 24983,
+          "capture_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+          "capture_sha256": "8d17d3bc9898b6df55ecfb0784fae2c3373830123575f58c68c8381166d3b012"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.meta.json",
+          "capture_sha256": "e293fbcc8bf46217bb0581ce1bc661908ba6e9b1e7c90806d44e5347808c732a"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "prev_entry_sha256": "04f39cc49cc2be9950b820ee2e10fe3274e4ee9a4bd02ebdc55ae81384bc4820",
+      "run_kind": "real",
+      "seq": 16,
+      "submitted_sha256": "311ef84992a7bf511ebb54de24a37c0fee96c2593c37d0bff5688c4f1c523ed9",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 16,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:51.586504Z"
+    },
+    {
+      "base_version": 16,
+      "capture_index": [
+        {
+          "bytes": 28956,
+          "capture_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+          "capture_sha256": "56a7e3f2224a193083f46d408f3545157480bcddd602743976b5f601f54a0806"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.meta.json",
+          "capture_sha256": "049758d2c6d40e41fb0b2c5f03fae4cc986cf493298437f499f361c78401d859"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "prev_entry_sha256": "0d12733977124c5b4ea4420c0f0971856997d85e1df02c0cfcfb38ded7dc7159",
+      "run_kind": "real",
+      "seq": 17,
+      "submitted_sha256": "d5592b4833ce63b99f87bcd524f660e74e671231fe51a98a7496349e590a5c4b",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 17,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:53.091856Z"
+    },
+    {
+      "base_version": 17,
+      "capture_index": [
+        {
+          "bytes": 28142,
+          "capture_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+          "capture_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.meta.json",
+          "capture_sha256": "7c1329460268586bb2e204b3e3e99c94d9cfa418e0872db86c709d93a1f1a77a"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "prev_entry_sha256": "d3f840b77346e68b842eb75366d1d68184e965922434ddb3fb41eb0adac68433",
+      "run_kind": "real",
+      "seq": 18,
+      "submitted_sha256": "06bed3bcd8df252edaef1d17d7fe3054cc2562cbf0fb112a20c2a0524cb63d35",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 18,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:54.600349Z"
+    },
+    {
+      "base_version": 18,
+      "capture_index": [
+        {
+          "bytes": 19007,
+          "capture_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+          "capture_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.meta.json",
+          "capture_sha256": "20a8bb1d2b33f8de41e76f8a102e30c806b4fba18605a9becec91025a7a209bd"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "prev_entry_sha256": "79ad6a0a7bce43abe53f9f94335763ba7d9954c19222ec0a95ba2863b5f87bc6",
+      "run_kind": "real",
+      "seq": 19,
+      "submitted_sha256": "bbde0cc6981e213e967b92c4446ec6041f24cbf1cf7e3ff3feb97ead6fe22750",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 19,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:56.144956Z"
+    },
+    {
+      "base_version": 19,
+      "capture_index": [
+        {
+          "bytes": 15742,
+          "capture_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.capture",
+          "capture_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.meta.json",
+          "capture_sha256": "fa7b70e2f71affdbd67ca1b308a4f9933664cb57b69cea2f8ba9a95061163f75"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "prev_entry_sha256": "59e86a0d49dc56107aca3edf32d576833454cd55646bd3c9332e9bf3fb14773d",
+      "run_kind": "real",
+      "seq": 20,
+      "submitted_sha256": "aea4e8e3f93e79e03a455bb7dd0e4e98b8873878ad65380339dd646d85419fb2",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 20,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:57.656332Z"
+    },
+    {
+      "base_version": 20,
+      "capture_index": [
+        {
+          "bytes": 16183,
+          "capture_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.capture",
+          "capture_sha256": "c745160b8cd934083b4906f4af6ffa59fe0305478f101f04d5e8269f5e80a55a"
+        },
+        {
+          "bytes": null,
+          "capture_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.meta.json",
+          "capture_sha256": "66885306718054d90424469809f966d58a9c3c47afb0795b972d2a994b606bb4"
+        }
+      ],
+      "kind": "posting",
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "prev_entry_sha256": "c628f9951df02c2bc20626b688a37ef96e9e00f937b5e857240765a55392bf3c",
+      "run_kind": "real",
+      "seq": 21,
+      "submitted_sha256": "6e0db1aa064035f736a3c901c2bbd32b9e7128cde700102caa84866e9410c665",
+      "verdict_inputs": [
+        {
+          "observation": "detail_http_status",
+          "value": 200
+        },
+        {
+          "observation": "in_list",
+          "value": true
+        },
+        {
+          "observation": "list_complete",
+          "value": false
+        }
+      ],
+      "version_written": 21,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:59.215185Z"
+    },
+    {
+      "base_version": 21,
+      "capture_index": [],
+      "kind": "board_status_end",
+      "payload": {
+        "endpoint_suspect": false,
+        "requests_made": 15,
+        "shared_cause_suspected": false,
+        "state": "DONE"
+      },
+      "posting_id": null,
+      "prev_entry_sha256": "837653e4b818378812001e4e71953a727b3f3b605df200414ca3f7b561898c0b",
+      "run_kind": "real",
+      "seq": 22,
+      "submitted_sha256": "213691f8a4befcf0c91dc1e26cd34397f0cfd17e5e032a783293ee1cfcb3483e",
+      "verdict_inputs": [],
+      "version_written": 22,
+      "worker": "palantir",
+      "written_at": "2026-12-03T23:53:59.217753Z"
+    }
+  ],
+  "run_id": "20261203T235335569519Z",
+  "run_kind": "real",
+  "schema": 1,
+  "version": 22
+}

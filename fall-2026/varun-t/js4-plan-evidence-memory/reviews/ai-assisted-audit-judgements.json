@@ -1,0 +1,1276 @@
+{
+ "auditor": "Claude (claude-sonnet-5-5), AI-assisted audit; NOT an independent human audit",
+ "basis_values": "live = this run's HTTP responses (2026-12-03); historical = the preserved snapshot (data/raw, captured before the run); none = no evidence exists",
+ "claim_framing": {
+  "liveness": "the posting is live at fetch time",
+  "location": "the posting's listed location is the stated value",
+  "new_to_snapshot": "the posting is new relative to the preserved snapshot (an id absent from the snapshot)",
+  "pay": "the posting states a pay range",
+  "published_after_snapshot": "the posting was published after the inferred snapshot time T0 2026-11-10T18:42:50.624583Z (inferred from a run id, unverified)",
+  "remote": "the posting's remote/hybrid/onsite status is the stated value",
+  "sponsorship": "the posting states whether visa sponsorship is offered",
+  "work_authorization": "the posting states a work-authorization (right to work) requirement or preference"
+ },
+ "judgements": {
+  "gitlab": {
+   "8698330002": {
+    "rows": {
+     "liveness": {
+      "answer": "not found at fetch time",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "404",
+        "record_id": "8698330002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8698330002.meta.json",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "8698330002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/list.capture",
+        "type": "absent_from_list"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The detail request for this exact id returned HTTP 404, and the live list (237 ids, meta.total 237, consistent with complete) does not contain the id. Both were fetched about 1.6 seconds apart. 'Not found at fetch time' is all that is established; it does not say the posting is permanently closed."
+     },
+     "location": {
+      "answer": "Remote, Canada",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/location/name",
+        "kind": "historical",
+        "quote": "Remote, Canada",
+        "record_id": "8698330002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Only the preserved snapshot says where the posting was located. There is no live body, so the current location of this posting cannot be confirmed; as of the snapshot it was listed as stated."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/title",
+        "kind": "historical",
+        "quote": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
+        "record_id": "8698330002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot, so the claim 'new to the snapshot' is false."
+     },
+     "pay": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "same as work authorization",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No text exists to judge from. Pay is not estimated."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/first_published",
+        "kind": "historical",
+        "record_id": "8698330002",
+        "source": "data/raw/00.json",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The snapshot record's first_published is earlier than the inferred snapshot time."
+     },
+     "remote": {
+      "answer": "remote (location label)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/location/name",
+        "kind": "historical",
+        "quote": "Remote, Canada",
+        "record_id": "8698330002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The snapshot location string begins 'Remote'. That is a location label, not a statement of employer policy, and it is historical: there is no live body to confirm it today."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "same as work authorization: no description text exists for this posting in any evidence file",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No text exists to judge from."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "the snapshot record's fields (id, title, location, dates, requisition id); it has no description or content field. The live response has no body (HTTP 404).",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "The snapshot record has no description text and the live request returned no body."
+     }
+    },
+    "title": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK"
+   },
+   "8891836002": {
+    "rows": {
+     "liveness": {
+      "answer": "not found at fetch time",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "404",
+        "record_id": "8891836002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8891836002.meta.json",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "8891836002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/list.capture",
+        "type": "absent_from_list"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The detail request for this exact id returned HTTP 404, and the live list (237 ids, meta.total 237, consistent with complete) does not contain the id. Both were fetched about 1.6 seconds apart. 'Not found at fetch time' is all that is established; it does not say the posting is permanently closed."
+     },
+     "location": {
+      "answer": "Remote, United Kingdom",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/location/name",
+        "kind": "historical",
+        "quote": "Remote, United Kingdom",
+        "record_id": "8891836002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Only the preserved snapshot says where the posting was located. There is no live body, so the current location of this posting cannot be confirmed; as of the snapshot it was listed as stated."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/title",
+        "kind": "historical",
+        "quote": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth",
+        "record_id": "8891836002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot, so the claim 'new to the snapshot' is false."
+     },
+     "pay": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "same as work authorization",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No text exists to judge from. Pay is not estimated."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/first_published",
+        "kind": "historical",
+        "record_id": "8891836002",
+        "source": "data/raw/00.json",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The snapshot record's first_published is earlier than the inferred snapshot time."
+     },
+     "remote": {
+      "answer": "remote (location label)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/location/name",
+        "kind": "historical",
+        "quote": "Remote, United Kingdom",
+        "record_id": "8891836002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The snapshot location string begins 'Remote'. That is a location label, not a statement of employer policy, and it is historical: there is no live body to confirm it today."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "same as work authorization: no description text exists for this posting in any evidence file",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No text exists to judge from."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "the snapshot record's fields (id, title, location, dates, requisition id); it has no description or content field. The live response has no body (HTTP 404).",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "The snapshot record has no description text and the live request returned no body."
+     }
+    },
+    "title": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth"
+   },
+   "8911684002": {
+    "rows": {
+     "liveness": {
+      "answer": "not found at fetch time",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "404",
+        "record_id": "8911684002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8911684002.meta.json",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "8911684002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/list.capture",
+        "type": "absent_from_list"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The detail request for this exact id returned HTTP 404, and the live list (237 ids, meta.total 237, consistent with complete) does not contain the id. Both were fetched about 1.6 seconds apart. 'Not found at fetch time' is all that is established; it does not say the posting is permanently closed."
+     },
+     "location": {
+      "answer": "Remote, Poland",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/location/name",
+        "kind": "historical",
+        "quote": "Remote, Poland",
+        "record_id": "8911684002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Only the preserved snapshot says where the posting was located. There is no live body, so the current location of this posting cannot be confirmed; as of the snapshot it was listed as stated."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/title",
+        "kind": "historical",
+        "quote": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth",
+        "record_id": "8911684002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot, so the claim 'new to the snapshot' is false."
+     },
+     "pay": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "same as work authorization",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No text exists to judge from. Pay is not estimated."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/first_published",
+        "kind": "historical",
+        "record_id": "8911684002",
+        "source": "data/raw/00.json",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The snapshot record's first_published is earlier than the inferred snapshot time."
+     },
+     "remote": {
+      "answer": "remote (location label)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/location/name",
+        "kind": "historical",
+        "quote": "Remote, Poland",
+        "record_id": "8911684002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The snapshot location string begins 'Remote'. That is a location label, not a statement of employer policy, and it is historical: there is no live body to confirm it today."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "same as work authorization: no description text exists for this posting in any evidence file",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No text exists to judge from."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "none",
+      "evidence": [
+       {
+        "kind": "historical",
+        "searched": "the snapshot record's fields (id, title, location, dates, requisition id); it has no description or content field. The live response has no body (HTTP 404).",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "The snapshot record has no description text and the live request returned no body."
+     }
+    },
+    "title": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth"
+   },
+   "8922249002": {
+    "rows": {
+     "liveness": {
+      "answer": "live at fetch",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "200",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8922249002.meta.json",
+        "type": "quote"
+       },
+       {
+        "field": "/id",
+        "kind": "live",
+        "quote": "8922249002",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8922249002.capture",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/list.capture",
+        "type": "present_in_list"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "HTTP 200 for this id, the response's own id equals the requested id, and the id is in the live list fetched in the same second."
+     },
+     "location": {
+      "answer": "Remote, Canada; Remote, United States",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/location/name",
+        "kind": "live",
+        "quote": "Remote, Canada; Remote, United States",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8922249002.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The live response's structured location field states it (the snapshot says the same)."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/title",
+        "kind": "historical",
+        "quote": "Intermediate Fullstack Engineer, Subscription Lifecycle ",
+        "record_id": "8922249002",
+        "source": "data/raw/00.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot."
+     },
+     "pay": {
+      "answer": "states a base salary range of $115,200 to $194,400 USD for US residents; period not stated",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/content",
+        "kind": "live",
+        "quote": "United States Salary Range $115,200 — $194,400 USD",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8922249002.capture",
+        "type": "quote"
+       },
+       {
+        "field": "/content",
+        "kind": "live",
+        "quote": "The base salary range does not include any bonuses, equity, or benefits.",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8922249002.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The text states the range under 'United States Salary Range' and says the base salary range excludes bonuses, equity and benefits. It does not say per year, so no period is assumed."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/first_published",
+        "kind": "live",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8922249002.capture",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "first_published 2026-11-03 is earlier than the inferred snapshot time 2026-11-10."
+     },
+     "remote": {
+      "answer": "remote",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/location/name",
+        "kind": "live",
+        "quote": "Remote, Canada; Remote, United States",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8922249002.capture",
+        "type": "quote"
+       },
+       {
+        "field": "/content",
+        "kind": "live",
+        "quote": "All of our roles are remote, however some roles may carry specific location-based eligibility requirements.",
+        "record_id": "8922249002",
+        "source": "evidence/run-20261203T235335569519Z/raw/gitlab/8922249002.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The structured location starts 'Remote' and the posting text says all roles are remote (with possible location-based eligibility requirements)."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence mentions sponsorship, visas or immigration. Silence is not evidence either way."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "The text says some roles may carry 'location-based eligibility requirements' and that the pay range is for US residents; neither states a right-to-work requirement or preference. The only mention of citizenship is in the equal-opportunity statement, which is not a requirement.",
+      "related_facts_not_counted": [
+       "\"All of our roles are remote, however some roles may carry specific location-based eligibility requirements.\" (generic, not about right to work)"
+      ]
+     }
+    },
+    "title": "Intermediate Fullstack Engineer, Subscription Lifecycle "
+   }
+  },
+  "palantir": {
+   "15844944-fb69-4b57-9531-e988650b20c6": {
+    "rows": {
+     "liveness": {
+      "answer": "live at fetch",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "200",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.meta.json",
+        "type": "quote"
+       },
+       {
+        "field": "/id",
+        "kind": "live",
+        "quote": "15844944-fb69-4b57-9531-e988650b20c6",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/list.capture",
+        "type": "present_in_list"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "HTTP 200, the response's own id equals the requested id, and the id is in the live list. The Palantir list is INCOMPLETE, so presence is positive evidence only. A 200 shows the posting is served, not that it still accepts applications."
+     },
+     "location": {
+      "answer": "Washington, D.C.",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/categories/location",
+        "kind": "live",
+        "quote": "Washington, D.C.",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured location field of the live response; identical to the snapshot's."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/text",
+        "kind": "historical",
+        "quote": "Software Engineer, New Grad - Production Infrastructure",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source": "data/raw/02.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot."
+     },
+     "pay": {
+      "answer": "states a salary range of $145,000 to $155,000 per year",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/additionalPlain",
+        "kind": "live",
+        "quote": "The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The posting states the range in a sentence headed 'Salary'. It also says total compensation may include other items; the range is the stated salary range."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/createdAt",
+        "kind": "live",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "createdAt is earlier than the inferred snapshot time (and equals the snapshot's createdAt)."
+     },
+     "remote": {
+      "answer": "hybrid",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/workplaceType",
+        "kind": "live",
+        "quote": "hybrid",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured workplaceType of the live response (identical to the snapshot). The generic boilerplate about hybrid options and in-person work is not used."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence mentions sponsorship, visas or immigration. Silence is not evidence either way."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence states a right-to-work or work-authorization requirement or preference. A security-clearance sentence exists but is a different matter.",
+      "related_facts_not_counted": [
+       "Active US Security clearance, or eligibility and willingness to obtain a US Security clearance. (under the list heading 'What We Value'; a security clearance is not the same as legal work authorization, so it is not counted)"
+      ]
+     }
+    },
+    "title": "Software Engineer, New Grad - Production Infrastructure"
+   },
+   "2da4be12-bc7a-4950-87db-e9d68d955ff7": {
+    "rows": {
+     "liveness": {
+      "answer": "live at fetch",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "200",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.meta.json",
+        "type": "quote"
+       },
+       {
+        "field": "/id",
+        "kind": "live",
+        "quote": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/list.capture",
+        "type": "present_in_list"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "HTTP 200, the response's own id equals the requested id, and the id is in the live list. The Palantir list is INCOMPLETE, so presence is positive evidence only. A 200 shows the posting is served, not that it still accepts applications."
+     },
+     "location": {
+      "answer": "New York, NY",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/categories/location",
+        "kind": "live",
+        "quote": "New York, NY",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured location field of the live response; identical to the snapshot's."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/text",
+        "kind": "historical",
+        "quote": "Full Stack Software Engineer - Application Development",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source": "data/raw/02.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot."
+     },
+     "pay": {
+      "answer": "states a salary range of $135,000 to $200,000 per year",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/additionalPlain",
+        "kind": "live",
+        "quote": "The estimated salary range for this position is estimated to be $135,000 - $200,000/year.",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The posting states the range in a sentence headed 'Salary'. It also says total compensation may include other items; the range is the stated salary range."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/createdAt",
+        "kind": "live",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "createdAt is earlier than the inferred snapshot time (and equals the snapshot's createdAt)."
+     },
+     "remote": {
+      "answer": "hybrid",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/workplaceType",
+        "kind": "live",
+        "quote": "hybrid",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured workplaceType of the live response (identical to the snapshot). The generic boilerplate about hybrid options and in-person work is not used."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence mentions sponsorship, visas or immigration. Silence is not evidence either way."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence states a right-to-work or work-authorization requirement or preference. A security-clearance sentence exists but is a different matter.",
+      "related_facts_not_counted": [
+       "Active US Security clearance, or eligibility and willingness to obtain a US Security clearance is beneficial, but not necessary. (under the list heading 'What We Value'; a security clearance is not the same as legal work authorization, so it is not counted)"
+      ]
+     }
+    },
+    "title": "Full Stack Software Engineer - Application Development"
+   },
+   "3b4ae28e-c4f2-4654-83b4-64366bfe72fa": {
+    "rows": {
+     "liveness": {
+      "answer": "live at fetch",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "200",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.meta.json",
+        "type": "quote"
+       },
+       {
+        "field": "/id",
+        "kind": "live",
+        "quote": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/list.capture",
+        "type": "present_in_list"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "HTTP 200, the response's own id equals the requested id, and the id is in the live list. The Palantir list is INCOMPLETE, so presence is positive evidence only. A 200 shows the posting is served, not that it still accepts applications."
+     },
+     "location": {
+      "answer": "New York, NY",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/categories/location",
+        "kind": "live",
+        "quote": "New York, NY",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured location field of the live response; identical to the snapshot's."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/text",
+        "kind": "historical",
+        "quote": "Software Engineer - Core Interfaces",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source": "data/raw/02.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot."
+     },
+     "pay": {
+      "answer": "states a salary range of $135,000 to $200,000 per year",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/additionalPlain",
+        "kind": "live",
+        "quote": "The estimated salary range for this position is estimated to be $135,000 - $200,000/year.",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The posting states the range in a sentence headed 'Salary'. It also says total compensation may include other items; the range is the stated salary range."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/createdAt",
+        "kind": "live",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "createdAt is earlier than the inferred snapshot time (and equals the snapshot's createdAt)."
+     },
+     "remote": {
+      "answer": "onsite",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/workplaceType",
+        "kind": "live",
+        "quote": "onsite",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured workplaceType of the live response (identical to the snapshot). The generic boilerplate about hybrid options and in-person work is not used."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence mentions sponsorship, visas or immigration. Silence is not evidence either way."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence states a right-to-work or work-authorization requirement or preference."
+     }
+    },
+    "title": "Software Engineer - Core Interfaces"
+   },
+   "4d5a144e-87ea-45e2-a68c-3fad590629af": {
+    "rows": {
+     "liveness": {
+      "answer": "live at fetch",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "200",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.meta.json",
+        "type": "quote"
+       },
+       {
+        "field": "/id",
+        "kind": "live",
+        "quote": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/list.capture",
+        "type": "present_in_list"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "HTTP 200, the response's own id equals the requested id, and the id is in the live list. The Palantir list is INCOMPLETE, so presence is positive evidence only. A 200 shows the posting is served, not that it still accepts applications."
+     },
+     "location": {
+      "answer": "Seattle, WA",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/categories/location",
+        "kind": "live",
+        "quote": "Seattle, WA",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured location field of the live response; identical to the snapshot's."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/text",
+        "kind": "historical",
+        "quote": "Software Engineer, New Grad - Production Infrastructure",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source": "data/raw/02.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot."
+     },
+     "pay": {
+      "answer": "states a salary range of $145,000 to $155,000 per year",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/additionalPlain",
+        "kind": "live",
+        "quote": "The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "The posting states the range in a sentence headed 'Salary'. It also says total compensation may include other items; the range is the stated salary range."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/createdAt",
+        "kind": "live",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "createdAt is earlier than the inferred snapshot time (and equals the snapshot's createdAt)."
+     },
+     "remote": {
+      "answer": "hybrid",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/workplaceType",
+        "kind": "live",
+        "quote": "hybrid",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured workplaceType of the live response (identical to the snapshot). The generic boilerplate about hybrid options and in-person work is not used."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence mentions sponsorship, visas or immigration. Silence is not evidence either way."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence states a right-to-work or work-authorization requirement or preference. A security-clearance sentence exists but is a different matter.",
+      "related_facts_not_counted": [
+       "Active US Security clearance, or eligibility and willingness to obtain a US Security clearance. (under the list heading 'What We Value'; a security clearance is not the same as legal work authorization, so it is not counted)"
+      ]
+     }
+    },
+    "title": "Software Engineer, New Grad - Production Infrastructure"
+   },
+   "c44510a1-9537-4c52-ae81-51546979fe47": {
+    "rows": {
+     "liveness": {
+      "answer": "live at fetch",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/status",
+        "kind": "live",
+        "quote": "200",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.meta.json",
+        "type": "quote"
+       },
+       {
+        "field": "/id",
+        "kind": "live",
+        "quote": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "type": "quote"
+       },
+       {
+        "kind": "live",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/list.capture",
+        "type": "present_in_list"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "HTTP 200, the response's own id equals the requested id, and the id is in the live list. The Palantir list is INCOMPLETE, so presence is positive evidence only. A 200 shows the posting is served, not that it still accepts applications."
+     },
+     "location": {
+      "answer": "London, United Kingdom",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/categories/location",
+        "kind": "live",
+        "quote": "London, United Kingdom",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured location field of the live response; identical to the snapshot's."
+     },
+     "new_to_snapshot": {
+      "answer": "in the snapshot (not new)",
+      "basis": "historical",
+      "evidence": [
+       {
+        "field": "/text",
+        "kind": "historical",
+        "quote": "Full Stack Software Engineer - Application Development",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source": "data/raw/02.json",
+        "type": "quote"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "The id is a record of the preserved snapshot."
+     },
+     "pay": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No salary or compensation figure in any currency was found (searched for $, GBP, euro and pound signs and the words salary/compensation). Pay is not estimated."
+     },
+     "published_after_snapshot": {
+      "answer": "published before T0",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/createdAt",
+        "kind": "live",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "type": "before_inferred_T0"
+       }
+      ],
+      "judgement": "CONTRADICTED",
+      "reason": "createdAt is earlier than the inferred snapshot time (and equals the snapshot's createdAt)."
+     },
+     "remote": {
+      "answer": "hybrid",
+      "basis": "live",
+      "evidence": [
+       {
+        "field": "/workplaceType",
+        "kind": "live",
+        "quote": "hybrid",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source": "evidence/run-20261203T235335569519Z/raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "type": "quote"
+       }
+      ],
+      "judgement": "SUPPORTED",
+      "reason": "Structured workplaceType of the live response (identical to the snapshot). The generic boilerplate about hybrid options and in-person work is not used."
+     },
+     "sponsorship": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence mentions sponsorship, visas or immigration. Silence is not evidence either way."
+     },
+     "work_authorization": {
+      "answer": "I cannot tell",
+      "basis": "live",
+      "evidence": [
+       {
+        "kind": "live",
+        "searched": "all free-text fields of the response read in full (GitLab: /content; Palantir: /descriptionPlain, /lists/*/text, /lists/*/content, /additionalPlain), keyword search for sponsor|visa|immigration|work permit|right to work|authori[sz]|citizen|clearance|eligib|\\$|salary|compensation|£|€|GBP",
+        "type": "searched_and_found_nothing"
+       }
+      ],
+      "judgement": "INSUFFICIENT",
+      "reason": "No sentence states a right-to-work or work-authorization requirement or preference. A security-clearance sentence exists but is a different matter.",
+      "related_facts_not_counted": [
+       "Active UK Security clearance, or eligibility and willingness to obtain a UK Security clearance is beneficial, but not necessary. (under the list heading 'What We Value'; a security clearance is not the same as legal work authorization, so it is not counted)"
+      ]
+     }
+    },
+    "title": "Full Stack Software Engineer - Application Development"
+   }
+  }
+ },
+ "labels": "SUPPORTED = the claim's observed value is established by the evidence; CONTRADICTED = the evidence shows the claim is false; INSUFFICIENT = I cannot tell"
+}

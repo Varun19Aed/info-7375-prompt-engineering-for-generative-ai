@@ -1,0 +1,886 @@
+{
+ "cases": [
+  {
+   "case": "sponsor-offered-supported",
+   "claim": "offered",
+   "dimension": "sponsorship",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-SP-OFF"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "sponsor-claim-offered-contradicted-by-not-offered",
+   "claim": "offered",
+   "dimension": "sponsorship",
+   "ev": {},
+   "expected": "CONTRADICTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-SP-NOT"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "sponsor-not-offered-supported",
+   "claim": "not_offered",
+   "dimension": "sponsorship",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-SP-NOT"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "sponsor-silence-insufficient",
+   "claim": "offered",
+   "dimension": "sponsorship",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-SP-NONE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "sponsor-events-is-not-visa-sponsorship",
+   "claim": null,
+   "dimension": "sponsorship",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-SP-EVENT"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "sponsor-none_stated-never-supported",
+   "claim": "none_stated",
+   "dimension": "sponsorship",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-SP-NONE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "workauth-required-supported",
+   "claim": "required",
+   "dimension": "work_authorization",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-WA-REQ"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "workauth-preferred-claim-required-contradicted",
+   "claim": "required",
+   "dimension": "work_authorization",
+   "ev": {},
+   "expected": "CONTRADICTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-WA-PREF"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "workauth-preferred-supported",
+   "claim": "preferred",
+   "dimension": "work_authorization",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-WA-PREF"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "workauth-silence-insufficient",
+   "claim": "required",
+   "dimension": "work_authorization",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-WA-NONE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "pay-range-supported",
+   "claim": {
+    "high": 200000,
+    "low": 135000
+   },
+   "dimension": "pay",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-PAY-ONE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "pay-wrong-low-contradicted",
+   "claim": {
+    "high": 200000,
+    "low": 145000
+   },
+   "dimension": "pay",
+   "ev": {},
+   "expected": "CONTRADICTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-PAY-ONE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "pay-no-figure-insufficient",
+   "claim": null,
+   "dimension": "pay",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-PAY-NONE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "pay-two-ranges-both-reported",
+   "claim": null,
+   "dimension": "pay",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-PAY-MULTI"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "remote-structured-hybrid-supported-boilerplate-ignored",
+   "claim": "hybrid",
+   "dimension": "remote",
+   "ev": {
+    "boilerplate": [
+     "In-person work affords creative outcomes."
+    ]
+   },
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-REM-HYB"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "remote-claim-remote-contradicted-by-structured-hybrid",
+   "claim": "remote",
+   "dimension": "remote",
+   "ev": {
+    "boilerplate": [
+     "In-person work affords creative outcomes."
+    ]
+   },
+   "expected": "CONTRADICTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-REM-HYB"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "remote-unrecognised-workplacetype-insufficient",
+   "claim": null,
+   "dimension": "remote",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-REM-FLEX"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "remote-structured-vs-text-disagree-insufficient",
+   "claim": null,
+   "dimension": "remote",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-REM-DISAGREE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "remote-text-only-supported",
+   "claim": "remote",
+   "dimension": "remote",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-REM-TEXT"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "remote-nothing-insufficient",
+   "claim": null,
+   "dimension": "remote",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-REM-NONE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "remote-gitlab-location-label-supported",
+   "claim": null,
+   "dimension": "remote",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-GL-REMOTE"
+   },
+   "worker": "gitlab"
+  },
+  {
+   "case": "remote-gitlab-dublin-insufficient",
+   "claim": null,
+   "dimension": "remote",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-GL-DUBLIN"
+   },
+   "worker": "gitlab"
+  },
+  {
+   "case": "location-supported",
+   "claim": "London",
+   "dimension": "location",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-LOC-LONDON"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "location-claim-paris-contradicted",
+   "claim": "Paris",
+   "dimension": "location",
+   "ev": {},
+   "expected": "CONTRADICTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-LOC-LONDON"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "location-missing-insufficient",
+   "claim": null,
+   "dimension": "location",
+   "ev": {},
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-LOC-NONE"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "liveness-200-canary-supported",
+   "claim": "live_at_fetch",
+   "dimension": "liveness",
+   "ev": {
+    "canary_ok": true,
+    "id": "X1",
+    "list_check": {
+     "complete": false,
+     "ids": []
+    }
+   },
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail_meta": "SYNTH-META-200"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "liveness-200-no-canary-insufficient",
+   "claim": "live_at_fetch",
+   "dimension": "liveness",
+   "ev": {
+    "canary_ok": false,
+    "id": "X1",
+    "list_check": null
+   },
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail_meta": "SYNTH-META-200"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "liveness-404-complete-list-canary-contradicted",
+   "claim": "live_at_fetch",
+   "dimension": "liveness",
+   "ev": {
+    "canary_ok": true,
+    "id": "X1",
+    "list_check": {
+     "complete": true,
+     "ids": [
+      "Y1",
+      "Y2"
+     ]
+    }
+   },
+   "expected": "CONTRADICTED",
+   "index": 0,
+   "records": {
+    "detail_meta": "SYNTH-META-404"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "liveness-404-incomplete-list-insufficient",
+   "claim": "live_at_fetch",
+   "dimension": "liveness",
+   "ev": {
+    "canary_ok": true,
+    "id": "X1",
+    "list_check": {
+     "complete": false,
+     "ids": [
+      "Y1"
+     ]
+    }
+   },
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail_meta": "SYNTH-META-404"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "liveness-404-id-still-in-list-insufficient",
+   "claim": "live_at_fetch",
+   "dimension": "liveness",
+   "ev": {
+    "canary_ok": true,
+    "id": "X1",
+    "list_check": {
+     "complete": true,
+     "ids": [
+      "X1"
+     ]
+    }
+   },
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail_meta": "SYNTH-META-404"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "liveness-404-canary-failed-insufficient",
+   "claim": "live_at_fetch",
+   "dimension": "liveness",
+   "ev": {
+    "canary_ok": false,
+    "id": "X1",
+    "list_check": {
+     "complete": true,
+     "ids": []
+    }
+   },
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail_meta": "SYNTH-META-404"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "liveness-503-insufficient",
+   "claim": "live_at_fetch",
+   "dimension": "liveness",
+   "ev": {
+    "canary_ok": true,
+    "id": "X1",
+    "list_check": {
+     "complete": true,
+     "ids": []
+    }
+   },
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {
+    "detail_meta": "SYNTH-META-503"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "liveness-not-requested-list-absence-alone-insufficient",
+   "claim": "live_at_fetch",
+   "dimension": "liveness",
+   "ev": {
+    "canary_ok": true,
+    "id": "X1",
+    "list_check": {
+     "complete": true,
+     "ids": []
+    }
+   },
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {},
+   "worker": "palantir"
+  },
+  {
+   "case": "new-in-list-not-in-snapshot-supported",
+   "claim": "new_to_snapshot",
+   "dimension": "new",
+   "ev": {
+    "in_list": true,
+    "in_snapshot": false
+   },
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "list": "SYNTH-NEW-LIST"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "new-in-snapshot-contradicted",
+   "claim": "new_to_snapshot",
+   "dimension": "new",
+   "ev": {
+    "in_snapshot": true
+   },
+   "expected": "CONTRADICTED",
+   "index": 0,
+   "records": {
+    "snapshot": "SYNTH-IN-SNAP"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "new-neither-insufficient",
+   "claim": "new_to_snapshot",
+   "dimension": "new",
+   "ev": {
+    "in_list": false,
+    "in_snapshot": false
+   },
+   "expected": "INSUFFICIENT",
+   "index": 0,
+   "records": {},
+   "worker": "palantir"
+  },
+  {
+   "case": "published-after-t0-supported",
+   "claim": "published_after_snapshot",
+   "dimension": "new",
+   "ev": {
+    "in_list": true,
+    "in_snapshot": false,
+    "t0": {
+     "basis": "inferred_from_run_id",
+     "iso": "2026-11-10T18:42:50.624583Z",
+     "run_id": "SYNTHETIC"
+    }
+   },
+   "expected": "SUPPORTED",
+   "index": 1,
+   "records": {
+    "list": "SYNTH-NEW-LIST"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "published-before-t0-contradicted",
+   "claim": "published_after_snapshot",
+   "dimension": "new",
+   "ev": {
+    "in_list": true,
+    "in_snapshot": false,
+    "t0": {
+     "basis": "inferred_from_run_id",
+     "iso": "2026-11-10T18:42:50.624583Z",
+     "run_id": "SYNTHETIC"
+    }
+   },
+   "expected": "CONTRADICTED",
+   "index": 1,
+   "records": {
+    "list": "SYNTH-NEW-OLD"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "published-without-t0-insufficient",
+   "claim": "published_after_snapshot",
+   "dimension": "new",
+   "ev": {
+    "in_list": true,
+    "in_snapshot": false
+   },
+   "expected": "INSUFFICIENT",
+   "index": 1,
+   "records": {
+    "list": "SYNTH-NEW-LIST"
+   },
+   "worker": "palantir"
+  },
+  {
+   "case": "published-after-t0-greenhouse-iso-supported",
+   "claim": "published_after_snapshot",
+   "dimension": "new",
+   "ev": {
+    "in_list": true,
+    "in_snapshot": false,
+    "t0": {
+     "basis": "inferred_from_run_id",
+     "iso": "2026-11-10T18:42:50.624583Z",
+     "run_id": "SYNTHETIC"
+    }
+   },
+   "expected": "SUPPORTED",
+   "index": 1,
+   "records": {
+    "list": "SYNTH-NEW-GH"
+   },
+   "worker": "gitlab"
+  },
+  {
+   "case": "remote-customer-site-sentence-is-not-workplace-policy",
+   "claim": null,
+   "dimension": "remote",
+   "ev": {},
+   "expected": "SUPPORTED",
+   "index": 0,
+   "records": {
+    "detail": "SYNTH-REM-CUSTOMER"
+   },
+   "worker": "palantir"
+  }
+ ],
+ "provenance": "SYNTHETIC - written for tests; not from any real posting",
+ "records": [
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "Benefits are strong. We will sponsor visas for qualified candidates. Apply early.",
+   "id": "SYNTH-SP-OFF",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "Please note that we do not sponsor visas at this time. Apply early.",
+   "id": "SYNTH-SP-NOT",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "We love building things together. Great team and great culture.",
+   "id": "SYNTH-SP-NONE",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "We sponsor community events and conferences every year. Great team.",
+   "id": "SYNTH-SP-EVENT",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "Candidates must be authorized to work in the United States. Great team.",
+   "id": "SYNTH-WA-REQ",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "We are particularly interested in applicants who have a current right to work in Singapore. Great team.",
+   "id": "SYNTH-WA-PREF",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "We love building things together. Great team and great culture.",
+   "id": "SYNTH-WA-NONE",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "The base salary range for this position is estimated to be $135,000 - $200,000/year. Benefits vary.",
+   "id": "SYNTH-PAY-ONE",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "The range is $100,000 - $150,000/year in one city. In another city the range is $120,000 - $180,000/year. Total compensation may include equity.",
+   "id": "SYNTH-PAY-MULTI",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "Compensation is competitive. Great team.",
+   "id": "SYNTH-PAY-NONE",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "In-person work affords creative outcomes. Great team.",
+   "id": "SYNTH-REM-HYB",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer",
+   "workplaceType": "hybrid"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "Great team.",
+   "id": "SYNTH-REM-FLEX",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer",
+   "workplaceType": "flexible"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "This is a fully remote role. Great team.",
+   "id": "SYNTH-REM-DISAGREE",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer",
+   "workplaceType": "hybrid"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "This is a fully remote position. Great team.",
+   "id": "SYNTH-REM-TEXT",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "Great team and great culture.",
+   "id": "SYNTH-REM-NONE",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "content": "",
+   "id": "SYNTH-GL-REMOTE",
+   "location": {
+    "name": "Remote, Canada"
+   },
+   "synthetic": true,
+   "title": "Synthetic Engineer"
+  },
+  {
+   "content": "",
+   "id": "SYNTH-GL-DUBLIN",
+   "location": {
+    "name": "Dublin"
+   },
+   "synthetic": true,
+   "title": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "London"
+   },
+   "descriptionPlain": "Great team.",
+   "id": "SYNTH-LOC-LONDON",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "descriptionPlain": "Great team.",
+   "id": "SYNTH-LOC-NONE",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "id": "SYNTH-META-200",
+   "id_match": true,
+   "status": 200,
+   "synthetic": true
+  },
+  {
+   "id": "SYNTH-META-404",
+   "id_match": null,
+   "status": 404,
+   "synthetic": true
+  },
+  {
+   "id": "SYNTH-META-503",
+   "id_match": null,
+   "reason": "http_5xx",
+   "status": 503,
+   "synthetic": true
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "createdAt": 1795000000000,
+   "descriptionPlain": "Great team.",
+   "id": "SYNTH-NEW-LIST",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "createdAt": 1700000000000,
+   "descriptionPlain": "Great team.",
+   "id": "SYNTH-NEW-OLD",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "content": "",
+   "first_published": "2026-12-01T00:00:00-05:00",
+   "id": "SYNTH-NEW-GH",
+   "location": {
+    "name": "Synthetic City"
+   },
+   "synthetic": true,
+   "title": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "createdAt": 1700000000000,
+   "descriptionPlain": "Great team.",
+   "id": "SYNTH-IN-SNAP",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer"
+  },
+  {
+   "additionalPlain": "",
+   "categories": {
+    "location": "Synthetic City"
+   },
+   "descriptionPlain": "We often work on site with customers to understand their problems. Great team.",
+   "id": "SYNTH-REM-CUSTOMER",
+   "lists": [],
+   "synthetic": true,
+   "text": "Synthetic Engineer",
+   "workplaceType": "hybrid"
+  }
+ ],
+ "synthetic": true
+}

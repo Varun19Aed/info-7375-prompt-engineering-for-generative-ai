@@ -1,0 +1,3743 @@
+{
+  "run_kind": "seeded_replay",
+  "verdicts": [
+    {
+      "claim": "live_at_fetch",
+      "company": "GitLab",
+      "dimension": "liveness",
+      "extra": {
+        "corroboration": {
+          "id_absent_from_list": true,
+          "list_complete": true
+        },
+        "shared_text_count": 1
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "404",
+        "record_id": "8698330002",
+        "source_file": "raw/gitlab/8698330002.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "4e03cc3a86e89da41116bb84a729d3ed00e8a9016a5dcb96772e239377f7a3fb"
+      },
+      "numbers": null,
+      "observed": "not_found_at_fetch",
+      "posting_id": "GitLab:8698330002",
+      "quote": "404",
+      "reason": "detail_404_and_complete_list_lacks_id",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/title",
+        "normalisation": "N1",
+        "quote": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
+        "record_id": "8698330002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "GitLab:8698330002",
+      "quote": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/first_published",
+        "normalisation": "N1",
+        "quote": "2026-08-20T21:22:41-04:00",
+        "record_id": "8698330002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "GitLab:8698330002",
+      "quote": "2026-08-20T21:22:41-04:00",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Remote, Canada",
+      "company": "GitLab",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 71
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, Canada",
+        "record_id": "8698330002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "Remote, Canada",
+      "posting_id": "GitLab:8698330002",
+      "quote": "Remote, Canada",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "remote",
+      "company": "GitLab",
+      "dimension": "remote",
+      "extra": {
+        "kind": "location_label",
+        "shared_text_count": 71
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, Canada",
+        "record_id": "8698330002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "remote",
+      "posting_id": "GitLab:8698330002",
+      "quote": "Remote, Canada",
+      "reason": "structured_field_location_label",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8698330002",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8698330002",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "GitLab",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8698330002",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "GitLab",
+      "dimension": "liveness",
+      "extra": {
+        "corroboration": {
+          "id_absent_from_list": true,
+          "list_complete": true
+        },
+        "shared_text_count": 1
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "404",
+        "record_id": "8891836002",
+        "source_file": "raw/gitlab/8891836002.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "e894d62088059d0d3159b76ed892993d5e148d10a6b52cb3788f1d6524ba1358"
+      },
+      "numbers": null,
+      "observed": "not_found_at_fetch",
+      "posting_id": "GitLab:8891836002",
+      "quote": "404",
+      "reason": "detail_404_and_complete_list_lacks_id",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 2
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/title",
+        "normalisation": "N1",
+        "quote": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth",
+        "record_id": "8891836002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "GitLab:8891836002",
+      "quote": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/first_published",
+        "normalisation": "N1",
+        "quote": "2026-10-23T12:05:34-04:00",
+        "record_id": "8891836002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "GitLab:8891836002",
+      "quote": "2026-10-23T12:05:34-04:00",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Remote, United Kingdom",
+      "company": "GitLab",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 39
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, United Kingdom",
+        "record_id": "8891836002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "Remote, United Kingdom",
+      "posting_id": "GitLab:8891836002",
+      "quote": "Remote, United Kingdom",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "remote",
+      "company": "GitLab",
+      "dimension": "remote",
+      "extra": {
+        "kind": "location_label",
+        "shared_text_count": 39
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, United Kingdom",
+        "record_id": "8891836002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "remote",
+      "posting_id": "GitLab:8891836002",
+      "quote": "Remote, United Kingdom",
+      "reason": "structured_field_location_label",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8891836002",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8891836002",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "GitLab",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8891836002",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "GitLab",
+      "dimension": "liveness",
+      "extra": {
+        "corroboration": {
+          "id_absent_from_list": true,
+          "list_complete": true
+        },
+        "shared_text_count": 1
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "404",
+        "record_id": "8911684002",
+        "source_file": "raw/gitlab/8911684002.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "4a7af5de30077601a11eec5d0757374829eadc4450c38c0ec6ed6a65d462cdfd"
+      },
+      "numbers": null,
+      "observed": "not_found_at_fetch",
+      "posting_id": "GitLab:8911684002",
+      "quote": "404",
+      "reason": "detail_404_and_complete_list_lacks_id",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 2
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/title",
+        "normalisation": "N1",
+        "quote": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth",
+        "record_id": "8911684002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "GitLab:8911684002",
+      "quote": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/first_published",
+        "normalisation": "N1",
+        "quote": "2026-10-23T12:05:32-04:00",
+        "record_id": "8911684002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "GitLab:8911684002",
+      "quote": "2026-10-23T12:05:32-04:00",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Remote, Poland",
+      "company": "GitLab",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 14
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, Poland",
+        "record_id": "8911684002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "Remote, Poland",
+      "posting_id": "GitLab:8911684002",
+      "quote": "Remote, Poland",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "remote",
+      "company": "GitLab",
+      "dimension": "remote",
+      "extra": {
+        "kind": "location_label",
+        "shared_text_count": 14
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, Poland",
+        "record_id": "8911684002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "remote",
+      "posting_id": "GitLab:8911684002",
+      "quote": "Remote, Poland",
+      "reason": "structured_field_location_label",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8911684002",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8911684002",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "GitLab",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8911684002",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "GitLab",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "818c34dfb9f41f4dea7d41ed6ed97e11e2f5bc0f3625cb32eb4542f3e47b6261"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "GitLab:8922249002",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/title",
+        "normalisation": "N1",
+        "quote": "Intermediate Fullstack Engineer, Subscription Lifecycle",
+        "record_id": "8922249002",
+        "source_file": "data/raw/00.json",
+        "source_kind": "snapshot",
+        "source_sha256": "038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "GitLab:8922249002",
+      "quote": "Intermediate Fullstack Engineer, Subscription Lifecycle",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/first_published",
+        "normalisation": "N1",
+        "quote": "2026-11-03T11:38:14-05:00",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.capture",
+        "source_kind": "capture",
+        "source_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "GitLab:8922249002",
+      "quote": "2026-11-03T11:38:14-05:00",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Remote, Canada; Remote, United States",
+      "company": "GitLab",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, Canada; Remote, United States",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.capture",
+        "source_kind": "capture",
+        "source_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+      },
+      "numbers": null,
+      "observed": "Remote, Canada; Remote, United States",
+      "posting_id": "GitLab:8922249002",
+      "quote": "Remote, Canada; Remote, United States",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "remote",
+      "company": "GitLab",
+      "dimension": "remote",
+      "extra": {
+        "kind": "location_label",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, Canada; Remote, United States",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.capture",
+        "source_kind": "capture",
+        "source_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+      },
+      "numbers": null,
+      "observed": "remote",
+      "posting_id": "GitLab:8922249002",
+      "quote": "Remote, Canada; Remote, United States",
+      "reason": "structured_field_location_label",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8922249002",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:8922249002",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "GitLab",
+      "dimension": "pay",
+      "extra": {
+        "posting_has_multiple_ranges": false,
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/content",
+        "normalisation": "N1",
+        "quote": "$115,200 — $194,400 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Flexible Paid Time Off Team Member Resource Groups Equity Compensation & Employee Stock Purchase Plan Growth and Development Fund Parental Leave Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every",
+        "record_id": "8922249002",
+        "source_file": "raw/gitlab/8922249002.capture",
+        "source_kind": "capture",
+        "source_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398"
+      },
+      "numbers": {
+        "currency": "$",
+        "high": 194400,
+        "low": 115200,
+        "period": null
+      },
+      "observed": "states_range",
+      "posting_id": "GitLab:8922249002",
+      "quote": "$115,200 — $194,400 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Flexible Paid Time Off Team Member Resource Groups Equity Compensation & Employee Stock Purchase Plan Growth and Development Fund Parental Leave Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every",
+      "reason": "explicit_range_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "GitLab",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "9000000350",
+        "source_file": "raw/gitlab/9000000350.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "8baa7c24e0ed62accc63603a9b1737ee7fa773f22ae4ce4a6729a24a7df722db"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "GitLab:9000000350",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/title",
+        "normalisation": "N1",
+        "quote": "FABRICATED Frontend Engineer",
+        "record_id": "9000000350",
+        "source_file": "raw/gitlab/list.capture",
+        "source_kind": "capture",
+        "source_sha256": "aa96803c3594375e4f3f420a80a65fd6403bf2515eed76446019a573ae50a798"
+      },
+      "numbers": null,
+      "observed": "new_to_snapshot",
+      "posting_id": "GitLab:9000000350",
+      "quote": "FABRICATED Frontend Engineer",
+      "reason": "in_list_not_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "GitLab",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/first_published",
+        "normalisation": "N1",
+        "quote": "2026-12-01T00:00:00-05:00",
+        "record_id": "9000000350",
+        "source_file": "raw/gitlab/9000000350.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d03b3ec142f18357707e1f5b08961fc4a9c0057d5ee971cbd4dfcd69100207f"
+      },
+      "numbers": null,
+      "observed": "published_after_inferred_snapshot_time",
+      "posting_id": "GitLab:9000000350",
+      "quote": "2026-12-01T00:00:00-05:00",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Remote, FABRICATED",
+      "company": "GitLab",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, FABRICATED",
+        "record_id": "9000000350",
+        "source_file": "raw/gitlab/9000000350.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d03b3ec142f18357707e1f5b08961fc4a9c0057d5ee971cbd4dfcd69100207f"
+      },
+      "numbers": null,
+      "observed": "Remote, FABRICATED",
+      "posting_id": "GitLab:9000000350",
+      "quote": "Remote, FABRICATED",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "remote",
+      "company": "GitLab",
+      "dimension": "remote",
+      "extra": {
+        "kind": "location_label",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/location/name",
+        "normalisation": "N1",
+        "quote": "Remote, FABRICATED",
+        "record_id": "9000000350",
+        "source_file": "raw/gitlab/9000000350.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d03b3ec142f18357707e1f5b08961fc4a9c0057d5ee971cbd4dfcd69100207f"
+      },
+      "numbers": null,
+      "observed": "remote",
+      "posting_id": "GitLab:9000000350",
+      "quote": "Remote, FABRICATED",
+      "reason": "structured_field_location_label",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:9000000350",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "GitLab",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:9000000350",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "GitLab",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "GitLab:9000000350",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "261565279f8e91ed285a7172a6d850351d2cb9b7579c17f63f443e0d5479ab37"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 2
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Full Stack Software Engineer - Application Development",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "quote": "Full Stack Software Engineer - Application Development",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1708130982056",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "source_kind": "capture",
+        "source_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "quote": "1708130982056",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "New York, NY",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "New York, NY",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "source_kind": "capture",
+        "source_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086"
+      },
+      "numbers": null,
+      "observed": "New York, NY",
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "quote": "New York, NY",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+        "source_file": "raw/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7.capture",
+        "source_kind": "capture",
+        "source_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "43b93dba9e4ac6a8fb956b9f9fb861fe4ca9789ca801078127b3a5fb9b958db1"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer - Frontend Developer Productivity",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "quote": "Software Engineer - Frontend Developer Productivity",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1708715985252",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.capture",
+        "source_kind": "capture",
+        "source_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "quote": "1708715985252",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "New York, NY",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "New York, NY",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.capture",
+        "source_kind": "capture",
+        "source_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d"
+      },
+      "numbers": null,
+      "observed": "New York, NY",
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "quote": "New York, NY",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+        "source_file": "raw/palantir/71ed917e-850a-484b-9454-fa66bdf24540.capture",
+        "source_kind": "capture",
+        "source_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:71ed917e-850a-484b-9454-fa66bdf24540",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "10f350dd572f87b3bf36f988b7c33debde737e481b132d6a8cb0edd4cbb2bfa0"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 2
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Full Stack Software Engineer - Application Development",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "quote": "Full Stack Software Engineer - Application Development",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1708634286194",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "source_kind": "capture",
+        "source_sha256": "9c6beff8e3459997125bf6dee125218c0066853b7c136a3a4d68345780c68279"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "quote": "1708634286194",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "London, United Kingdom",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "London, United Kingdom",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "source_kind": "capture",
+        "source_sha256": "9c6beff8e3459997125bf6dee125218c0066853b7c136a3a4d68345780c68279"
+      },
+      "numbers": null,
+      "observed": "London, United Kingdom",
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "quote": "London, United Kingdom",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+        "source_file": "raw/palantir/c44510a1-9537-4c52-ae81-51546979fe47.capture",
+        "source_kind": "capture",
+        "source_sha256": "9c6beff8e3459997125bf6dee125218c0066853b7c136a3a4d68345780c68279"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:c44510a1-9537-4c52-ae81-51546979fe47",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "fdc185aac6f81101b35530668448c51bc47cf3cc79af58faa8dccc07e2ed0969"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 3
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer, New Grad - Defense",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "quote": "Software Engineer, New Grad - Defense",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1750296862911",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+        "source_kind": "capture",
+        "source_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "quote": "1750296862911",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "New York, NY",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "New York, NY",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+        "source_kind": "capture",
+        "source_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+      },
+      "numbers": null,
+      "observed": "New York, NY",
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "quote": "New York, NY",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+        "source_kind": "capture",
+        "source_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "posting_has_multiple_ranges": false,
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "normalisation": "N1",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+        "record_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "source_file": "raw/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278.capture",
+        "source_kind": "capture",
+        "source_sha256": "4dc053fab3d3394fdfd1db7c9a32c119d17f03032282b14cdac6fbe49c659b0b"
+      },
+      "numbers": {
+        "currency": "$",
+        "high": 155000,
+        "low": 145000,
+        "period": "year"
+      },
+      "observed": "states_range",
+      "posting_id": "Palantir:0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+      "reason": "explicit_range_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "c855526e25075f8c089c1d5680feb6c40daaf94070c58f9e2a725fd995e62544"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 3
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer, New Grad - Production Infrastructure",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "quote": "Software Engineer, New Grad - Production Infrastructure",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1755596238891",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "source_kind": "capture",
+        "source_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "quote": "1755596238891",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Washington, D.C.",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "Washington, D.C.",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "source_kind": "capture",
+        "source_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+      },
+      "numbers": null,
+      "observed": "Washington, D.C.",
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "quote": "Washington, D.C.",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "source_kind": "capture",
+        "source_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "posting_has_multiple_ranges": false,
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "normalisation": "N1",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+        "record_id": "15844944-fb69-4b57-9531-e988650b20c6",
+        "source_file": "raw/palantir/15844944-fb69-4b57-9531-e988650b20c6.capture",
+        "source_kind": "capture",
+        "source_sha256": "163a9c31b462be4f4a79af329757b7f33a5bae19391cf873f4c5902b5d7a0aa1"
+      },
+      "numbers": {
+        "currency": "$",
+        "high": 155000,
+        "low": 145000,
+        "period": "year"
+      },
+      "observed": "states_range",
+      "posting_id": "Palantir:15844944-fb69-4b57-9531-e988650b20c6",
+      "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+      "reason": "explicit_range_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "1055f1c203aa761f05adc0b2e7a5a257a3fee6278745ed2e7b8b43aa8d129007"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 3
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer, New Grad - Defense",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "quote": "Software Engineer, New Grad - Defense",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1750297066017",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+        "source_kind": "capture",
+        "source_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "quote": "1750297066017",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Washington, D.C.",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "Washington, D.C.",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+        "source_kind": "capture",
+        "source_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+      },
+      "numbers": null,
+      "observed": "Washington, D.C.",
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "quote": "Washington, D.C.",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+        "source_kind": "capture",
+        "source_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "posting_has_multiple_ranges": false,
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "normalisation": "N1",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+        "record_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+        "source_file": "raw/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79.capture",
+        "source_kind": "capture",
+        "source_sha256": "c296bfa31264a013aee6ef0c35145ea9d7b6a75ec547a5c5946270cac954f4c1"
+      },
+      "numbers": {
+        "currency": "$",
+        "high": 155000,
+        "low": 145000,
+        "period": "year"
+      },
+      "observed": "states_range",
+      "posting_id": "Palantir:18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+      "reason": "explicit_range_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "c11c915957c735416fb1232496e1310e727b7fa0434b85080c45046f13085253"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 24
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer, New Grad",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "quote": "Software Engineer, New Grad",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1727211444233",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+        "source_kind": "capture",
+        "source_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "quote": "1727211444233",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Singapore, Singapore",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "Singapore, Singapore",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+        "source_kind": "capture",
+        "source_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+      },
+      "numbers": null,
+      "observed": "Singapore, Singapore",
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "quote": "Singapore, Singapore",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+        "source_kind": "capture",
+        "source_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "preferred",
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/lists/2/content",
+        "normalisation": "N1",
+        "quote": "Thoughtful responses to our application questions Palantir is particularly interested in applicants who have a current right to work in Singapore, and we encourage Singapore citizens to apply.",
+        "record_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+        "source_file": "raw/palantir/2458ba08-de79-4e8f-b553-060f9568727e.capture",
+        "source_kind": "capture",
+        "source_sha256": "a92bac8318bb28e2d13aaaabd15fa97115131a426e099f8d08846eb2b6b543c1"
+      },
+      "numbers": null,
+      "observed": "preferred",
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "quote": "Thoughtful responses to our application questions Palantir is particularly interested in applicants who have a current right to work in Singapore, and we encourage Singapore citizens to apply.",
+      "reason": "explicit_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:2458ba08-de79-4e8f-b553-060f9568727e",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "corroboration": {
+          "id_absent_from_list": true,
+          "list_complete": true
+        },
+        "shared_text_count": 1
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "404",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "raw/palantir/29630180-0f10-4826-801f-12e226d3c7f1.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "3d79b1b6ca2f295961fac90b60eabea432d237c14a8c588312c972b9f8327cab"
+      },
+      "numbers": null,
+      "observed": "not_found_at_fetch",
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "quote": "404",
+      "reason": "detail_404_and_complete_list_lacks_id",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 10
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Forward Deployed Software Engineer - US Government",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "quote": "Forward Deployed Software Engineer - US Government",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1791909652753",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "quote": "1791909652753",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Laurel, MD",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 2
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "Laurel, MD",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "Laurel, MD",
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "quote": "Laurel, MD",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "onsite",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 114
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "onsite",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "onsite",
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "quote": "onsite",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "posting_has_multiple_ranges": false,
+        "shared_text_count": 4
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "normalisation": "N1",
+        "quote": "Salary The estimated salary range for this position is estimated to be $135,000- $200,000/year.",
+        "record_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": {
+        "currency": "$",
+        "high": 200000,
+        "low": 135000,
+        "period": "year"
+      },
+      "observed": "states_range",
+      "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+      "quote": "Salary The estimated salary range for this position is estimated to be $135,000- $200,000/year.",
+      "reason": "explicit_range_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "e293fbcc8bf46217bb0581ce1bc661908ba6e9b1e7c90806d44e5347808c732a"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 2
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer - Core Interfaces",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "quote": "Software Engineer - Core Interfaces",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1781215491704",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d17d3bc9898b6df55ecfb0784fae2c3373830123575f58c68c8381166d3b012"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "quote": "1781215491704",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "New York, NY",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "New York, NY",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d17d3bc9898b6df55ecfb0784fae2c3373830123575f58c68c8381166d3b012"
+      },
+      "numbers": null,
+      "observed": "New York, NY",
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "quote": "New York, NY",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "onsite",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "onsite",
+        "record_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+        "source_file": "raw/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa.capture",
+        "source_kind": "capture",
+        "source_sha256": "8d17d3bc9898b6df55ecfb0784fae2c3373830123575f58c68c8381166d3b012"
+      },
+      "numbers": null,
+      "observed": "onsite",
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "quote": "onsite",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "049758d2c6d40e41fb0b2c5f03fae4cc986cf493298437f499f361c78401d859"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 3
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer, New Grad - Infrastructure",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "quote": "Software Engineer, New Grad - Infrastructure",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1750899669277",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+        "source_kind": "capture",
+        "source_sha256": "a968fb73222758d1b712b1cbee63b884e6c07997a0cf710b99caeae67d1c3ae4"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "quote": "1750899669277",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "New York, NY",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "FABRICATED, Elsewhere",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+        "source_kind": "capture",
+        "source_sha256": "a968fb73222758d1b712b1cbee63b884e6c07997a0cf710b99caeae67d1c3ae4"
+      },
+      "numbers": null,
+      "observed": "FABRICATED, Elsewhere",
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "quote": "FABRICATED, Elsewhere",
+      "reason": "structured_field_differs",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+        "source_kind": "capture",
+        "source_sha256": "a968fb73222758d1b712b1cbee63b884e6c07997a0cf710b99caeae67d1c3ae4"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "posting_has_multiple_ranges": false,
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "normalisation": "N1",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+        "record_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+        "source_file": "raw/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4.capture",
+        "source_kind": "capture",
+        "source_sha256": "a968fb73222758d1b712b1cbee63b884e6c07997a0cf710b99caeae67d1c3ae4"
+      },
+      "numbers": {
+        "currency": "$",
+        "high": 155000,
+        "low": 145000,
+        "period": "year"
+      },
+      "observed": "states_range",
+      "posting_id": "Palantir:4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+      "reason": "explicit_range_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "7c1329460268586bb2e204b3e3e99c94d9cfa418e0872db86c709d93a1f1a77a"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 3
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer, New Grad - Production Infrastructure",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "quote": "Software Engineer, New Grad - Production Infrastructure",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1750967689498",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "source_kind": "capture",
+        "source_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "quote": "1750967689498",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Seattle, WA",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "Seattle, WA",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "source_kind": "capture",
+        "source_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+      },
+      "numbers": null,
+      "observed": "Seattle, WA",
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "quote": "Seattle, WA",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "source_kind": "capture",
+        "source_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "posting_has_multiple_ranges": false,
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "normalisation": "N1",
+        "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+        "record_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+        "source_file": "raw/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af.capture",
+        "source_kind": "capture",
+        "source_sha256": "765971190cc8e69032744fb311d3452a88b3a1684edc36d219a102fe8587593e"
+      },
+      "numbers": {
+        "currency": "$",
+        "high": 155000,
+        "low": 145000,
+        "period": "year"
+      },
+      "observed": "states_range",
+      "posting_id": "Palantir:4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "quote": "Salary The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+      "reason": "explicit_range_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "20a8bb1d2b33f8de41e76f8a102e30c806b4fba18605a9becec91025a7a209bd"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 2
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Software Engineer - Applied AI, Defense Applications",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "data/raw/02.json",
+        "source_kind": "snapshot",
+        "source_sha256": "93575e5b8a4bc3af1374f5c746d4f8b03a0f627495906b724141c2d0e40d70f3"
+      },
+      "numbers": null,
+      "observed": "in_snapshot",
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "quote": "Software Engineer - Applied AI, Defense Applications",
+      "reason": "id_present_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1793658040973",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+        "source_kind": "capture",
+        "source_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "quote": "1793658040973",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "New York, NY",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "New York, NY",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+        "source_kind": "capture",
+        "source_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+      },
+      "numbers": null,
+      "observed": "New York, NY",
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "quote": "New York, NY",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "hybrid",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "hybrid",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+        "source_kind": "capture",
+        "source_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+      },
+      "numbers": null,
+      "observed": "hybrid",
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "quote": "hybrid",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "posting_has_multiple_ranges": false,
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/additionalPlain",
+        "normalisation": "N1",
+        "quote": "Salary The salary range for this position is estimated to be $145,000 - $200,000/year.",
+        "record_id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+        "source_file": "raw/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a.capture",
+        "source_kind": "capture",
+        "source_sha256": "461439bb7f00934134320fabef7e737dd8325ce18705c60c14700966e7802920"
+      },
+      "numbers": {
+        "currency": "$",
+        "high": 200000,
+        "low": 145000,
+        "period": "year"
+      },
+      "observed": "states_range",
+      "posting_id": "Palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+      "quote": "Salary The salary range for this position is estimated to be $145,000 - $200,000/year.",
+      "reason": "explicit_range_sentence",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "fa7b70e2f71affdbd67ca1b308a4f9933664cb57b69cea2f8ba9a95061163f75"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Forward Deployed Software Engineer - Spain",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/list.capture",
+        "source_kind": "capture",
+        "source_sha256": "9bd8e15512ce59be459728be1c4220f900868f28acfb856ef3655b9768791c83"
+      },
+      "numbers": null,
+      "observed": "new_to_snapshot",
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "quote": "Forward Deployed Software Engineer - Spain",
+      "reason": "in_list_not_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "snapshot_may_have_missed_it": true,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1782733139235",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.capture",
+        "source_kind": "capture",
+        "source_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "quote": "1782733139235",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Madrid, Spain",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "Madrid, Spain",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.capture",
+        "source_kind": "capture",
+        "source_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1"
+      },
+      "numbers": null,
+      "observed": "Madrid, Spain",
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "quote": "Madrid, Spain",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "onsite",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "onsite",
+        "record_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+        "source_file": "raw/palantir/53fb4c05-f949-4146-a046-5c063c36a628.capture",
+        "source_kind": "capture",
+        "source_sha256": "fd4f89d19341d871a46901c3cde461bb849d52d34c088902d0e8f75ea028a7d1"
+      },
+      "numbers": null,
+      "observed": "onsite",
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "quote": "onsite",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:53fb4c05-f949-4146-a046-5c063c36a628",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "66885306718054d90424469809f966d58a9c3c47afb0795b972d2a994b606bb4"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 2
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "Forward Deployed Software Engineer - AUS Government",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/list.capture",
+        "source_kind": "capture",
+        "source_sha256": "9bd8e15512ce59be459728be1c4220f900868f28acfb856ef3655b9768791c83"
+      },
+      "numbers": null,
+      "observed": "new_to_snapshot",
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "quote": "Forward Deployed Software Engineer - AUS Government",
+      "reason": "in_list_not_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "snapshot_may_have_missed_it": true,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "CONTRADICTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1725458729183",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.capture",
+        "source_kind": "capture",
+        "source_sha256": "c745160b8cd934083b4906f4af6ffa59fe0305478f101f04d5e8269f5e80a55a"
+      },
+      "numbers": null,
+      "observed": "published_before_inferred_snapshot_time",
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "quote": "1725458729183",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "Canberra, Australia",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "Canberra, Australia",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.capture",
+        "source_kind": "capture",
+        "source_sha256": "c745160b8cd934083b4906f4af6ffa59fe0305478f101f04d5e8269f5e80a55a"
+      },
+      "numbers": null,
+      "observed": "Canberra, Australia",
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "quote": "Canberra, Australia",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "onsite",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "onsite",
+        "record_id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+        "source_file": "raw/palantir/8f15d728-99cc-4003-9add-928bd72a7f30.capture",
+        "source_kind": "capture",
+        "source_sha256": "c745160b8cd934083b4906f4af6ffa59fe0305478f101f04d5e8269f5e80a55a"
+      },
+      "numbers": null,
+      "observed": "onsite",
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "quote": "onsite",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:8f15d728-99cc-4003-9add-928bd72a7f30",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "live_at_fetch",
+      "company": "Palantir",
+      "dimension": "liveness",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/status",
+        "normalisation": "N1",
+        "quote": "200",
+        "record_id": "72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+        "source_file": "raw/palantir/72af3da8-69bc-4f80-8b4c-77471cb97f4c.meta.json",
+        "source_kind": "http_meta",
+        "source_sha256": "ab4dacb60ba66979584c7eb0c9d3191fb15d79ad4320f348ed463c1dea878e7b"
+      },
+      "numbers": null,
+      "observed": "live_at_fetch",
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "quote": "200",
+      "reason": "detail_200_id_match_canary_ok",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "new_to_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/text",
+        "normalisation": "N1",
+        "quote": "FABRICATED Frontend Engineer",
+        "record_id": "72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+        "source_file": "raw/palantir/list.capture",
+        "source_kind": "capture",
+        "source_sha256": "9bd8e15512ce59be459728be1c4220f900868f28acfb856ef3655b9768791c83"
+      },
+      "numbers": null,
+      "observed": "new_to_snapshot",
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "quote": "FABRICATED Frontend Engineer",
+      "reason": "in_list_not_in_snapshot",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "published_after_snapshot",
+      "company": "Palantir",
+      "dimension": "new",
+      "extra": {
+        "shared_text_count": 1,
+        "t0": "2026-11-10T18:42:50.624583Z",
+        "t0_basis": "inferred_from_run_id",
+        "wording": "after the inferred snapshot time"
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/createdAt",
+        "normalisation": "N1",
+        "quote": "1795000000000",
+        "record_id": "72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+        "source_file": "raw/palantir/72af3da8-69bc-4f80-8b4c-77471cb97f4c.capture",
+        "source_kind": "capture",
+        "source_sha256": "925123308da276bb85e689ff1dfe38dd0d5ad70d7e0668713ded6fbff48debba"
+      },
+      "numbers": null,
+      "observed": "published_after_inferred_snapshot_time",
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "quote": "1795000000000",
+      "reason": "timestamp_compared_with_inferred_t0",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "FABRICATED",
+      "company": "Palantir",
+      "dimension": "location",
+      "extra": {
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/categories/location",
+        "normalisation": "N1",
+        "quote": "FABRICATED",
+        "record_id": "72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+        "source_file": "raw/palantir/72af3da8-69bc-4f80-8b4c-77471cb97f4c.capture",
+        "source_kind": "capture",
+        "source_sha256": "925123308da276bb85e689ff1dfe38dd0d5ad70d7e0668713ded6fbff48debba"
+      },
+      "numbers": null,
+      "observed": "FABRICATED",
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "quote": "FABRICATED",
+      "reason": "structured_field",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "remote",
+      "company": "Palantir",
+      "dimension": "remote",
+      "extra": {
+        "kind": "workplaceType",
+        "shared_text_count": 1
+      },
+      "label": "SUPPORTED",
+      "locator": {
+        "field_path": "/workplaceType",
+        "normalisation": "N1",
+        "quote": "remote",
+        "record_id": "72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+        "source_file": "raw/palantir/72af3da8-69bc-4f80-8b4c-77471cb97f4c.capture",
+        "source_kind": "capture",
+        "source_sha256": "925123308da276bb85e689ff1dfe38dd0d5ad70d7e0668713ded6fbff48debba"
+      },
+      "numbers": null,
+      "observed": "remote",
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "quote": "remote",
+      "reason": "structured_field_workplaceType",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "work_authorization",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": null,
+      "company": "Palantir",
+      "dimension": "sponsorship",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "quote": null,
+      "reason": "no_sentence_found",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    },
+    {
+      "claim": "states_range",
+      "company": "Palantir",
+      "dimension": "pay",
+      "extra": {
+        "cannot_tell": true
+      },
+      "label": "INSUFFICIENT",
+      "locator": null,
+      "numbers": null,
+      "observed": null,
+      "posting_id": "Palantir:72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "quote": null,
+      "reason": "no_figure",
+      "run_kind": "seeded_replay",
+      "synthetic": false
+    }
+  ]
+}

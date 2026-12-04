@@ -1,0 +1,12 @@
+# Offline report generation for the real run and seeded replay
+# command: python3 -B report_run.py evidence/run-20261203T235335569519Z evidence/seeded-7375
+# run at (UTC): 2026-12-03T23:58:02Z
+# git HEAD: 8d000bbbb3b4e5f96cf0d838e96d485e0ee6353a
+# python: Python 3.13.5
+# platform: Darwin 24.6.0
+# env JS4_FAILURE_PHASE=unset
+# network: none (offline; no live endpoint is contacted)
+
+wrote reports for 20261203T235335569519Z
+
+# exit code: 0

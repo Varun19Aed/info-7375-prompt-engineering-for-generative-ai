@@ -1,0 +1,14 @@
+{
+  "attempts": 1,
+  "bytes": 0,
+  "capture_sha256": null,
+  "fabricated": true,
+  "fetched_at": "tick",
+  "id": "9000000350",
+  "id_match": true,
+  "kind": "detail",
+  "reason": "ok",
+  "status": 200,
+  "url": "FABRICATED",
+  "worker": "gitlab"
+}

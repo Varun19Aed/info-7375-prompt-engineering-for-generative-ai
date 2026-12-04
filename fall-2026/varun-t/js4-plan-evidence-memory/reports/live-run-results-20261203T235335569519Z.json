@@ -1,0 +1,178 @@
+{
+  "claim_check_fail": 0,
+  "claims": 144,
+  "integrity": [
+    [
+      "every captured response and meta file matches its recorded SHA-256",
+      true,
+      "0 mismatches"
+    ],
+    [
+      "notes.json equals the hash recorded at S8",
+      true,
+      ""
+    ],
+    [
+      "notes.checkpoint.json is an exact copy of notes.json",
+      true,
+      ""
+    ],
+    [
+      "source files still match the manifest taken before the run",
+      true,
+      ""
+    ],
+    [
+      "memory survival check re-run now",
+      true,
+      ""
+    ],
+    [
+      "request logs reconcile with the approved allowances (20 total, limit 60)",
+      true,
+      ""
+    ],
+    [
+      "claim check re-run now (144 claims)",
+      true,
+      "0 FAIL"
+    ],
+    [
+      "memory hash chain verifies",
+      true,
+      ""
+    ],
+    [
+      "no rejections.log: no stale write was ever attempted",
+      true,
+      ""
+    ],
+    [
+      "the real notes file and the seeded notes file are different files with different run_kind",
+      true,
+      ""
+    ]
+  ],
+  "run": "run-20261203T235335569519Z",
+  "verdict_counts": {
+    "liveness": {
+      "CONTRADICTED": 3,
+      "SUPPORTED": 15
+    },
+    "location": {
+      "SUPPORTED": 18
+    },
+    "new": {
+      "CONTRADICTED": 34,
+      "SUPPORTED": 2
+    },
+    "pay": {
+      "INSUFFICIENT": 10,
+      "SUPPORTED": 8
+    },
+    "remote": {
+      "SUPPORTED": 18
+    },
+    "sponsorship": {
+      "INSUFFICIENT": 18
+    },
+    "work_authorization": {
+      "INSUFFICIENT": 17,
+      "SUPPORTED": 1
+    }
+  },
+  "workers": {
+    "gitlab": {
+      "canary": {
+        "canary_id": "8922249002",
+        "http_status": 200,
+        "passed": true,
+        "reason": "ok"
+      },
+      "in_both": 159,
+      "listcheck": {
+        "complete": true,
+        "fetch_reason": "ok",
+        "http_status": 200,
+        "invalid_reason": null,
+        "meta_total": 237,
+        "n": 237,
+        "reasons": [],
+        "valid": true,
+        "worker": "gitlab"
+      },
+      "live_n": 237,
+      "live_new_ids": 78,
+      "new_kept": [],
+      "snapshot_absent_from_live_list": 93,
+      "snapshot_n": 252,
+      "state": {
+        "bytes_read": 185713,
+        "consecutive_failures": 0,
+        "detail_404": 3,
+        "detail_attempted": 3,
+        "notes_written": 6,
+        "reason": "every detail request after the canary returned 404",
+        "requests_made": 5,
+        "retries_made": 0,
+        "state": "ENDPOINT_STOP",
+        "worker": "gitlab"
+      }
+    },
+    "palantir": {
+      "canary": {
+        "canary_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+        "http_status": 200,
+        "passed": true,
+        "reason": "ok"
+      },
+      "in_both": 283,
+      "listcheck": {
+        "complete": false,
+        "fetch_reason": "ok",
+        "http_status": 200,
+        "invalid_reason": null,
+        "meta_total": null,
+        "n": 303,
+        "reasons": [
+          "no_completeness_signal"
+        ],
+        "valid": true,
+        "worker": "palantir"
+      },
+      "live_n": 303,
+      "live_new_ids": 20,
+      "new_kept": [
+        {
+          "id": "53fb4c05-f949-4146-a046-5c063c36a628",
+          "reasons": {
+            "R2": 3,
+            "R3": 2
+          },
+          "score": 5
+        },
+        {
+          "id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+          "reasons": {
+            "R2": 3,
+            "R3": 2
+          },
+          "score": 5
+        }
+      ],
+      "snapshot_absent_from_live_list": 21,
+      "snapshot_n": 304,
+      "state": {
+        "bytes_read": 6218410,
+        "consecutive_failures": 0,
+        "detail_404": 0,
+        "detail_attempted": 13,
+        "notes_written": 16,
+        "requests_made": 15,
+        "retries_made": 0,
+        "state": "DONE",
+        "worker": "palantir"
+      }
+    }
+  }
+}

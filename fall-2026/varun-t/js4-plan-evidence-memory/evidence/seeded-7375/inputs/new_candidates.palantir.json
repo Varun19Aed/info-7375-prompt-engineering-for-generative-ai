@@ -1,0 +1,29 @@
+{
+  "candidates": [
+    {
+      "id": "53fb4c05-f949-4146-a046-5c063c36a628",
+      "reasons": {
+        "R2": 3,
+        "R3": 2
+      },
+      "score": 5
+    },
+    {
+      "id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+      "reasons": {
+        "R2": 3,
+        "R3": 2
+      },
+      "score": 5
+    },
+    {
+      "fabricated": true,
+      "id": "72af3da8-69bc-4f80-8b4c-77471cb97f4c",
+      "reasons": {
+        "R1": 5
+      },
+      "score": 5
+    }
+  ],
+  "new_ids_in_list": 20
+}

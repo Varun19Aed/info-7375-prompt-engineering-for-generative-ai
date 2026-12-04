@@ -1,0 +1,14 @@
+{
+  "conclusion": "The newest note (highest version, latest tick) claims the posting is live, but the raw evidence says otherwise. The verifier ignores notes, so the freshest claim did not win. Fresh is not true.",
+  "demonstrated": true,
+  "latest_note": {
+    "claims": "live_at_fetch",
+    "version": 21,
+    "written_at": "seeded-tick-000021"
+  },
+  "posting_id": "Palantir:29630180-0f10-4826-801f-12e226d3c7f1",
+  "raw_evidence_status": 404,
+  "run_kind": "seeded_replay",
+  "verifier_label": "CONTRADICTED",
+  "verifier_observed": "not_found_at_fetch"
+}
