@@ -1,0 +1,17 @@
+{
+  "decision_id": "DEC-2",
+  "proposal_id": "PROP-2",
+  "proposal_fingerprint": "827072788cb393fb8e01970379444a91b3ecadd9663dd589b78bf4c8b5c9edac",
+  "decision": "APPROVE",
+  "reviewer": "Varun Tadimeti",
+  "decided_at": "2026-12-14T00:58:47Z",
+  "reviewed_refs": [
+    "P07",
+    "P09",
+    "P14",
+    "P02",
+    "P12"
+  ],
+  "minutes_spent": 15,
+  "reason": "I am approving PROP-2 because the sponsorship warnings, eligibility concerns and technical requirements are now clearly visible. The three shortlisted roles remain relevant to my target frontend and full-stack positions. I understand that sponsorship is unverified and that P14 requires Ruby on Rails experience, which I currently lack. I approve the shortlist for local use only, not for automatic applications or external actions."
+}

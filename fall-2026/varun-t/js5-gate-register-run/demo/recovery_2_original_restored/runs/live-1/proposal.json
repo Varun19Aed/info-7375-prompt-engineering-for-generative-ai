@@ -1,0 +1,465 @@
+{
+  "action": "release_local_shortlist",
+  "changes": [],
+  "counts": {
+    "deferred": 2,
+    "evaluated": 14,
+    "kept": 3,
+    "skipped": 9
+  },
+  "created_at": "2026-12-13T23:56:26Z",
+  "effects": "One new local file. No external effect.",
+  "evidence": {
+    "decisions_frozen.json": "ccffbfa66fe6bcb9de0ede62e59d7ebb9222547b38e384487183852840baf088",
+    "raw/P07.json": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d",
+    "raw/P09.json": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086",
+    "raw/P14.json": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398",
+    "refetch.json": "f231578500b591d258f61a0f8d941a3f4188fa7735f5000b038489411ac3c4b3",
+    "requests.jsonl": "41b199ae91b5560ea80d126b718b8dab871494c1b4f8f85657c7ca7c018cbea5"
+  },
+  "expires_at": "2026-12-14T23:56:26Z",
+  "label_disagreements": [
+    "P01: agent DEFER, owner SKIP",
+    "P10: agent DEFER, owner SKIP",
+    "P03: agent SKIP, owner KEEP",
+    "P12: agent SKIP, owner KEEP"
+  ],
+  "limitations": [
+    "P06 is SKIP under a narrow reading: 'familiarity with ... front-end frameworks' in a list of tools is not counted as frontend experience. Under a broader reading it would be KEEP and, because the owner labelled it SKIP, would block this proposal.",
+    "No rule covers clearance recorded as 'unclear'. Such a posting could be kept without a warning.",
+    "Skills are not checked, because the persona lists none. P14 says Ruby on Rails is a 'Must have' and asks for experience owning technical direction.",
+    "P07 qualifies through its title. Its requirements do not name frontend experience, and its work is mainly build tools and infrastructure for frontend developers.",
+    "The evaluation is not fully blind: screen.py was written without the labels, but the Claude session that drafted the policy, the task and the tests had seen them, and the owner revised the policy after labelling.",
+    "Claude wrote the rules, gate, tests and shell check. No independent human has verified them.",
+    "The gate cannot prove who wrote a decision file. A matching fingerprint does not show that anyone read the proposal.",
+    "Only shortlisted postings are re-fetched. The other records date from 2026-11-10 and 2026-12-03."
+  ],
+  "postings": [
+    {
+      "clearance": "beneficial only",
+      "company": "Palantir",
+      "decision": "KEEP",
+      "liveness": "Found at fetch time, 2026-12-13",
+      "location": "New York, NY",
+      "posting_id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "reasons": [],
+      "record_sha256": "de5c865b6e458bd94514d05b215a82f353286462b0b66664fa6cec3ed350ad13",
+      "ref": "P09",
+      "salary": "$135,000 - $200,000/year",
+      "sponsorship": "unknown",
+      "title": "Full Stack Software Engineer - Application Development",
+      "url": "https://jobs.lever.co/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "not mentioned",
+      "company": "Palantir",
+      "decision": "KEEP",
+      "liveness": "Found at fetch time, 2026-12-13",
+      "location": "New York, NY",
+      "posting_id": "71ed917e-850a-484b-9454-fa66bdf24540",
+      "reasons": [],
+      "record_sha256": "b9ca3a1d2c9a08d560746864e1ba43b8b8179da5969da8374bf7dc6b6083cf7a",
+      "ref": "P07",
+      "salary": "$135,000 - $200,000/year",
+      "sponsorship": "unknown",
+      "title": "Software Engineer - Frontend Developer Productivity",
+      "url": "https://jobs.lever.co/palantir/71ed917e-850a-484b-9454-fa66bdf24540",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "not mentioned",
+      "company": "GitLab",
+      "decision": "KEEP",
+      "liveness": "Found at fetch time, 2026-12-13",
+      "location": "Remote, Canada; Remote, United States",
+      "posting_id": "8922249002",
+      "reasons": [],
+      "record_sha256": "1ef4b2433243aa5a631a5eeea011f600ffc7ecaa0f43bf8431f4377b1b94205c",
+      "ref": "P14",
+      "salary": "$115,200—$194,400 USD",
+      "sponsorship": "unknown",
+      "title": "Intermediate Fullstack Engineer, Subscription Lifecycle",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "not mentioned",
+      "company": "Stripe",
+      "decision": "DEFER",
+      "liveness": "Liveness unknown",
+      "location": "N/A",
+      "posting_id": "8301936",
+      "reasons": [
+        {
+          "code": "LOCATION_UNKNOWN",
+          "field": "location",
+          "note": "I cannot tell where it is: searched the location field.",
+          "quote": "N/A",
+          "result": "DEFER"
+        }
+      ],
+      "record_sha256": "d7f3229dec21c191355380e7841d2f55f93e55c21984f57bf32c23ac397a0c40",
+      "ref": "P01",
+      "salary": "not stated",
+      "sponsorship": "unknown",
+      "title": "Frontend Engineer, Design Systems",
+      "url": "https://stripe.com/jobs/search?gh_jid=8301936",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "eligibility or willingness required",
+      "company": "Palantir",
+      "decision": "DEFER",
+      "liveness": "Found at fetch time, 2026-12-03",
+      "location": "New York, NY",
+      "posting_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "reasons": [
+        {
+          "code": "CLEARANCE_ELIGIBILITY",
+          "field": "description_text",
+          "note": "Eligibility is unverified.",
+          "quote": "- Eligibility and willingness to obtain a US Security clearance",
+          "result": "DEFER"
+        }
+      ],
+      "record_sha256": "0958e0871c8f606f8ccfd3f8731274db8909568d286056ddb2f510fea6ab85ae",
+      "ref": "P10",
+      "salary": "$135,000 - $200,000/year",
+      "sponsorship": "unknown",
+      "title": "Software Engineer - Core Interfaces",
+      "url": "https://jobs.lever.co/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "existing required",
+      "company": "Palantir",
+      "decision": "SKIP",
+      "liveness": "Found at fetch time, 2026-12-03",
+      "location": "Laurel, MD",
+      "posting_id": "29630180-0f10-4826-801f-12e226d3c7f1",
+      "reasons": [
+        {
+          "code": "CLEARANCE_HELD",
+          "field": "description_text",
+          "note": "An existing clearance is mandatory.",
+          "quote": "- Active US Security Clearance at or above the Top Secret level.",
+          "result": "SKIP"
+        },
+        {
+          "code": "NOT_TARGET",
+          "field": "title",
+          "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements.",
+          "quote": "Forward Deployed Software Engineer - US Government",
+          "result": "SKIP"
+        }
+      ],
+      "record_sha256": "b83e63f3d0171f306bdc6d5fc6ae8c7a35b81e086e0711997b833e8f24c72ecf",
+      "ref": "P02",
+      "salary": "$135,000- $200,000/year",
+      "sponsorship": "unknown",
+      "title": "Forward Deployed Software Engineer - US Government",
+      "url": "https://jobs.lever.co/palantir/29630180-0f10-4826-801f-12e226d3c7f1",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "beneficial only",
+      "company": "Palantir",
+      "decision": "SKIP",
+      "liveness": "Listed on 2026-12-03; page not checked",
+      "location": "New York, NY",
+      "posting_id": "d2a87a1d-63f4-4dcd-b0d0-f6be91fed4d3",
+      "reasons": [
+        {
+          "code": "SENIORITY",
+          "field": "title",
+          "note": "Senior title, or a stated minimum above 3 years.",
+          "quote": "Senior Front End Software Engineer - Application Development",
+          "result": "SKIP"
+        }
+      ],
+      "record_sha256": "298bea6e9fa65718c5c49cbbd3453211faa53a7ea64d599faa45eec8af91f072",
+      "ref": "P03",
+      "salary": "$135,000 - $200,000/year",
+      "sponsorship": "unknown",
+      "title": "Senior Front End Software Engineer - Application Development",
+      "url": "https://jobs.lever.co/palantir/d2a87a1d-63f4-4dcd-b0d0-f6be91fed4d3",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "not mentioned",
+      "company": "Palantir",
+      "decision": "SKIP",
+      "liveness": "Listed on 2026-12-03; page not checked",
+      "location": "Paris, France",
+      "posting_id": "774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
+      "reasons": [
+        {
+          "code": "LOCATION",
+          "field": "location",
+          "note": "Every stated location is outside the US.",
+          "quote": "Paris, France",
+          "result": "SKIP"
+        },
+        {
+          "code": "INTERNSHIP",
+          "field": "title",
+          "note": "Says intern or internship.",
+          "quote": "Deployment Strategist, Internship",
+          "result": "SKIP"
+        },
+        {
+          "code": "NOT_TARGET",
+          "field": "title",
+          "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements. JS3 score -2 is below 5.",
+          "quote": "Deployment Strategist, Internship",
+          "result": "SKIP"
+        }
+      ],
+      "record_sha256": "ae410a6a79b43ddf88ba5a8ac1b741267df1754422182611bdd1907a51ba808c",
+      "ref": "P04",
+      "salary": "not stated",
+      "sponsorship": "unknown",
+      "title": "Deployment Strategist, Internship",
+      "url": "https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "beneficial only",
+      "company": "Palantir",
+      "decision": "SKIP",
+      "liveness": "Found at fetch time, 2026-12-03",
+      "location": "London, United Kingdom",
+      "posting_id": "c44510a1-9537-4c52-ae81-51546979fe47",
+      "reasons": [
+        {
+          "code": "LOCATION",
+          "field": "location",
+          "note": "Every stated location is outside the US.",
+          "quote": "London, United Kingdom",
+          "result": "SKIP"
+        }
+      ],
+      "record_sha256": "583880153f62a5869e1a3ba900d5fc2baba07ffd04045ad83681ecfabc277b1b",
+      "ref": "P05",
+      "salary": "not stated",
+      "sponsorship": "unknown",
+      "title": "Full Stack Software Engineer - Application Development",
+      "url": "https://jobs.lever.co/palantir/c44510a1-9537-4c52-ae81-51546979fe47",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "unclear",
+      "company": "Palantir",
+      "decision": "SKIP",
+      "liveness": "Found at fetch time, 2026-12-03",
+      "location": "Washington, D.C.",
+      "posting_id": "15844944-fb69-4b57-9531-e988650b20c6",
+      "reasons": [
+        {
+          "code": "NOT_TARGET",
+          "field": "title",
+          "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements.",
+          "quote": "Software Engineer, New Grad - Production Infrastructure",
+          "result": "SKIP"
+        }
+      ],
+      "record_sha256": "db6ac38f77597ad06f0db450b2e6e2edc11c2c7c3864185be2deda8761ba828c",
+      "ref": "P06",
+      "salary": "$145,000 - $155,000/year",
+      "sponsorship": "unknown",
+      "title": "Software Engineer, New Grad - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "not mentioned",
+      "company": "GitLab",
+      "decision": "SKIP",
+      "liveness": "Not found at fetch time, 2026-12-03",
+      "location": "Remote, Poland",
+      "posting_id": "8911684002",
+      "reasons": [
+        {
+          "code": "LOCATION",
+          "field": "location",
+          "note": "Every stated location is outside the US.",
+          "quote": "Remote, Poland",
+          "result": "SKIP"
+        },
+        {
+          "code": "DEAD",
+          "field": "http_status",
+          "note": "Not found, and absent from a complete list.",
+          "quote": "404",
+          "result": "SKIP"
+        }
+      ],
+      "record_sha256": "67238b92c7b9143eaa5891729cff481d688e31d1e5767bb0bfc1b9c596480492",
+      "ref": "P08",
+      "salary": "not stated",
+      "sponsorship": "unknown",
+      "title": "Intermediate Fullstack Engineer (Ruby/Vue.js), Growth",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8911684002",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "not mentioned",
+      "company": "Palantir",
+      "decision": "SKIP",
+      "liveness": "Found at fetch time, 2026-12-03",
+      "location": "Singapore, Singapore",
+      "posting_id": "2458ba08-de79-4e8f-b553-060f9568727e",
+      "reasons": [
+        {
+          "code": "LOCATION",
+          "field": "location",
+          "note": "Every stated location is outside the US.",
+          "quote": "Singapore, Singapore",
+          "result": "SKIP"
+        },
+        {
+          "code": "NOT_TARGET",
+          "field": "title",
+          "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements.",
+          "quote": "Software Engineer, New Grad",
+          "result": "SKIP"
+        }
+      ],
+      "record_sha256": "d44bd9f1611395757dd6d9f56622f586119e6aab296ec69de692b714964860be",
+      "ref": "P11",
+      "salary": "not stated",
+      "sponsorship": "unknown",
+      "title": "Software Engineer, New Grad",
+      "url": "https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "not mentioned",
+      "company": "GitLab",
+      "decision": "SKIP",
+      "liveness": "Not found at fetch time, 2026-12-03",
+      "location": "Remote, Canada",
+      "posting_id": "8698330002",
+      "reasons": [
+        {
+          "code": "LOCATION",
+          "field": "location",
+          "note": "Every stated location is outside the US.",
+          "quote": "Remote, Canada",
+          "result": "SKIP"
+        },
+        {
+          "code": "DEAD",
+          "field": "http_status",
+          "note": "Not found, and absent from a complete list.",
+          "quote": "404",
+          "result": "SKIP"
+        }
+      ],
+      "record_sha256": "165af1b562cf9f4da82fb644d7a357dcc45c993d7ec6a3555797e77c302be2f2",
+      "ref": "P12",
+      "salary": "not stated",
+      "sponsorship": "unknown",
+      "title": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    },
+    {
+      "clearance": "eligibility or willingness required",
+      "company": "Palantir",
+      "decision": "SKIP",
+      "liveness": "Found at fetch time, 2026-12-03",
+      "location": "Madrid, Spain",
+      "posting_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+      "reasons": [
+        {
+          "code": "LOCATION",
+          "field": "location",
+          "note": "Every stated location is outside the US.",
+          "quote": "Madrid, Spain",
+          "result": "SKIP"
+        },
+        {
+          "code": "NOT_TARGET",
+          "field": "title",
+          "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements.",
+          "quote": "Forward Deployed Software Engineer - Spain",
+          "result": "SKIP"
+        },
+        {
+          "code": "CLEARANCE_ELIGIBILITY",
+          "field": "description_text",
+          "note": "Eligibility is unverified.",
+          "quote": "- Security clearance or the ability to obtain a clearance.",
+          "result": "DEFER"
+        }
+      ],
+      "record_sha256": "8fc6769a6194bff6d4b481696a196ff7a8a4e11ebab695c1403c7d7fb0e85555",
+      "ref": "P13",
+      "salary": "not stated",
+      "sponsorship": "unknown",
+      "title": "Forward Deployed Software Engineer - Spain",
+      "url": "https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628",
+      "warnings": [
+        "SPONSORSHIP UNVERIFIED"
+      ]
+    }
+  ],
+  "proposal_id": "PROP-1",
+  "reason": "Postings that passed every screening rule for the fictional persona Alex Morgan",
+  "rollback": "Delete the local file. Copies already read or shared cannot be recalled.",
+  "run_id": "live-1",
+  "scope": {
+    "boards": [
+      "GitLab",
+      "Palantir",
+      "Stripe"
+    ],
+    "evidence_dates": [
+      "2026-12-03",
+      "2026-12-13"
+    ],
+    "hashes": {
+      "APPROVAL.md": "9569f35b94b9782ae8aad9e25df2935f7ee15db08adf3c70ddbfce99c3a8fc07",
+      "agent.py": "8c993b50f84ca7d8e1a2b3f333f42100c81f1d13fa4608ce0d2009d8a89da41f",
+      "gate.py": "211ee8e62ba590f3a13371091927d6f58bef1b772fee4b4fbe8d51afe2601bc7",
+      "owner_labels": "dc317dd844622f93a7310b6c62d0612625cbd94658266e8d96c4840b2be89681",
+      "persona.json": "72c282a7ee415fa083278b393d45527624b254f49e33321b3289e5ea3a1d241d",
+      "records.py": "61583f36e04cc8ad5674c184b6467af8a0a6e6956ab2b31f8f71fd10b49437f1",
+      "reused/budgets.json": "1250a4ea0c8c3a42d1761b5fd577898622ce7c2fb810b4e476bbcf291a82d62f",
+      "reused/common.py": "55128f769960b79d39823e6688b6f07952214a575eefec36e0fd347d4be003be",
+      "reused/engine.py": "3eff7554c2ccddddc9146dfa6a57bf25e193baadc04f5300b29ec7a9ea9fc22b",
+      "reused/fetch.py": "8a0acd94fe745ff381b9f960b80c9fa48146b4ab7945da2a039498d0ae0aa96c",
+      "reused/memory.py": "b33a74aefaf53bc9891f03bf18a99df2c448d7ad8b48bf970a5a95aa7702fee8",
+      "screen.py": "d096676e0a9903ca9b0ffd8383a08edf8dce3bb46e0fba510e7bcd0137ae9618"
+    }
+  },
+  "target": "runs/live-1/released/shortlist.md"
+}

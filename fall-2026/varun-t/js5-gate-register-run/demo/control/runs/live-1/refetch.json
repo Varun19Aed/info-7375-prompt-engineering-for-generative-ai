@@ -1,0 +1,43 @@
+{
+  "from_run": "eval-1",
+  "limit": 5,
+  "postings": [
+    {
+      "attempts": 1,
+      "before_and_after": {},
+      "changed_fields": [],
+      "content_type": "application/json; charset=utf-8",
+      "fetched_at": "2026-12-13T23:56:13.339305Z",
+      "raw_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086",
+      "reason": "ok",
+      "ref": "P09",
+      "status": 200,
+      "text_diff": []
+    },
+    {
+      "attempts": 1,
+      "before_and_after": {},
+      "changed_fields": [],
+      "content_type": "application/json; charset=utf-8",
+      "fetched_at": "2026-12-13T23:56:14.054350Z",
+      "raw_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d",
+      "reason": "ok",
+      "ref": "P07",
+      "status": 200,
+      "text_diff": []
+    },
+    {
+      "attempts": 1,
+      "before_and_after": {},
+      "changed_fields": [],
+      "content_type": "application/json",
+      "fetched_at": "2026-12-13T23:56:15.611187Z",
+      "raw_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398",
+      "reason": "ok",
+      "ref": "P14",
+      "status": 200,
+      "text_diff": []
+    }
+  ],
+  "requests_made": 3
+}

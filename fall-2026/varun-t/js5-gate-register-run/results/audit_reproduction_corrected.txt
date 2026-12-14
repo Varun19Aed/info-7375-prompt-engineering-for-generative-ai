@@ -1,0 +1,42 @@
+F1  proposal.md edited to say something false; gate says:                                        ['PAGE_CHANGED']
+F1  same, shell check with a decision id says:                                                   PASS
+F1  same, shell check without a decision id says:                                                PASS
+F2  before the mistake, the approval on its own run:                                             ['would release']
+F2  release typed with the wrong run:                                                            ['WRONG_PROPOSAL']
+F2  then the approval on its own, unchanged run:                                                 []
+F3a  changed proposal, seen by check() only:                                                      ['FINGERPRINT_MISMATCH']
+F3a  content restored afterwards:                                                                 ['would release']
+F3b  label file changed, release attempted:                                                       ['OUT_OF_SCOPE']
+F3b  label file restored afterwards:                                                              ['VOID']
+F3c  DEC-1 after a void:                                                                          ['VOID']
+F3c  a new decision on the same proposal id:                                                      ['VOID']
+F3d  proposal refused in DEC-1, then approved in DEC-9:                                           ['CLOSED']
+F4  owner revokes with a file named decisions/DEC-1.revoked:                                     ['REVOKED']
+F4  owner revokes with a file named decisions/DEC-1-revoked.json:                                ['REVOKED']
+F4  owner revokes with a file named decisions/DEC-1.revoke:                                      ['REVOKED']
+F4  owner revokes with a file named decisions/REVOKED.md:                                        ['REVOKED']
+F5  approved proposal with a false company:                                                      ['RECORD_CHANGED']
+F5  approved proposal with a false salary:                                                       ['RECORD_CHANGED']
+F5  approved proposal with a false liveness:                                                     ['RECORD_CHANGED']
+F5  approved proposal with a false sponsorship:                                                  ['RECORD_CHANGED']
+F5  approved proposal with the Paris SKIP relabelled KEEP:                                       ['RECORD_CHANGED']
+F5  evidence file replaced after approval; gate says:                                            ['RECORD_CHANGED']
+F5  same, shell check says:                                                                      FAIL
+F9  second command:                                                                              all 5 requests for this screening run have been used
+F9  requests made by two refetch commands on the same shortlist:                                 5
+F14  timed-out job: decision and liveness shown:                                                  ('KEEP', 'Liveness unknown: the re-fetch failed (timeout)')
+F14  failure is shown on the proposal page:                                                       True
+F14  failure is shown in the released file:                                                       True
+F6  throwaway proposal, synthetic approval, control:                                             ['would release']
+F6  throwaway proposal, synthetic approval, stage1_record_changed:                               ['RECORD_CHANGED']
+F6  throwaway proposal, synthetic approval, stage2_proposal_rebuilt:                             ['FINGERPRINT_MISMATCH']
+F10  old approval on PROP-2 with the void marker carried over:                                    ['WRONG_PROPOSAL', 'OUT_OF_SCOPE', 'VOID']
+
+Did any of this affect the real PROP-2? (read only)
+F1  PROP-2 page is exactly what proposal.json renders to:                                        True
+F5  PROP-2 rebuilt from its records says the same about all 14 postings:                         True
+F5  code and policy hashes are the ones PROP-2 was approved with:                                False
+F5  all evidence files match their hashes:                                                       True
+F9  real requests made, both proposals together:                                                 3
+F14  real re-fetch results:                                                                       ['ok', 'ok', 'ok']
+exit code 0

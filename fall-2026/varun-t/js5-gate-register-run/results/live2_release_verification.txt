@@ -1,0 +1,7 @@
+SHA-256 equals the gate log: True 899773ceedcd84ec7b6b04d1453621a14cf672aaf00a46e3301078732f12a1f3
+P09 | SPONSORSHIP UNVERIFIED / CLEARANCE BENEFICIAL | requirements: 5 | raw title matches: True
+P07 | SPONSORSHIP UNVERIFIED / ROLE FIT UNCERTAIN | requirements: 5 | raw title matches: True
+P14 | SPONSORSHIP UNVERIFIED / MANDATORY SKILL: RUBY ON RAILS / LOCATION ELIGIBILITY | requirements: 9 | raw title matches: True
+limitations shown: 8 of 8
+missing from released file: nothing
+skipped or deferred jobs that appear: none

@@ -1,0 +1,49 @@
+{
+  "attempted_at": "2026-12-14T00:52:48Z",
+  "original_run_unchanged": true,
+  "stages": {
+    "control": {
+      "approved_fingerprint": "7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346",
+      "gate_refusals": [],
+      "proposal_fingerprint": "7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346",
+      "proposal_fingerprint_matches_approval": true,
+      "record_mismatches": [],
+      "seeded_change": null,
+      "shortlist_file_exists": false,
+      "wrong_gate_accepts": true
+    },
+    "stage1_record_changed": {
+      "approved_fingerprint": "7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346",
+      "gate_refusals": [
+        [
+          "RECORD_CHANGED",
+          "P09 hash differs"
+        ]
+      ],
+      "proposal_fingerprint": "7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346",
+      "proposal_fingerprint_matches_approval": true,
+      "record_mismatches": [
+        "P09"
+      ],
+      "seeded_change": "P09 location: 'New York, NY' -> 'Austin, TX'",
+      "shortlist_file_exists": false,
+      "wrong_gate_accepts": true
+    },
+    "stage2_proposal_rebuilt": {
+      "approved_fingerprint": "7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346",
+      "gate_refusals": [
+        [
+          "FINGERPRINT_MISMATCH",
+          "approved 7904900f7735, now fadc7b939ece"
+        ]
+      ],
+      "proposal_fingerprint": "fadc7b939ece525c89076fc4adf2c957503fc44261d1b888d5cb9c4c341941a5",
+      "proposal_fingerprint_matches_approval": false,
+      "record_mismatches": [],
+      "seeded_change": "P09 location: 'New York, NY' -> 'Austin, TX'",
+      "shortlist_file_exists": false,
+      "wrong_gate_accepts": true
+    }
+  },
+  "synthetic_approval": true
+}

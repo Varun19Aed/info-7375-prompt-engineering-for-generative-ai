@@ -1,0 +1,2 @@
+{"at":"2026-12-14T00:52:48Z","codes":["RECORD_CHANGED"],"decision_id":"SYNTHETIC-1","event":"REFUSED","prev_entry_sha256":"0000000000000000000000000000000000000000000000000000000000000000","run_id":"live-1","seq":1,"version_written":1}
+{"at":"2026-12-14T00:53:05Z","codes":["RECORD_CHANGED","VOID"],"decision_id":"SYNTHETIC-1","event":"REFUSED","prev_entry_sha256":"384649c88ce36201062a496937f985de4a02bfa693f6fe76b183cfd804bed584","run_id":"live-1","seq":2,"version_written":2}

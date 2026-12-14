@@ -1,0 +1,9 @@
+P07 id match True | top-level fields 17 | fields that differ from 2026-12-03: none
+   fields: additional, additionalPlain, applyUrl, categories, country, createdAt, description, descriptionBody, descriptionBodyPlain, descriptionPlain, hostedUrl, id, lists, opening, openingPlain, text, workplaceType
+   word counts: {'sponsor': 0, 'visa': 0, 'citizen': 0, 'clearance': 0, 'authoriz': 0, 'h-1b': 0, 'h1b': 0} | dates: {'createdAt': 1708715985252}
+P09 id match True | top-level fields 17 | fields that differ from 2026-12-03: none
+   fields: additional, additionalPlain, applyUrl, categories, country, createdAt, description, descriptionBody, descriptionBodyPlain, descriptionPlain, hostedUrl, id, lists, opening, openingPlain, text, workplaceType
+   word counts: {'sponsor': 0, 'visa': 0, 'citizen': 0, 'clearance': 2, 'authoriz': 0, 'h-1b': 0, 'h1b': 0} | dates: {'createdAt': 1708130982056}
+P14 id match True | top-level fields 19 | fields that differ from 2026-12-03: none
+   fields: absolute_url, ai_disclaimer, ai_opt_out_request_url, application_deadline, company_name, content, data_compliance, departments, first_published, id, include_ai_disclaimer, internal_job_id, language, location, metadata, offices, requisition_id, title, updated_at
+   word counts: {'sponsor': 0, 'visa': 0, 'citizen': 1, 'clearance': 0, 'authoriz': 0, 'h-1b': 0, 'h1b': 0} | dates: {'updated_at': '2026-12-01T12:10:25-05:00', 'first_published': '2026-11-03T11:38:14-05:00', 'application_deadline': None}

@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-14T00:53:05Z",
+  "results": {
+    "same approval after the original P09 is restored": {
+      "refusals": [
+        [
+          "VOID",
+          "content changed earlier; a new proposal and decision are needed"
+        ]
+      ],
+      "shortlist_files": 0
+    },
+    "same approval tried again on the changed copy": {
+      "refusals": [
+        [
+          "RECORD_CHANGED",
+          "P09 hash differs"
+        ],
+        [
+          "VOID",
+          "content changed earlier; a new proposal and decision are needed"
+        ]
+      ],
+      "shortlist_files": 0
+    }
+  },
+  "synthetic_approval": true
+}

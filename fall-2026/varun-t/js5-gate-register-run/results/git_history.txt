@@ -1,0 +1,27 @@
+514996f 2026-12-13 18:26:03 -0500 Finalize JS5 preimplementation policies, human labels and failure prediction
+da824db 2026-12-13 18:41:54 -0500 Add screening rules, approval gate, agent and offline tests
+bf599ac 2026-12-13 18:41:54 -0500 Freeze agent decisions for the 14 evaluation postings before comparison
+44addb2 2026-12-13 18:44:30 -0500 Add offline evaluation, test evidence, policy fixes and implementation report
+4932906 2026-12-13 18:44:43 -0500 Add the rule sensitivity result that was empty in the previous commit
+376d936 2026-12-13 18:56:13 -0500 Save raw re-fetch responses and list known limitations in proposals
+2ca3097 2026-12-13 18:56:27 -0500 Live re-fetch evidence and PROP-1, awaiting the owner's decision
+271e103 2026-12-13 18:56:45 -0500 Record a wording error in PROP-1's review page
+e0693b5 2026-12-13 19:07:08 -0500 Save the owner's PROP-1 statement and an unmet release condition
+79eb9e9 2026-12-13 19:27:41 -0500 Prepare the controlled-failure procedure with a synthetic approval
+cb4976f 2026-12-13 19:32:54 -0500 Record my DEFER decision on PROP-1
+ab3a56b 2026-12-13 19:40:58 -0500 Make warnings and requirements prominent after the owner deferred PROP-1
+f52233c 2026-12-13 19:40:59 -0500 Add PROP-2, awaiting the owner's decision
+6ffa6eb 2026-12-13 19:46:04 -0500 Record the commit used for the controlled-failure copy
+9ef91ed 2026-12-13 19:53:31 -0500 Add controlled-failure and recovery evidence (synthetic approval, seeded change)
+d42e15e 2026-12-13 19:59:13 -0500 Record owner failure review and approval of PROP-2
+5ca8fb9 2026-12-13 19:59:42 -0500 Release the approved PROP-2 shortlist locally and verify it
+57bb9ee 2026-12-13 20:03:10 -0500 Draft README, claim graph, ten-document packet and review procedure
+2af7a2b 2026-12-13 20:03:10 -0500 Add the project's commit history as a plain file
+d4a7b38 2026-12-13 20:08:05 -0500 Record AI-assisted pre-review predictions
+19da701 2026-12-13 20:15:30 -0500 Preserve the fresh-session review and verify its 16 findings
+63b4490 2026-12-13 20:18:53 -0500 Snapshot the released and demonstrated code before post-audit fixes
+3b5ce75 2026-12-13 20:27:22 -0500 Fix the audit defects in a post-audit version and correct the documents
+95d41db 2026-12-13 20:27:22 -0500 Refresh the commit history file
+ff3e5b7 2026-12-13 20:36:29 -0500 Add the owner's judgments and decision, draft Frictional and sign-off, and validate
+5860542 2026-12-13 20:36:29 -0500 Refresh the commit history file
+a5d1fbe 2026-12-13 20:49:40 -0500 Record the owner's confirmed review, final checks and limited sign-off

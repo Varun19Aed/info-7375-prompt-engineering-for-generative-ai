@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "plan_version": "1.1",
+  "source_of_truth": "PLAN.md v1.1 sections 4.2, 5.1, 6.1, 6.2, 6.6, 14. Values are owner-approved decisions, not measured or empirically validated values. Changing any value needs a new plan version (PLAN.md 6.4, 6.5).",
+
+  "allow_list": [
+    {
+      "row": "gitlab-list",
+      "worker": "gitlab",
+      "scheme": "https",
+      "host": "boards-api.greenhouse.io",
+      "path_regex": "^/v1/boards/gitlab/jobs$",
+      "query": "",
+      "method": "GET",
+      "kind": "list"
+    },
+    {
+      "row": "gitlab-detail",
+      "worker": "gitlab",
+      "scheme": "https",
+      "host": "boards-api.greenhouse.io",
+      "path_regex": "^/v1/boards/gitlab/jobs/[0-9]{1,20}$",
+      "query": "",
+      "method": "GET",
+      "kind": "detail"
+    },
+    {
+      "row": "palantir-list",
+      "worker": "palantir",
+      "scheme": "https",
+      "host": "api.lever.co",
+      "path_regex": "^/v0/postings/palantir$",
+      "query": "mode=json",
+      "method": "GET",
+      "kind": "list"
+    },
+    {
+      "row": "palantir-detail",
+      "worker": "palantir",
+      "scheme": "https",
+      "host": "api.lever.co",
+      "path_regex": "^/v0/postings/palantir/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "query": "",
+      "method": "GET",
+      "kind": "detail"
+    }
+  ],
+
+  "url_limits": {
+    "max_length": 200,
+    "port": 443,
+    "redirects_followed": 0,
+    "proxies": "disabled"
+  },
+
+  "candidates": {
+    "snapshot_per_worker": 12,
+    "new_per_worker": 6
+  },
+
+  "request_allowance_per_worker": {
+    "list_first_attempt": 1,
+    "detail_canary": 1,
+    "detail_first_attempts": 18,
+    "retry_pool": 10,
+    "total": 30
+  },
+  "request_allowance_total": 60,
+  "seeded_replay_requests": 0,
+
+  "response_caps_bytes": {
+    "palantir_list": 12582912,
+    "gitlab_list": 1048576,
+    "detail": 262144
+  },
+  "byte_allowance_per_worker": {
+    "palantir": 41943040,
+    "gitlab": 12582912
+  },
+
+  "wall_clock_seconds": 600,
+  "concurrent_workers": 2,
+
+  "retry": {
+    "max_retries_per_url": 2,
+    "backoff_seconds": [2, 4],
+    "pause_between_requests_seconds": 1,
+    "retry_after_ceiling_seconds": 30,
+    "retry_on": ["timeout", "connection_reset", "http_429", "http_5xx"],
+    "never_retry": ["http_4xx_except_429", "http_3xx"],
+    "consecutive_failure_stop": 3,
+    "stale_write_retries_per_note": 10,
+    "stale_write_backoff_ms": [50, 250]
+  },
+
+  "memory": {
+    "notes_per_worker_cap": 60,
+    "lock_timeout_seconds": 30
+  },
+
+  "evidence": {
+    "quote_min_length": 8,
+    "normalisation": "N1"
+  },
+
+  "owner_approved_heuristic_thresholds": {
+    "boilerplate_fraction_of_board_snapshot": 0.10,
+    "suspicious_shrink_fraction_of_snapshot_count": 0.50,
+    "note": "Judgement calls approved by the owner, not empirically validated."
+  },
+
+  "audit": {
+    "seed": 7375,
+    "max_per_worker": 5,
+    "rule": "all candidates if five or fewer, else random.Random(seed).sample(sorted_ids, 5) per worker"
+  }
+}

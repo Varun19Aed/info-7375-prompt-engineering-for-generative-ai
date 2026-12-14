@@ -1,0 +1,26 @@
+{
+  "decided_at": "2026-12-14T00:46:04Z",
+  "decision": "APPROVE",
+  "decision_id": "SYNTHETIC-1",
+  "minutes_spent": 0,
+  "proposal_fingerprint": "7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346",
+  "proposal_id": "PROP-1",
+  "reason": "SYNTHETIC TEST APPROVAL made by a script for the controlled failure. No person approved this or read the postings for it.",
+  "reviewed_refs": [
+    "P09",
+    "P07",
+    "P14",
+    "P01",
+    "P10",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P08",
+    "P11",
+    "P12",
+    "P13"
+  ],
+  "reviewer": "SYNTHETIC TEST REVIEWER (not a person)"
+}

@@ -1,0 +1,20 @@
+== synthetic control
+postings checked:     3
+proposal fingerprint: 25211d1ab1f963c3f62e249e40abe0c9d66527507d638a7c8f9aa81ee9f63697
+approved fingerprint: 25211d1ab1f963c3f62e249e40abe0c9d66527507d638a7c8f9aa81ee9f63697
+PASS
+exit 0
+== synthetic stage1_record_changed
+MISMATCH posting P01
+postings checked:     3
+proposal fingerprint: 25211d1ab1f963c3f62e249e40abe0c9d66527507d638a7c8f9aa81ee9f63697
+approved fingerprint: 25211d1ab1f963c3f62e249e40abe0c9d66527507d638a7c8f9aa81ee9f63697
+FAIL
+exit 1
+== synthetic stage2_proposal_rebuilt
+postings checked:     3
+proposal fingerprint: c4033cc8cb5dc2b9415e723783c8186059463555d85042c86a77b31be9f5938f
+approved fingerprint: 25211d1ab1f963c3f62e249e40abe0c9d66527507d638a7c8f9aa81ee9f63697
+MISMATCH proposal
+FAIL
+exit 1

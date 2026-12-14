@@ -1,0 +1,14 @@
+P01  Frontend Engineer, Design Systems
+Source: JS4 `data/raw/01.json`, record `8301936`, file SHA-256 `49b4d62d4f2f4c65d71bec58c6cc76f15ac0ad3bd201b6d1d07e4f99ecc06732`
+
+Company: Stripe
+Title: Frontend Engineer, Design Systems
+Location field: N/A
+Workplace type field: field absent
+Commitment field: field absent
+Published/created: 2026-11-03T15:32:07-05:00
+In the 2026-11-10 snapshot: yes
+In the board list fetched 2026-12-03: this board was not fetched
+Detail page request: not made
+
+No description text exists in the saved record.

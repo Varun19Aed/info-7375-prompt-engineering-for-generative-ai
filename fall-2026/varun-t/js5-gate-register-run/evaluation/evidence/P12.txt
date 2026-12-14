@@ -1,0 +1,14 @@
+P12  Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK
+Source: JS4 `data/raw/00.json`, record `8698330002`, file SHA-256 `038160d1fe8f5395110a08f50b183db885b952c38303989345221b853097859a`
+
+Company: GitLab
+Title: Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK
+Location field: Remote, Canada
+Workplace type field: field absent
+Commitment field: field absent
+Published/created: 2026-08-20T21:22:41-04:00
+In the 2026-11-10 snapshot: yes
+In the board list fetched 2026-12-03: no (list held 237 postings)
+Detail page request: HTTP 404 at 2026-12-03T23:53:37.957806Z
+
+No description text exists in the saved record.

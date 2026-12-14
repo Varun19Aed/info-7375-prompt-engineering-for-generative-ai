@@ -1,0 +1,9 @@
+PROP-2 posting records are identical to the originals
+P09 location in PROP-2: New York, NY
+postings checked:     14
+evidence files:       6
+proposal fingerprint: 827072788cb393fb8e01970379444a91b3ecadd9663dd589b78bf4c8b5c9edac
+shown in proposal.md: 827072788cb393fb8e01970379444a91b3ecadd9663dd589b78bf4c8b5c9edac
+PASS
+MALFORMED: no decision record exists; silence is not approval
+REFUSED

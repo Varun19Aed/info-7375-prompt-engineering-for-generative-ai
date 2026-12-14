@@ -1,0 +1,39 @@
+[
+  {
+    "ref": "P09",
+    "reason": "ok",
+    "changed_fields": [],
+    "status": 200,
+    "attempts": 1,
+    "fetched_at": "2026-12-13T23:56:13.339305Z",
+    "raw_sha256": "73a0bdc4aa8a78679e1b1b560268820463122def92ae456391b965fdda7b3086",
+    "content_type": "application/json; charset=utf-8",
+    "before_and_after": {},
+    "text_diff": []
+  },
+  {
+    "ref": "P07",
+    "reason": "ok",
+    "changed_fields": [],
+    "status": 200,
+    "attempts": 1,
+    "fetched_at": "2026-12-13T23:56:14.054350Z",
+    "raw_sha256": "e6068a6222271bb1342c45fd26d35dd172ea4f3edaca6b9e7481822720ec544d",
+    "content_type": "application/json; charset=utf-8",
+    "before_and_after": {},
+    "text_diff": []
+  },
+  {
+    "ref": "P14",
+    "reason": "ok",
+    "changed_fields": [],
+    "status": 200,
+    "attempts": 1,
+    "fetched_at": "2026-12-13T23:56:15.611187Z",
+    "raw_sha256": "39ef2eac53193a5ef18c9a2c64fe7531ab161bac4bbbe3c3bc072e0c817be398",
+    "content_type": "application/json",
+    "before_and_after": {},
+    "text_diff": []
+  }
+]
+exit code 0

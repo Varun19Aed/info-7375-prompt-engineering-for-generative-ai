@@ -1,0 +1,6 @@
+MISMATCH posting P09
+postings checked:     14
+evidence files:       6
+proposal fingerprint: 7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346
+approved fingerprint: 7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346
+FAIL

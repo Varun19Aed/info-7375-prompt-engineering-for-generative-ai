@@ -1,0 +1,17 @@
+{
+  "decision_id": "DEC-1",
+  "proposal_id": "PROP-1",
+  "proposal_fingerprint": "7904900f7735dd3f944531e3b063a219de552b20a64f0cc764348fe9890bb346",
+  "decision": "DEFER",
+  "reviewer": "Varun Tadimeti",
+  "decided_at": "2026-12-14T00:32:03Z",
+  "reviewed_refs": [
+    "P07",
+    "P09",
+    "P14",
+    "P02",
+    "P12"
+  ],
+  "minutes_spent": 10,
+  "reason": "I want the eligibility and mandatory technical skill limitations to be made more prominent before authorizing the actual shortlist release."
+}

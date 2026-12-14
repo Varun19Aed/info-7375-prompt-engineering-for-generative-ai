@@ -1,0 +1,3 @@
+ALREADY_USED: this approval or destination was already used
+REFUSED
+exit code 1

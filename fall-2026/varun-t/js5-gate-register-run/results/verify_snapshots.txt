@@ -1,0 +1,16 @@
+same      APPROVAL.md              as_released/ against the hashes in PROP-2, approved in DEC-2
+same      agent.py                 as_released/ against the hashes in PROP-2, approved in DEC-2
+same      cautions.py              as_released/ against the hashes in PROP-2, approved in DEC-2
+same      gate.py                  as_released/ against the hashes in PROP-2, approved in DEC-2
+same      owner_labels             as_released/ against the hashes in PROP-2, approved in DEC-2
+same      persona.json             as_released/ against the hashes in PROP-2, approved in DEC-2
+same      records.py               as_released/ against the hashes in PROP-2, approved in DEC-2
+same      reused/budgets.json      as_released/ against the hashes in PROP-2, approved in DEC-2
+same      reused/common.py         as_released/ against the hashes in PROP-2, approved in DEC-2
+same      reused/engine.py         as_released/ against the hashes in PROP-2, approved in DEC-2
+same      reused/fetch.py          as_released/ against the hashes in PROP-2, approved in DEC-2
+same      reused/memory.py         as_released/ against the hashes in PROP-2, approved in DEC-2
+same      screen.py                as_released/ against the hashes in PROP-2, approved in DEC-2
+same      agent.py                 demo_code/ against the hashes in the demonstration's PROP-1 copy
+same      gate.py                  demo_code/ against the hashes in the demonstration's PROP-1 copy
+PASS

@@ -1,0 +1,440 @@
+{
+  "P01": {
+    "clearance": {
+      "quote": null,
+      "status": "not mentioned"
+    },
+    "decision": "DEFER",
+    "js3_score": 5,
+    "reasons": [
+      {
+        "code": "LOCATION_UNKNOWN",
+        "field": "location",
+        "note": "I cannot tell where it is: searched the location field.",
+        "quote": "N/A",
+        "result": "DEFER"
+      }
+    ],
+    "salary": {
+      "quote": null,
+      "stated": false,
+      "text": "not stated"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P02": {
+    "clearance": {
+      "quote": "- Active US Security Clearance at or above the Top Secret level.",
+      "status": "existing required"
+    },
+    "decision": "SKIP",
+    "js3_score": 6,
+    "reasons": [
+      {
+        "code": "CLEARANCE_HELD",
+        "field": "description_text",
+        "note": "An existing clearance is mandatory.",
+        "quote": "- Active US Security Clearance at or above the Top Secret level.",
+        "result": "SKIP"
+      },
+      {
+        "code": "NOT_TARGET",
+        "field": "title",
+        "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements.",
+        "quote": "Forward Deployed Software Engineer - US Government",
+        "result": "SKIP"
+      }
+    ],
+    "salary": {
+      "quote": "The estimated salary range for this position is estimated to be $135,000- $200,000/year.",
+      "stated": true,
+      "text": "$135,000- $200,000/year"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P03": {
+    "clearance": {
+      "quote": "- Active US Security clearance, or eligibility and willingness to obtain a US Security clearance is beneficial, but not necessary.",
+      "status": "beneficial only"
+    },
+    "decision": "SKIP",
+    "js3_score": 5,
+    "reasons": [
+      {
+        "code": "SENIORITY",
+        "field": "title",
+        "note": "Senior title, or a stated minimum above 3 years.",
+        "quote": "Senior Front End Software Engineer - Application Development",
+        "result": "SKIP"
+      }
+    ],
+    "salary": {
+      "quote": "The estimated salary range for this position is estimated to be $135,000 - $200,000/year.",
+      "stated": true,
+      "text": "$135,000 - $200,000/year"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P04": {
+    "clearance": {
+      "quote": null,
+      "status": "not mentioned"
+    },
+    "decision": "SKIP",
+    "js3_score": -2,
+    "reasons": [
+      {
+        "code": "LOCATION",
+        "field": "location",
+        "note": "Every stated location is outside the US.",
+        "quote": "Paris, France",
+        "result": "SKIP"
+      },
+      {
+        "code": "INTERNSHIP",
+        "field": "title",
+        "note": "Says intern or internship.",
+        "quote": "Deployment Strategist, Internship",
+        "result": "SKIP"
+      },
+      {
+        "code": "NOT_TARGET",
+        "field": "title",
+        "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements. JS3 score -2 is below 5.",
+        "quote": "Deployment Strategist, Internship",
+        "result": "SKIP"
+      }
+    ],
+    "salary": {
+      "quote": null,
+      "stated": false,
+      "text": "not stated"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P05": {
+    "clearance": {
+      "quote": "- Active UK Security clearance, or eligibility and willingness to obtain a UK Security clearance is beneficial, but not necessary.",
+      "status": "beneficial only"
+    },
+    "decision": "SKIP",
+    "js3_score": 8,
+    "reasons": [
+      {
+        "code": "LOCATION",
+        "field": "location",
+        "note": "Every stated location is outside the US.",
+        "quote": "London, United Kingdom",
+        "result": "SKIP"
+      }
+    ],
+    "salary": {
+      "quote": null,
+      "stated": false,
+      "text": "not stated"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P06": {
+    "clearance": {
+      "quote": "- Active US Security clearance, or eligibility and willingness to obtain a US Security clearance.",
+      "status": "unclear"
+    },
+    "decision": "SKIP",
+    "js3_score": 6,
+    "reasons": [
+      {
+        "code": "NOT_TARGET",
+        "field": "title",
+        "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements.",
+        "quote": "Software Engineer, New Grad - Production Infrastructure",
+        "result": "SKIP"
+      }
+    ],
+    "salary": {
+      "quote": "The estimated salary range for this position is estimated to be $145,000 - $155,000/year.",
+      "stated": true,
+      "text": "$145,000 - $155,000/year"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P07": {
+    "clearance": {
+      "quote": null,
+      "status": "not mentioned"
+    },
+    "decision": "KEEP",
+    "js3_score": 8,
+    "reasons": [],
+    "salary": {
+      "quote": "The estimated salary range for this position is estimated to be $135,000 - $200,000/year.",
+      "stated": true,
+      "text": "$135,000 - $200,000/year"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P08": {
+    "clearance": {
+      "quote": null,
+      "status": "not mentioned"
+    },
+    "decision": "SKIP",
+    "js3_score": 5,
+    "reasons": [
+      {
+        "code": "LOCATION",
+        "field": "location",
+        "note": "Every stated location is outside the US.",
+        "quote": "Remote, Poland",
+        "result": "SKIP"
+      },
+      {
+        "code": "DEAD",
+        "field": "http_status",
+        "note": "Not found, and absent from a complete list.",
+        "quote": "404",
+        "result": "SKIP"
+      }
+    ],
+    "salary": {
+      "quote": null,
+      "stated": false,
+      "text": "not stated"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P09": {
+    "clearance": {
+      "quote": "- Active US Security clearance, or eligibility and willingness to obtain a US Security clearance is beneficial, but not necessary.",
+      "status": "beneficial only"
+    },
+    "decision": "KEEP",
+    "js3_score": 8,
+    "reasons": [],
+    "salary": {
+      "quote": "The estimated salary range for this position is estimated to be $135,000 - $200,000/year.",
+      "stated": true,
+      "text": "$135,000 - $200,000/year"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P10": {
+    "clearance": {
+      "quote": "- Eligibility and willingness to obtain a US Security clearance",
+      "status": "eligibility or willingness required"
+    },
+    "decision": "DEFER",
+    "js3_score": 6,
+    "reasons": [
+      {
+        "code": "CLEARANCE_ELIGIBILITY",
+        "field": "description_text",
+        "note": "Eligibility is unverified.",
+        "quote": "- Eligibility and willingness to obtain a US Security clearance",
+        "result": "DEFER"
+      }
+    ],
+    "salary": {
+      "quote": "The estimated salary range for this position is estimated to be $135,000 - $200,000/year.",
+      "stated": true,
+      "text": "$135,000 - $200,000/year"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P11": {
+    "clearance": {
+      "quote": null,
+      "status": "not mentioned"
+    },
+    "decision": "SKIP",
+    "js3_score": 6,
+    "reasons": [
+      {
+        "code": "LOCATION",
+        "field": "location",
+        "note": "Every stated location is outside the US.",
+        "quote": "Singapore, Singapore",
+        "result": "SKIP"
+      },
+      {
+        "code": "NOT_TARGET",
+        "field": "title",
+        "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements.",
+        "quote": "Software Engineer, New Grad",
+        "result": "SKIP"
+      }
+    ],
+    "salary": {
+      "quote": null,
+      "stated": false,
+      "text": "not stated"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P12": {
+    "clearance": {
+      "quote": null,
+      "status": "not mentioned"
+    },
+    "decision": "SKIP",
+    "js3_score": 5,
+    "reasons": [
+      {
+        "code": "LOCATION",
+        "field": "location",
+        "note": "Every stated location is outside the US.",
+        "quote": "Remote, Canada",
+        "result": "SKIP"
+      },
+      {
+        "code": "DEAD",
+        "field": "http_status",
+        "note": "Not found, and absent from a complete list.",
+        "quote": "404",
+        "result": "SKIP"
+      }
+    ],
+    "salary": {
+      "quote": null,
+      "stated": false,
+      "text": "not stated"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P13": {
+    "clearance": {
+      "quote": "- Security clearance or the ability to obtain a clearance.",
+      "status": "eligibility or willingness required"
+    },
+    "decision": "SKIP",
+    "js3_score": 5,
+    "reasons": [
+      {
+        "code": "LOCATION",
+        "field": "location",
+        "note": "Every stated location is outside the US.",
+        "quote": "Madrid, Spain",
+        "result": "SKIP"
+      },
+      {
+        "code": "NOT_TARGET",
+        "field": "title",
+        "note": "I cannot tell that this is frontend or full-stack work: searched the title and the stated experience requirements.",
+        "quote": "Forward Deployed Software Engineer - Spain",
+        "result": "SKIP"
+      },
+      {
+        "code": "CLEARANCE_ELIGIBILITY",
+        "field": "description_text",
+        "note": "Eligibility is unverified.",
+        "quote": "- Security clearance or the ability to obtain a clearance.",
+        "result": "DEFER"
+      }
+    ],
+    "salary": {
+      "quote": null,
+      "stated": false,
+      "text": "not stated"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  },
+  "P14": {
+    "clearance": {
+      "quote": null,
+      "status": "not mentioned"
+    },
+    "decision": "KEEP",
+    "js3_score": 6,
+    "reasons": [],
+    "salary": {
+      "quote": "$115,200—$194,400 USD",
+      "stated": true,
+      "text": "$115,200—$194,400 USD"
+    },
+    "sponsorship": {
+      "quote": null,
+      "status": "unknown"
+    },
+    "warnings": [
+      "SPONSORSHIP UNVERIFIED"
+    ]
+  }
+}

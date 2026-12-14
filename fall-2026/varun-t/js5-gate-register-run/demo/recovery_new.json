@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-14T00:53:05Z",
+  "results": {
+    "old approval tried on PROP-2": {
+      "refusals": [
+        [
+          "FINGERPRINT_MISMATCH",
+          "approved 7904900f7735, now 827072788cb3"
+        ]
+      ],
+      "shortlist_files": 0
+    }
+  },
+  "synthetic_approval": true
+}

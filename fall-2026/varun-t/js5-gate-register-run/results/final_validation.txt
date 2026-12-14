@@ -1,0 +1,61 @@
+Final validation, 2026-12-13 20:49:40 EST. Run by Claude. The owner's own final checks are owner_final_checks.txt and owner_full_test_suite.txt.
+
+1. Offline tests (tests_run15.txt)
+Ran 84 tests in 5.062s
+OK
+exit code 0
+
+2. Deliberate breaks (break_the_gate_run15.txt; run at 20:36, no code or test changed since)
+38 of 38 broken versions noticed
+exit code 0
+
+3. Fingerprints, recomputed with jq
+live-1 DEC-1: PASS
+live-2 DEC-2: PASS
+released file: 899773ceedcd84ec7b6b04d1453621a14cf672aaf00a46e3301078732f12a1f3
+approved code in as_released/: PASS
+
+4. Links EXIST (says nothing about what the target says)
+365 links checked, 0 broken
+
+5. Claims: the record SAYS it (claim_check.txt; seeded errors are noticed, claim_check_negative_control.txt)
+15 of 15 claims supported by the content of their records
+
+6. Historical files changed since commit 19da701 (none expected)
+none
+
+7. Deliverables named in the brief
+present  README.md
+present  APPROVAL.md
+present  gate.py
+present  tests/test_gate.py
+present  REGISTER.md
+present  CONTROLLED_FAILURE_RECORD.md
+present  CLAIM_GRAPH.md
+present  packet/brief.md
+present  packet/data-boundary.md
+present  packet/action-surface-map.md
+present  packet/plan.md
+present  packet/gates.md
+present  packet/premortem.md
+present  packet/evidence.md
+present  packet/artifact.md
+present  packet/audit-note.md
+present  packet/transfer-reflection.md
+present  SIGNOFF.md
+present  SOURCES.md
+present  FRICTIONAL.md
+Signed (limited, as stated above): Varun Tadimeti, December 13, 2026
+
+8. Privacy (privacy_scan_3.txt)
+Scan of 457 tracked files, 2026-12-14T01:49:39Z
+Email addresses:
+   5 a@api.lever.co
+  23 accommodations@palantir.com
+Phone-like numbers:
+Key-like strings:
+none
+Files naming the local account:
+none
+caches or credential-like files tracked:
+none

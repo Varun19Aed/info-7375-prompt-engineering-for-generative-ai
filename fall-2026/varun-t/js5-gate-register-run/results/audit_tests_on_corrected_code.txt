@@ -1,0 +1,24 @@
+The same tests on the POST-AUDIT code.
+test_f14_failed_refetch_is_shown_as_unknown_everywhere (test_audit_fixes.Audit.test_f14_failed_refetch_is_shown_as_unknown_everywhere) ... ok
+test_f1_altered_page (test_audit_fixes.Audit.test_f1_altered_page) ... ok
+test_f1_missing_page (test_audit_fixes.Audit.test_f1_missing_page) ... ok
+test_f2_wrong_run_does_not_destroy_the_approval (test_audit_fixes.Audit.test_f2_wrong_run_does_not_destroy_the_approval) ... ok
+test_f3_refused_proposal_stays_closed (test_audit_fixes.Audit.test_f3_refused_proposal_stays_closed) ... ok
+test_f3_scope_change_seen_at_release_is_permanent (test_audit_fixes.Audit.test_f3_scope_change_seen_at_release_is_permanent) ... ok
+test_f3_voided_proposal_needs_a_new_id (test_audit_fixes.Audit.test_f3_voided_proposal_needs_a_new_id) ... ok
+test_f4_any_revocation_file_stops_the_release (test_audit_fixes.Audit.test_f4_any_revocation_file_stops_the_release) ... ok
+test_f5_false_counts_and_dropped_limitation (test_audit_fixes.Audit.test_f5_false_counts_and_dropped_limitation) ... ok
+test_f5_false_facts (test_audit_fixes.Audit.test_f5_false_facts) ... ok
+test_f5_replaced_evidence (test_audit_fixes.Audit.test_f5_replaced_evidence) ... ok
+test_f5_skip_relabelled_keep (test_audit_fixes.Audit.test_f5_skip_relabelled_keep) ... ok
+test_f9_chain_of_runs_shares_one_budget (test_audit_fixes.Audit.test_f9_chain_of_runs_shares_one_budget) ... ok
+test_f9_five_requests_in_total (test_audit_fixes.Audit.test_f9_five_requests_in_total) ... ok
+test_changed_record_is_named (test_audit_fixes.Overlapping.test_changed_record_is_named) ... ok
+test_void_marker_from_the_released_version_still_counts (test_audit_fixes.Overlapping.test_void_marker_from_the_released_version_still_counts) ... ok
+test_wrong_run_with_its_own_problem_still_voids_nothing (test_audit_fixes.Overlapping.test_wrong_run_with_its_own_problem_still_voids_nothing) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.275s
+
+OK
+exit code 0

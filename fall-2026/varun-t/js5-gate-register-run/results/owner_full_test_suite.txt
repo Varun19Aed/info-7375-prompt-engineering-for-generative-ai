@@ -1,0 +1,8 @@
+....................................................................................
+----------------------------------------------------------------------
+Ran 84 tests in 4.903s
+
+OK
+refused: this contacts job boards; it needs --execute-live and --new-run
+
+salary regression: 192 of 192 stated ranges found (JS4 hid 56)

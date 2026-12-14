@@ -1,0 +1,9 @@
+Scan of 457 tracked files, 2026-12-14T01:49:39Z
+Email addresses:
+   5 a@api.lever.co
+  23 accommodations@palantir.com
+Phone-like numbers:
+Key-like strings:
+none
+Files naming the local account:
+none

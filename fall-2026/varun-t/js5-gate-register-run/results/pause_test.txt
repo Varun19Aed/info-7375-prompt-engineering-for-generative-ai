@@ -1,0 +1,13 @@
+Pause test by Claude, 2026-12-14T01:00:51Z. A PAUSED file was created for the test and then removed.
+$ agent.py screen --run pause-test
+PAUSED by the owner
+exit 3
+$ agent.py release --run live-2 --decision DEC-2
+PAUSED by the owner
+exit 3
+$ agent.py check --run live-2 --decision DEC-2
+PAUSED: a PAUSED file exists
+ALREADY_USED: this approval or destination was already used
+REFUSED
+exit 1
+eval-1 live-1 live-2 

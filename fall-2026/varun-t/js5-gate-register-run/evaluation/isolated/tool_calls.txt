@@ -1,0 +1,343 @@
+model claude-opus-5-5; mcp servers []
+
+[1] Bash error=False
+cat TASK.md POLICY.md; ls -laR .
+
+[2] Bash error=True
+cat engine.py persona.json; python3 -B - <<'E'
+import json,glob,engine
+for f in sorted(glob.glob('dev/*.json')):
+    d=json.load(open(f)); t=d.get('description_text') or ''
+    print(f[4:7],{k:v for k,v in d.items() if k!='description_text'},len(t),engine.score({"title":d.get('title') or '',"description":t}))
+E
+
+[3] Bash error=False
+python3 -B - <<'E'
+import json,glob,collections
+c=collections.OrderedDict()
+for f in sorted(glob.glob('dev/*.json')):
+    d=json.load(open(f))
+    for l in (d.get('description_text') or '').split('\n'):
+        if l.strip(): c.setdefault(l,[]).append(f[5:7])
+import re
+for l,v in c.items():
+    if re.search(r'sponsor|visa|authoriz|clearance|citizen|\$|year|front|full.?stack|intern\b|ITAR|export|remote|eligib|secret|U\.S\.|^## |lawful|permanent',l,re.I): print(','.join(v),'|',l)
+E
+
+[4] Read error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/engine.py
+
+[5] Read error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/persona.json
+
+[6] Bash error=False
+python3 --version; python3 -B -c "
+import json,glob,engine
+for f in sorted(glob.glob('dev/*.json')):
+    d=json.load(open(f)); t=d.get('description_text') or ''
+    print(f[4:7],dict((k,v) for k,v in d.items() if k!='description_text'),len(t),engine.score(dict(title=d.get('title') or '',description=t)))
+"
+
+[7] Bash error=False
+python3 -B -c "
+import json
+for n in ('25','29','02','08','12','34'):
+    print('=====',n); print(json.load(open('dev/D'+n+'.json')).get('description_text'))
+"
+
+[8] Bash error=False
+python3 -B -c "
+import json
+t=json.load(open('dev/D25.json'))['description_text']; print(t[1700:])
+"
+
+[9] Bash error=False
+python3 -B -c "
+import json
+t=json.load(open('dev/D29.json'))['description_text']; print(t[900:5200])
+print('=======02'); t=json.load(open('dev/D02.json'))['description_text']; print(t[1800:4800])
+"
+
+[10] Bash error=False
+python3 -B -c "
+import json,glob
+for f in sorted(glob.glob('dev/*.json')):
+    L=(json.load(open(f)).get('description_text') or '').split('\n')
+    h=''
+    print(f[4:7],[l for l in L if 0<len(l)<60 and not l.startswith(('- ','•'))])
+    for l in L:
+        if 0<len(l)<60 and not l.startswith(('- ','•')): h=l
+        if 'clearance' in l.lower() or 'react' in l.lower(): print('    [',h,']',l[:230])
+"
+
+[11] Write error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/screen.py
+
+[12] Write error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/dev_test.py
+
+[13] Bash error=False
+python3 -B dev_test.py; wc -l screen.py
+
+[14] Bash error=False
+cat > probe.py <<'E'
+import json
+from screen import screen
+P=json.load(open('persona.json'))
+def r(t,**k):
+    d=dict(title='Frontend Engineer',location='New York, NY',commitment='Full-time',description_text=t,http_status=None,in_board_list=True,in_complete_list=False); d.update(k)
+    x=screen(d,P); return x['decision'],[c['code'] for c in x['reasons']],x['sponsorship']['status'],x['clearance']['status'],x['salary']['text']
+Q='## What We Require\n- '
+for t in ["Sponsorship: not available","This position is not eligible for visa sponsorship.","We do not provide immigration sponsorship.","Applicants must not now, or in the future, require sponsorship for employment visa status.","Unfortunately, we can't sponsor work visas at this time.","The company will not sponsor applicants for work visas.","Visa sponsorship: yes","We're happy to sponsor H-1B transfers.","This role is eligible for visa sponsorship.","Stripe sponsors visas.","You'll partner with executive sponsors; no travel required.","This role does not offer relocation, but visa sponsorship is available.","Candidates must be authorized to work in the U.S. without the need for current or future sponsorship.","Employment visa sponsorship is not offered for this role.","Sponsorship is available for this role, no exceptions.","If you require sponsorship, we cannot move forward.","No agencies please. We sponsor visas.","We can not consider candidates who need sponsorship.","We do not sponsor.",
+ "Due to ITAR, applicants must be U.S. persons.","This position requires U.S. citizenship due to federal contract.","Only US citizens will be considered.","Must be a US citizen or lawful permanent resident.","We build tools for U.S. citizens who must file taxes.","Equal opportunity: we do not discriminate on citizenship. ","Proof of US citizenship must be provided.","Applicants must have current authorization to work in the US.",
+ Q+"Ability to obtain and maintain a US government security clearance",Q+"Active TS/SCI clearance or ability to obtain one",Q+"Clearance: TS/SCI with polygraph",Q+"Active Secret clearance is a plus",Q+"Willingness to undergo a clearance process","Candidates must possess an active Secret clearance.","An active security clearance is not required, but you must be willing to obtain one.","Applicants selected will be subject to a government security investigation and must meet eligibility requirements for access to classified information.","Must have 2 years of experience, and a clearance is a plus.","Interim Secret clearance required to start.","A clearance is nice to have, not necessary.","Clearance not required to start but must be obtainable.",
+ Q+"Minimum 5 years in software",Q+"0-2 years of experience",Q+"3-5 years of experience",Q+"8+ years' experience",Q+"At least five (5) years of professional experience","You have 4+ years of industry experience.","You bring 10 years of experience leading teams.","Over the past 5 years, we have built experience.","With over 10 years of experience, Acme leads the market.","Qualifications\n5+ years of experience\n3+ years of React","Minimum requirements\n- 5+ years shipping software",
+ "The annual US base salary range for this role is $164,000 - $246,000.","Pay range\n$120,000 - $150,000","Annual Salary: $180,000—$220,000 USD","$120,000 USD - $150,000 USD","Salary 120,000 - 150,000 USD","Revenue grew from $10,000,000 to $20,000,000 per year.","We raised $100M to pay engineers.","Salary: $130k-150k","Salary range: $130,000.00 - $150,000.00 annually","Series B funding of $20 - $30 million."]:
+    print(r(t),'|',t.replace('\n','\\n'))
+for l in ["Leipzig, Germany","London, Ontario, Canada","Remote - US","Remote - United Kingdom","US or Canada","Ireland; US","Vancouver, WA","Remote, Canada","EMEA","Cairo, GA","New York or London","Dublin, OH","Remote, North America","Bengaluru, Karnataka, IN","Canada, US","IND-Bangalore","UK","CA","CA-Toronto","Sydney, NSW","Wroclaw, Poland","Santiago, Chile","Lima, OH","Remote in the U.S.","us-remote","Ontario, CA","San Francisco, CA / Toronto, ON"]: print(l,r('',location=l)[:2])
+for t in ["Sr. Frontend Engineer","Frontend Engineer, Staffing","Front End Developer","Fullstack Dev","Frontend Team Lead","Full-Stack Engineer Internship","Principal Frontend","Frontend Engineer II"]: print(t,r('',title=t)[:2])
+print(screen({},P))
+E
+python3 -B probe.py
+
+[15] Bash error=True
+cat > compact.py <<'E'
+import re
+s=open('screen.py').read()
+def sub(a,b,n=1):
+    global s
+    assert s.count(a)>=1,a
+    s=s.replace(a,b)
+def block(start,end,new):
+    global s
+    i=s.index(start); j=s.index(end,i); s=s[:i]+new+s[j:]
+block('US_PLACES = (','OUTSIDE_US',r'''US_PLACES = (
+    r"usa?|u\.s\.(?:a\.)?|united states|north america|americas|worldwide|anywhere|global|alabama|alaska|arizona|"
+    r"arkansas|california|colorado|connecticut|delaware|florida|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|"
+    r"louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|"
+    r"new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|"
+    r"rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|wisconsin|wyoming|"
+    r"nyc|sf|bay area|san francisco|los angeles|san diego|san jose|palo alto|menlo park|mountain view|sunnyvale|"
+    r"oakland|irvine|seattle|bellevue|portland|chicago|boston|austin|dallas|houston|denver|boulder|atlanta|miami|"
+    r"philadelphia|pittsburgh|detroit|minneapolis|nashville|charlotte|raleigh|phoenix|salt lake city|las vegas|baltimore")
+STATES = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC "
+             "ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split())
+# Country code = names. The code settles "Toronto, CA" (Canada) against "San Diego, CA".
+COUNTRIES = dict(item.split("=") for item in (
+    "GB=united kingdom|uk|great britain|england|scotland|wales|northern ireland|london|manchester|edinburgh|cambridge;"
+    "CA=canada|toronto|vancouver|montreal|ottawa|calgary|ontario|british columbia|quebec;IE=ireland|dublin|cork;"
+    "FR=france|paris|lyon;ES=spain|madrid|barcelona;DE=germany|berlin|munich|hamburg|frankfurt;PT=portugal|lisbon|porto;"
+    "NL=netherlands|amsterdam;BE=belgium|brussels|belux|benelux;CH=switzerland|zurich|geneva;AT=austria|vienna;"
+    "IT=italy|milan|rome;SE=sweden|stockholm;NO=norway|oslo;DK=denmark|copenhagen;FI=finland|helsinki;LU=luxembourg;"
+    "PL=poland|warsaw|krakow;CZ=czech republic|czechia|prague;GR=greece|athens;RO=romania|bucharest;HU=hungary|budapest;"
+    "UA=ukraine|kyiv;LT=lithuania|vilnius;EE=estonia|tallinn;RS=serbia|belgrade;BG=bulgaria|sofia;TR=turkey|istanbul;"
+    "IL=israel|tel aviv|jerusalem;EG=egypt|cairo;AE=united arab emirates|uae|dubai|abu dhabi;SA=saudi arabia|riyadh;"
+    "QA=qatar|doha;IN=india|bangalore|bengaluru|hyderabad|mumbai|pune|delhi|gurgaon|gurugram|chennai|noida;PK=pakistan;"
+    "SG=singapore;HK=hong kong;TW=taiwan|taipei;CN=china|beijing|shanghai|shenzhen;JP=japan|tokyo|osaka;KR=korea|seoul;"
+    "AU=australia|sydney|melbourne|canberra|brisbane;NZ=new zealand|auckland;VN=vietnam|hanoi;ID=indonesia|jakarta;"
+    "MY=malaysia|kuala lumpur;PH=philippines|manila;TH=thailand|bangkok;MX=mexico|guadalajara;CR=costa rica;GE=tbilisi;"
+    "BR=brazil|brasil|sao paulo|rio de janeiro;AR=argentina|buenos aires;CO=colombia|bogota;CL=chile|santiago;PE=peru|lima;"
+    "UY=uruguay;ZA=south africa|cape town|johannesburg;NG=nigeria|lagos;KE=kenya|nairobi;MA=morocco|casablanca;"
+    "**=emea|apac|latam|europe|european union|eu|asia|africa|latin america|south america|middle east").split(";"))
+''')
+block('HEADING = (','PREFERRED = ',r'''HEADING = (r"^(what|who|why|how|about|our|the|your|you|you'll|core|key|minimum|basic|preferred|required|desired|additional|"
+           r"requirements?|qualifications?|responsibilities|benefits|perks|salary|compensation|pay|nice[- ]to[- ]haves?|"
+           r"must[- ]haves?|bonus|technologies|life at|equal|location)\b")
+''')
+# one blank line between blocks
+s=re.sub(r'\n\n\n+','\n\n',s)
+block('COMPANY = ','FRONTEND = ',r'''COMPANY = (r"\bwe (?:have|bring)\b|\bwe've\b|\b(?:our|the) (?:team|company|founders?|leaders|engineers)\b.*\b(?:has|have|with|"
+           r"brings?)\b|\bteam (?:of|with)\b|\bfounded\b|\bcombined\b|\bcollective\b|^with (?:over|more than)\b(?!.*\byou\b)")
+NOT_MINIMUM_BEFORE = (r"(?<!not )(?<!no )\b(?:up to|within|last|past|next|first|less than|maximum(?: of)?)\s*$|no more than\s*$|"
+                      r"(?:\bnot?\b|n't)(?! less| fewer)[^,;]{0,30}$|\b(?:" + PREFERRED + r")\b[^,;]{0,25}$")
+NOT_MINIMUM_AFTER = (r"^[^,;]*\b(?:preferred|a plus|nice to have|desirable|desired|a bonus|not (?:required|necessary))\b")
+
+def minimum_years(section, sentence):
+    """Return the smallest experience the sentence accepts, or None if it states no minimum."""
+    text, lowest, end = plain(sentence), None, 0
+    if section == "preferred" or re.search(COMPANY, text, re.I) or (
+            section != "required" and not re.search(r"experience|\byoe\b", text, re.I)):
+        return None
+    for m in YEARS.finditer(text):
+        before = text[:m.start()]
+        if re.search(NOT_MINIMUM_BEFORE, before, re.I) or re.search(NOT_MINIMUM_AFTER, text[m.end():], re.I):
+            continue
+        years = WORDS.get(m[1].lower()) or float(m[1])
+        if re.search(r"(?:more than|over|exceeding)\s*$", before, re.I):
+            years += 0.5  # "more than 3 years" is above 3
+        # "5 years, or 3 with a Master's" accepts 3; two separate demands need the larger.
+        either = re.search(r"\bor\b", text[end:m.start()], re.I)
+        lowest = years if lowest is None else min(lowest, years) if either else max(lowest, years)
+        end = m.end()
+    return lowest
+
+''')
+sub(r'''NO = r"(?:\b(?:no|not|''',r'''NO = r"(?:\b(?:no(?! exceptions)|not|''')
+sub(r'''sponsor\w* (?:candidates|applicants|individuals|you\b)"''',r'''sponsor(?:\W*$|\w* (?:candidates|applicants|individuals|you\b))"''')
+sub(r'''             r"sponsorship\W+(?:is |are )?(?:available|offered|provided|yes)")''',r'''             r"sponsorship\W+(?:is |are )?(?:available|offered|provided|yes)|eligible for .{0,20}sponsorship|\bsponsors .{0,20}visas?\b")''')
+sub(r'''CLEARANCE = r"clearances?\b|''',r'''CLEARANCE = r"clearances?\b|\baccess to classified\b|''')
+sub('gain|acquire|eligib','gain|acquire|obtainable|eligib')
+block('def clearance(section','# ---------------------------------------------------------------- salary',r'''CLEARANCE_IS_A_PLUS = (r"(?:\b(?:active|us|u\.s\.|top|secret|security|ts/sci) )*\bclearance (?:is|would be) (?:\w+ )?"
+                       rf"(?:{PREFERRED})\b")
+WAIVED = (r"\b(?:not|n't|no)\b[^,]{0,30}\b(?:required?|necessary|needed|mandatory|need)\b|n't (?:require|need)|"
+          r"\bno\b[^,]{0,20}clearance")
+
+def clearance(section, sentence):
+    """Return the strictest status in the sentence, or None if it does not mention a clearance."""
+    text = re.sub(OTHER_CLEARANCE, "", plain(sentence), flags=re.I)
+    found = [clause for clause in text.split(";") if re.search(CLEARANCE, clause, re.I)]
+    return min((clearance_clause(section, clause) for clause in found), key=CLEARANCE_ORDER.index, default=None)
+
+def clearance_clause(section, text):
+    rest = re.sub(WAIVED, "", text, flags=re.I)
+    must = re.search(r"\b(?:must|requires?|required|mandatory|needs?|needed)\b", rest, re.I)
+    plus = re.search(CLEARANCE_IS_A_PLUS, text, re.I)
+    if plus and not re.search(r"clearance|secret|\bsci\b", text[:plus.start()], re.I) and not re.search(OBTAIN, text, re.I):
+        return "beneficial only"  # the "must" belongs to something else in the sentence
+    if not must and (rest != text or section == "preferred" or re.search(rf"\b(?:{PREFERRED})\b", text, re.I)):
+        return "beneficial only"
+    if not must and section != "required":
+        return "unclear"
+    obtain = re.search(OBTAIN, text, re.I)
+    if not obtain:
+        return "existing required"
+    # "Active clearance WITH eligibility for SCI" still needs the first one; "clearance OR ability" does not.
+    before = text[:obtain.start()]
+    alternative = rest != text or re.search(r"(?:\bor\b|/)(?:(?!clearance|\band\b).)*$", before, re.I)
+    held = re.search(CLEARANCE, before, re.I) and not alternative
+    return "existing required" if held else "eligibility or willingness required"
+
+''')
+i=s.index('# ---------------------------------------------------------------- the policy table')
+s=s[:i]+r'''# ---------------------------------------------------------------- the policy table
+def strongest(parts, judge, order):
+    """Judge every sentence; return (status, field, sentence) for the status earliest in order."""
+    found = [(judge(section, text), field, text) for field, section, _, text in parts]
+    return min((f for f in found if f[0] in order), key=lambda f: order.index(f[0]), default=(None, None, None))
+
+def screen(record: dict, persona: dict) -> dict:
+    title, location = record.get("title") or "", record.get("location") or ""
+    limit, parts, reasons = persona.get("experience_years", 3), split_posting(record), []
+    js3 = engine.score({"title": title, "description": record.get("description_text") or ""}, THRESHOLD)["score"]
+
+    def add(code, field, quote, note):
+        reasons.append({"code": code, "result": "SKIP" if code in SKIP_CODES else "DEFER",
+                        "field": field, "quote": quote or None, "note": note})
+
+    # An explicit refusal outranks an offer; a mandatory clearance outranks a softer mention.
+    sponsor, sponsor_field, sponsor_quote = strongest(parts, lambda _, text: sponsorship(text), ["refused", "offered"])
+    cleared, cleared_field, cleared_quote = strongest(parts, clearance, CLEARANCE_ORDER)
+    place = location_kind(location)
+    if place == "foreign":
+        add("LOCATION", "location", location, "Every stated location is outside the US.")
+    if cleared == "existing required":
+        add("CLEARANCE_HELD", cleared_field, cleared_quote, "An existing clearance is mandatory, with no alternative.")
+    intern = [field for field in ("title", "commitment") if has("interns?|internships?", record.get(field) or "")]
+    if intern:
+        add("INTERNSHIP", intern[0], record[intern[0]], "Says intern or internship.")
+    too_long = strongest(parts[1:], lambda section, text: (minimum_years(section, text) or 0) > limit, [True])
+    if has("senior|sr|staff|principal|director|lead", title):
+        add("SENIORITY", "title", title, "The title names a senior level.")
+    elif too_long[0]:
+        add("SENIORITY", too_long[1], too_long[2], f"The stated minimum is above {limit} years.")
+    named = has(FRONTEND, title) or strongest(parts[1:], names_target_work, [True])[0]
+    why = [] if named else ["I cannot tell that this is frontend or full-stack work: searched the title and the stated "
+                            "experience requirements."]
+    if js3 < THRESHOLD:
+        why.append(f"JS3 score {js3} is below {THRESHOLD}.")
+    if why:
+        add("NOT_TARGET", "title", title, " ".join(why))
+    if sponsor == "refused":
+        add("SPONSORSHIP_REFUSED", sponsor_field, sponsor_quote, "The posting refuses sponsorship.")
+    missing = strongest(parts, needs_missing_authorization, [True])
+    if missing[0]:
+        add("AUTHORIZATION", missing[1], missing[2], "The posting requires an authorization the persona lacks.")
+    not_found = str(record.get("http_status")) in ("404", "410")
+    absent = record.get("in_board_list") is False
+    dead = not_found and absent and record.get("in_complete_list") is True
+    if dead:
+        add("DEAD", "http_status", str(record["http_status"]), "Not found, and absent from a complete list.")
+    if place == "unknown":
+        add("LOCATION_UNKNOWN", "location", location, "I cannot tell where the job is: searched the location field.")
+    if (not_found or absent) and not dead:
+        field = "http_status" if not_found else "in_board_list"
+        add("ONE_SIGNAL", field, str(record[field]), "A sign that the posting is gone, but not enough to call it dead.")
+    if cleared == "eligibility or willingness required":
+        add("CLEARANCE_ELIGIBILITY", cleared_field, cleared_quote, "The persona's eligibility is unverified.")
+
+    results = {reason["result"] for reason in reasons}
+    return {"decision": "SKIP" if "SKIP" in results else "DEFER" if "DEFER" in results else "KEEP",
+            "reasons": reasons, "js3_score": js3,
+            "sponsorship": {"status": sponsor or "unknown", "quote": sponsor_quote},
+            "clearance": {"status": cleared or "not mentioned", "quote": cleared_quote},
+            "salary": find_salary(parts), "warnings": [] if sponsor else ["SPONSORSHIP UNVERIFIED"]}
+'''
+open('screen.py','w').write(s)
+t=open('dev_test.py').read()
+def ins(anchor,new):
+    global t
+    assert t.count(anchor)==1,anchor
+    t=t.replace(anchor,new+anchor)
+ins('    ("We offer visa sponsorship. We cannot sponsor','''    ("Sponsorship is available for this role, no exceptions.", "offered"), ("We do not sponsor.", "refused"),
+    ("This role is eligible for visa sponsorship.", "offered"), ("This role is not eligible for visa sponsorship.", "refused"),
+    ("Stripe sponsors visas.", "offered"), ("Candidates must not require sponsorship now or in the future.", "refused"),
+''')
+ins('    ("## Nice to have\\n- Active clearance", BONUS)','''    ("An active clearance is not required, but you must be willing to obtain one.", ELIGIBLE),
+    ("Clearance not required to start but must be obtainable.", ELIGIBLE),
+    ("Must have 2 years of experience, and a Secret clearance is a plus.", BONUS),
+    ("Must hold a Secret clearance, and a Top Secret clearance is a plus.", EXISTING),
+    ("You must meet eligibility requirements for access to classified information.", ELIGIBLE),
+''')
+ins('    ("Stock vests over 4 years."','''    ("With over 10 years of experience, Acme leads the market.", False),
+''')
+open('dev_test.py','w').write(t)
+E
+python3 -B dev_test.py > before.txt; python3 -B compact.py && python3 -B dev_test.py > after.txt; diff before.txt after.txt; wc -l screen.py; awk 'length>125' screen.py | wc -l; python3 -B probe.py | grep -iE "sponsor|clearance|years|classified"
+
+[16] Write error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/screen.py
+
+[17] Edit error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/dev_test.py
+
+[18] Edit error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/dev_test.py
+
+[19] Edit error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/dev_test.py
+
+[20] Bash error=False
+ls; wc -l screen.py; python3 -B dev_test.py | cut -c1-110
+
+[21] Write error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/compact.py
+
+[22] Bash error=True
+python3 -B dev_test.py > before.txt; python3 -B compact.py; python3 -B dev_test.py > after.txt; diff before.txt after.txt && echo same; tail -2 after.txt; wc -l screen.py; grep -c '^$' screen.py; python3 -B probe.py | cut -c1-210 | grep -iE "sponsor|clearance|years|classified|'LOC"
+
+[23] Bash error=False
+python3 -B compact.py
+
+[24] Bash error=False
+python3 -B dev_test.py
+
+[25] Bash error=False
+python3 -B probe.py
+
+[26] Bash error=False
+wc -l screen.py
+
+[27] Write error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/probe.py
+
+[28] Bash error=False
+python3 -B probe.py
+
+[29] Write error=False
+/private/tmp/claude-501/s/375779436038/iso-screen/NOTES.md
+
+[30] Bash error=False
+rm probe.py compact.py
+
+[31] Bash error=False
+python3 -B dev_test.py | tail -2; ls -l

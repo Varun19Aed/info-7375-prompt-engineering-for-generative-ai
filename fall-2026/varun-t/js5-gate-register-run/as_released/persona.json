@@ -1,0 +1,11 @@
+{
+  "name": "Alex Morgan",
+  "fictional": true,
+  "location": "Anywhere in the United States",
+  "work_authorization": "Currently authorized to work in the US; requires future sponsorship",
+  "experience_years": 3,
+  "levels": ["new graduate", "junior", "mid-level"],
+  "target_work": ["frontend", "full-stack"],
+  "security_clearance_held": false,
+  "internships": false
+}

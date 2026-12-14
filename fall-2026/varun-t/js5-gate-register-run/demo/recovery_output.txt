@@ -1,0 +1,3 @@
+same approval tried again on the changed copy: RECORD_CHANGED; VOID
+same approval after the original P09 is restored: VOID
+old approval tried on PROP-2: FINGERPRINT_MISMATCH

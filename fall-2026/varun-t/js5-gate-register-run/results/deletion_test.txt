@@ -1,0 +1,7 @@
+Deletion test by Claude, 2026-12-14T01:00:51Z, on a SYNTHETIC record.
+Before:
+runs/deletion-test/SYNTHETIC.json
+runs/deletion-test/SYNTHETIC.json
+After:
+no copy left in runs/
+This shows deletion from this folder only. Git history, backups, GitHub, Canvas and AI providers are not covered.

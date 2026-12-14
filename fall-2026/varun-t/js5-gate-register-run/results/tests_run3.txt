@@ -1,0 +1,65 @@
+test_40_stages (test_gate.DemoMachinery.test_40_stages) ... ok
+test_01_published_test_vectors (test_gate.Gate.test_01_published_test_vectors) ... ok
+test_02_valid_synthetic_approval_releases_once (test_gate.Gate.test_02_valid_synthetic_approval_releases_once) ... ok
+test_03_missing_approval (test_gate.Gate.test_03_missing_approval) ... ok
+test_04_refuse_defer_escalate_and_lookalikes_do_not_release (test_gate.Gate.test_04_refuse_defer_escalate_and_lookalikes_do_not_release) ... ok
+test_05_escalation_must_name_someone (test_gate.Gate.test_05_escalation_must_name_someone) ... ok
+test_06_malformed_decisions (test_gate.Gate.test_06_malformed_decisions) ... ok
+test_07_expiry_boundary (test_gate.Gate.test_07_expiry_boundary) ... ok
+test_08_decision_time_must_make_sense (test_gate.Gate.test_08_decision_time_must_make_sense) ... ok
+test_09_changed_proposal_is_refused_and_voided (test_gate.Gate.test_09_changed_proposal_is_refused_and_voided) ... ok
+test_10_changed_posting_with_unchanged_proposal (test_gate.Gate.test_10_changed_posting_with_unchanged_proposal) ... ok
+test_11_change_to_a_skipped_posting_also_counts (test_gate.Gate.test_11_change_to_a_skipped_posting_also_counts) ... ok
+test_12_evidence_removed_added_or_unreadable (test_gate.Gate.test_12_evidence_removed_added_or_unreadable) ... ok
+test_13_false_description_or_quote_is_caught_even_if_approved (test_gate.Gate.test_13_false_description_or_quote_is_caught_even_if_approved) ... ok
+test_14_unauthorized_reviewer (test_gate.Gate.test_14_unauthorized_reviewer) ... ok
+test_15_invalid_destination_even_if_approved (test_gate.Gate.test_15_invalid_destination_even_if_approved) ... ok
+test_16_destination_behind_a_symlink (test_gate.Gate.test_16_destination_behind_a_symlink) ... ok
+test_17_unsafe_ids (test_gate.Gate.test_17_unsafe_ids) ... ok
+test_18_changed_labels_or_sources_end_the_approval (test_gate.Gate.test_18_changed_labels_or_sources_end_the_approval) ... ok
+test_19_every_shortlisted_item_must_be_read (test_gate.Gate.test_19_every_shortlisted_item_must_be_read) ... ok
+test_20_pause_and_revoke (test_gate.Gate.test_20_pause_and_revoke) ... ok
+test_21_one_approval_cannot_serve_two_proposals (test_gate.Gate.test_21_one_approval_cannot_serve_two_proposals) ... ok
+test_22_two_releases_at_once_give_one_file (test_gate.Gate.test_22_two_releases_at_once_give_one_file) ... ok
+test_23_label_conflict_blocks_even_if_approved (test_gate.Gate.test_23_label_conflict_blocks_even_if_approved) ... ok
+test_24_log_is_chained (test_gate.Gate.test_24_log_is_chained) ... ok
+test_25_agent_code_never_writes_a_decision (test_gate.Gate.test_25_agent_code_never_writes_a_decision) ... ok
+test_26_floats_and_duplicate_keys_rejected (test_gate.Gate.test_26_floats_and_duplicate_keys_rejected) ... ok
+test_27_content_swapped_between_check_and_write (test_gate.Gate.test_27_content_swapped_between_check_and_write) ... ok
+test_28_lifetime_over_24_hours_even_if_approved (test_gate.Gate.test_28_lifetime_over_24_hours_even_if_approved) ... ok
+test_29_shortlist_size_even_if_approved (test_gate.Gate.test_29_shortlist_size_even_if_approved) ... ok
+test_29b_check_reports_a_used_approval (test_gate.Gate.test_29b_check_reports_a_used_approval) ... ok
+test_30_more_than_five_go_to_a_separate_review (test_gate.Proposal.test_30_more_than_five_go_to_a_separate_review) ... ok
+test_31_not_ready_reasons (test_gate.Proposal.test_31_not_ready_reasons) ... ok
+test_32_one_pending_proposal_and_no_unchanged_resubmission (test_gate.Proposal.test_32_one_pending_proposal_and_no_unchanged_resubmission) ... ok
+test_33_proposal_shows_changes_and_label_disagreements (test_gate.Proposal.test_33_proposal_shows_changes_and_label_disagreements) ... ok
+test_01_seven_candidates_five_requests (test_refetch.Refetch.test_01_seven_candidates_five_requests) ... ok
+test_02_retries_count_toward_five (test_refetch.Refetch.test_02_retries_count_toward_five) ... ok
+test_03_not_found_is_deferred_not_skipped (test_refetch.Refetch.test_03_not_found_is_deferred_not_skipped) ... ok
+test_04_changed_posting_is_reported_and_rescreened (test_refetch.Refetch.test_04_changed_posting_is_reported_and_rescreened) ... ok
+test_05_wrong_posting_is_not_accepted (test_refetch.Refetch.test_05_wrong_posting_is_not_accepted) ... ok
+test_06_stripe_is_never_requested (test_refetch.Refetch.test_06_stripe_is_never_requested) ... ok
+test_07_allow_list (test_refetch.Refetch.test_07_allow_list) ... ok
+test_08_live_command_needs_a_flag (test_refetch.Refetch.test_08_live_command_needs_a_flag) ... ok
+test_01_plain_match_is_kept_with_warning (test_screen.Policy.test_01_plain_match_is_kept_with_warning) ... ok
+test_02_location (test_screen.Policy.test_02_location) ... ok
+test_03_clearance (test_screen.Policy.test_03_clearance) ... ok
+test_04_sponsorship (test_screen.Policy.test_04_sponsorship) ... ok
+test_05_seniority_and_experience (test_screen.Policy.test_05_seniority_and_experience) ... ok
+test_06_internship_and_new_grad (test_screen.Policy.test_06_internship_and_new_grad) ... ok
+test_07_keyword_traps (test_screen.Policy.test_07_keyword_traps) ... ok
+test_08_gone_or_maybe_gone (test_screen.Policy.test_08_gone_or_maybe_gone) ... ok
+test_09_skip_outranks_defer_and_all_reasons_are_kept (test_screen.Policy.test_09_skip_outranks_defer_and_all_reasons_are_kept) ... ok
+test_10_authorization (test_screen.Policy.test_10_authorization) ... ok
+test_11_salary (test_screen.Policy.test_11_salary) ... ok
+test_12_posting_text_cannot_give_orders (test_screen.Policy.test_12_posting_text_cannot_give_orders) ... ok
+test_20_no_stated_range_is_lost (test_screen.Regression.test_20_no_stated_range_is_lost) ... ok
+
+----------------------------------------------------------------------
+Ran 56 tests in 2.152s
+
+OK
+refused: this contacts job boards; it needs --execute-live and --new-run
+
+salary regression: 192 of 192 stated ranges found (JS4 hid 56)
+exit code 0

@@ -1,0 +1,28 @@
+Sun Dec 13 20:45:54 EST 2026
+refused: this contacts job boards; it needs --execute-live and --new-run
+
+salary regression: 192 of 192 stated ranges found (JS4 hid 56)
+FAILED (failures=21)
+OK
+postings checked:     14
+evidence files:       6
+proposal fingerprint: 827072788cb393fb8e01970379444a91b3ecadd9663dd589b78bf4c8b5c9edac
+approved fingerprint: 827072788cb393fb8e01970379444a91b3ecadd9663dd589b78bf4c8b5c9edac
+PASS
+C1   supported DEC-2 approves PROP-2 with its recomputed fingerprint
+C2   supported every warning, requirement and limitation in PROP-2 is in the released file
+C3   supported one release in the log, its hash is the file's, and the second attempt was refused
+C4   supported 9 of 14 skipped, 64.29%
+C5   supported labels of the shortlisted postings: P09 KEEP, P07 KEEP, P14 KEEP
+C6   supported each answered 200, at 2026-12-13T23:56:13.339305Z, 2026-12-13T23:56:14.054350Z, 2026-12-13T23:56:15.611187Z
+C7   supported the owner's saved checks say PASS, FAIL on P09, FAIL
+C8   supported both refusal codes are recorded and neither changed copy holds a release
+C9   supported the recovery output records VOID
+C10  supported DEC-1 says DEFER and PROP-1 was never released
+C11  supported saved output says 38 of 38
+C12  supported saved output says 192 of 192, JS4 hid 56
+C13  supported 3 requests in the only distinct log
+C14  supported findings with tests failing before: 1, 2, 3, 4, 5, 9, 14; all pass after
+C15  supported as_released/ equals the 13 hashes approved in PROP-2
+15 of 15 claims supported by the content of their records
+899773ceedcd84ec7b6b04d1453621a14cf672aaf00a46e3301078732f12a1f3  runs/live-2/released/shortlist.md

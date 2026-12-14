@@ -1,0 +1,26 @@
+A1 strict fields                 noticed by test_05_escalation_must_name_someone, test_06_malformed_decisions
+A2 exact APPROVE                 noticed by test_04_refuse_defer_escalate_and_lookalikes_do_not_release
+A3 reviewer                      noticed by test_14_unauthorized_reviewer
+A4 fingerprint (id only)         noticed by test_09_changed_proposal_is_refused_and_voided
+A4 second check at write time    noticed by test_27_content_swapped_between_check_and_write
+A5 record hashes                 noticed by test_11_change_to_a_skipped_posting_also_counts
+A5 set of records                noticed by test_12_evidence_removed_added_or_unreadable
+A5 truthful description          noticed by test_13_false_description_or_quote_is_caught_even_if_approved
+A6 expiry                        noticed by test_07_expiry_boundary
+A6 expiry off by one             noticed by test_07_expiry_boundary
+A6 time order                    noticed by test_08_decision_time_must_make_sense
+A6 24 hour limit                 noticed by test_28_lifetime_over_24_hours_even_if_approved
+A7 destination                   noticed by test_15_invalid_destination_even_if_approved
+A7 symlink                       noticed by test_16_destination_behind_a_symlink
+A7 changed sources               noticed by test_18_changed_labels_or_sources_end_the_approval
+A8 every item read               noticed by test_19_every_shortlisted_item_must_be_read
+A8 list size                     noticed by test_29_shortlist_size_even_if_approved
+A9 pause                         noticed by test_20_pause_and_revoke
+A9 revoked                       noticed by test_20_pause_and_revoke
+A9 void                          noticed by test_10_changed_posting_with_unchanged_proposal, test_09_changed_proposal_is_refused_and_voided
+A10 label conflict               noticed by test_23_label_conflict_blocks_even_if_approved
+A11 already used                 noticed by test_29b_check_reports_a_used_approval
+request limit of 5               noticed by test_02_retries_count_toward_five
+skip rate floor                  noticed by test_31_not_ready_reasons
+24 of 24 broken versions noticed
+exit code 0
